@@ -1,0 +1,28 @@
+# Collective Memory RAG Configuration
+
+paths:
+  data_dir: "data"
+  archiv_dir: "data/archiv"
+  corpus_dir: "data/historical_corpus"
+  chats_dir: "data/saved_chats"
+  raw_dir: "data/raw"
+  output_dir: "data/output"
+  pdf_path: "data/raw/Cless_Bernert1982.pdf"
+
+models:
+  spacy_en: "en_core_web_trf"
+  spacy_de: "de_dep_news_trf"
+  spacy_en_light: "en_core_web_sm"
+  multilingual_ner: "Babelscape/wikineural-multilingual-ner"
+  embeddings: "sentence-transformers/all-MiniLM-L6-v2"
+  local_llm: "llama3.2:latest"
+  evaluator_llm: "llama-3.3-70b-versatile"
+
+rag:
+  chunk_size: 800
+  overlap: 200
+  top_k: 15
+
+ollama:
+  endpoint: "http://localhost:11434"
+  temperature: 0.1

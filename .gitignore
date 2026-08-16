@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Project Specific Data
+data/archiv/
+data/historical_corpus/
+data/saved_chats/
+data/raw/
+data/output/
+name_ranking_german.csv
+ollama_extractions_batch.csv
+final_evaluated_results_batch.csv
+
+# API Keys
+.env
+config/.env
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Zip archives and backups
+*.zip
+*.tar.gz
+*.rar
+*.7z
