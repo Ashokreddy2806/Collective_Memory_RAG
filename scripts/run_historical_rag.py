@@ -16,20 +16,14 @@ from src import config
 from src.retrieval.document_parser import load_historical_corpus
 from src.preprocessing.text_cleaner import chunk_text_general
 from src.retrieval.vector_db import VectorStore
-from src.evaluation.groq_client import get_groq_client
+from src.evaluation.llm_client import query_llm
 
-def get_groq_response(prompt: str, model: str = "llama-3.3-70b-versatile") -> str:
-    """Gets a standard completion response from Groq."""
+def get_rag_response(prompt: str) -> str:
+    """Gets a standard completion response using configured LLM (NVIDIA API or Groq)."""
     try:
-        client = get_groq_client()
-        response = client.chat.completions.create(
-            model=model,
-            messages=[{"role": "user", "content": prompt}],
-            temperature=0.0
-        )
-        return response.choices[0].message.content.strip()
+        return query_llm(prompt, role="judge", temperature=0.0)
     except Exception as e:
-        return f"Error querying Groq: {e}"
+        return f"Error querying LLM: {e}"
 
 def main():
     print("🚀 Running Historical RAG Vector DB Builder & Query Pipeline...")
@@ -91,9 +85,9 @@ def main():
     {context_str}
     """
     
-    print("\n🤖 Querying Groq for RAG Analysis...")
-    answer = get_groq_response(analyst_prompt, model=config.EVALUATOR_LLM)
-    print("\n--- GROQ RAG RESPONSE ---")
+    print("\n🤖 Querying LLM for RAG Analysis...")
+    answer = get_rag_response(analyst_prompt)
+    print("\n--- RAG LLM RESPONSE ---")
     print(answer)
     print("=" * 80)
 

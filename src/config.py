@@ -54,6 +54,7 @@ OLLAMA_TEMPERATURE = CONFIG.get("ollama", {}).get("temperature", 0.1)
 
 # API Keys
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
+NVIDIA_API_KEY = os.environ.get("NVIDIA_API_KEY")
 TAVILY_API_KEY = os.environ.get("TAVILY_API_KEY")
 
 def get_output_path(filename: str) -> Path:

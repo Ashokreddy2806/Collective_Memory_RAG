@@ -7,24 +7,14 @@ from src import config
 
 def query_ollama(prompt: str, model: Optional[str] = None, format_json: bool = True) -> str:
     """
-    Directly queries Groq Cloud API using Llama 3.1 8B for fast, reliable extraction
-    (completely bypassing local Ollama to avoid connection timeouts).
+    Directly queries LLM (NVIDIA API or Groq) using Llama 3.1 8B for fast, reliable extraction.
     """
     try:
-        from src.evaluation.groq_client import get_groq_client
-        client = get_groq_client()
-        
-        response_format = {"type": "json_object"} if format_json else None
-        chat_completion = client.chat.completions.create(
-            messages=[{"role": "user", "content": prompt}],
-            model="llama-3.1-8b-instant",
-            response_format=response_format,
-            temperature=config.OLLAMA_TEMPERATURE
-        )
-        return chat_completion.choices[0].message.content
-    except Exception as groq_err:
-        print(f"❌ Groq query failed: {groq_err}")
-        return json.dumps({"error": f"Failed to query Groq: {groq_err}"})
+        from src.evaluation.llm_client import query_llm
+        return query_llm(prompt, role="extractor", temperature=config.OLLAMA_TEMPERATURE, format_json=format_json)
+    except Exception as err:
+        print(f"❌ LLM query failed: {err}")
+        return json.dumps({"error": f"Failed to query LLM: {err}"})
 
 def run_rag_extraction(
     name: str, 

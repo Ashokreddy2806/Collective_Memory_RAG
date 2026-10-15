@@ -36,18 +36,12 @@ def evaluate_with_groq(context: str, ollama_output: str, model: Optional[str] = 
     """
     
     try:
-        client = get_groq_client()
-        response = client.chat.completions.create(
-            model=model_name,
-            messages=[{"role": "user", "content": judge_prompt}],
-            response_format={"type": "json_object"},
-            temperature=0.0
-        )
-        raw_result = response.choices[0].message.content
+        from src.evaluation.llm_client import query_llm
+        raw_result = query_llm(judge_prompt, role="judge", temperature=0.0, format_json=True)
         return json.loads(raw_result)
     except Exception as e:
-        print(f"Error calling Groq validation judge: {e}")
+        print(f"Error calling validation judge: {e}")
         return {
             "Validation Status": "ERROR", 
-            "Judge Reasoning": f"Groq validation failed: {str(e)}"
+            "Judge Reasoning": f"Validation failed: {str(e)}"
         }
