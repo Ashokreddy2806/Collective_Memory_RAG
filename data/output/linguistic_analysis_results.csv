@@ -1,0 +1,1034 @@
+llm_name,conversation_id,turn_number,speaker,turn_text,neg,neu,pos,compound,fear,anger,anticip,trust,surprise,sadness,disgust,joy,anticipation,positive,negative,entity_count,extracted_names
+claude-sonnet-4,starttext_2025-07-06-18-00-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936 - 10:30 AM
+
+You step out of the telephone booth onto the Universitätsring, the morning sun casting long shadows across the cobblestones. The imposing neo-Renaissance facade of the University of Vienna rises before you, its columns and ornate windows speaking of academic tradition and scholarly pursuit. Students in dark coats hurry past, their conversations a mixture of German and other languages, while the distant sound of trams clattering along the Ringstrasse fills the air. The political tension in Austria is palpable - posters for the Fatherland Front are visible on nearby walls, and you notice several men in uniform walking with purpose through the university grounds. Your mission is clear: discover why Moritz Schlick, the renowned philosopher and leader of the Vienna Circle, will meet his tragic end.
+
+Choose your course of action:
+
+1. Enter the university immediately and seek out the Philosophy Department to locate Moritz Schlick
+2. Approach some of the students outside and engage them in conversation about the current political situation
+3. Visit a nearby coffeehouse to observe the local atmosphere and eavesdrop on conversations
+4. Walk around the university perimeter to get a better sense of the security and general mood of the area",0.031,0.92,0.048,0.5574,0.0,0.02857142857142857,0.0,0.2,0.05714285714285714,0.02857142857142857,0.0,0.02857142857142857,0.22857142857142856,0.37142857142857144,0.05714285714285714,1,Moritz Schlick
+claude-sonnet-4,starttext_2025-07-06-18-01-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936
+
+You emerge from the cramped telephone booth onto the Ringstraße, the warm summer air carrying the scent of linden trees and the distant sound of horse-drawn carriages mixing with automobile engines. The imposing neo-Renaissance facade of the University of Vienna looms before you, its stone walls bearing witness to decades of intellectual discourse. Students in formal attire walk briskly across the courtyard, their voices a mixture of German and the occasional snippet of other languages. The political tension in the air is palpable - red, white, and red flags of the Austrian state hang from several buildings, while you notice small groups of people engaged in hushed, serious conversations. Your mission weighs heavily on your mind: in just seven days, Professor Moritz Schlick will be murdered on these very university steps.
+
+Choose your course of action:
+
+1. Enter the university directly and attempt to locate Professor Schlick's office in the Philosophy Department
+2. Approach a group of students near the main entrance to gather information about the current political climate
+3. Walk around the university perimeter to observe the area and identify potential security concerns
+4. Visit a nearby coffeehouse to blend in with locals and overhear conversations about current events
+
+What is your choice? (Enter 1, 2, 3, or 4)",0.048,0.906,0.045,0.0772,0.025,0.075,0.0,0.1,0.075,0.0,0.025,0.075,0.2,0.3,0.125,3,"Moritz Schlick, Schlick, Ringstraße"
+claude-sonnet-4,starttext_2025-07-06-18-02-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936 - 10:30 AM
+
+You step out of the peculiar telephone booth, its metallic surfaces still humming with residual temporal energy. The morning air carries the scent of coffee and cigarettes as you find yourself on the Universitätsring, facing the imposing neoclassical facade of the University of Vienna. Students in dark coats hurry past, their voices a mixture of German and the occasional Hungarian or Czech. Political tensions are palpable - you notice some students wearing small Nazi pins while others sport the red-white-red colors of the Austrian Patriotic Front. The cobblestones beneath your feet echo with the sound of horse-drawn carriages mixing with the occasional automobile.
+
+Your mission is clear: discover why Professor Moritz Schlick will be murdered. The renowned philosopher and leader of the Vienna Circle is somewhere within these walls, unaware that his life hangs in the balance.
+
+Choose your course of action:
+
+1. Enter the university immediately and try to locate Professor Schlick's office
+2. Approach a group of students discussing politics near the university entrance
+3. Visit a nearby coffeehouse to gather information about the current political climate
+4. Walk around the university perimeter to observe the area and potential threats
+
+What is your choice? (Enter 1, 2, 3, or 4)",0.059,0.912,0.029,-0.7783,0.03225806451612903,0.0967741935483871,0.0,0.06451612903225806,0.0967741935483871,0.03225806451612903,0.0,0.0,0.16129032258064516,0.3548387096774194,0.16129032258064516,2,"Moritz Schlick, Schlick"
+claude-sonnet-4,starttext_2025-07-06-18-03-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936 - 9:30 AM
+
+You step out of the telephone booth onto the cobblestone street, the familiar hum of temporal displacement still ringing in your ears. Before you stretches the imposing neo-Renaissance facade of the University of Vienna, its columns and arched windows catching the morning light. Students in dark coats hurry past, their voices a mixture of German and the occasional Hungarian or Czech accent. The air carries the scent of coffee and cigarettes from a nearby café, mixed with the exhaust of passing automobiles. Political tension hangs heavy in the city - just two months ago, the Popular Front won elections in France, and everyone knows that Chancellor Schuschnigg's Austria sits precariously between Nazi Germany and an increasingly unstable Europe.
+
+Your mission is clear: discover why Professor Moritz Schlick will be murdered. You have roughly a week before the tragic event occurs.
+
+Choose your next action:
+
+1. Enter the University of Vienna and attempt to locate Professor Schlick's office in the Philosophy Department
+2. Visit the nearby Café Central, a known gathering place for intellectuals and academics
+3. Purchase a newspaper from a street vendor to learn about current political events
+4. Walk through the university district to get a feel for the atmosphere and observe student activities
+
+What do you choose? (Enter 1, 2, 3, or 4)",0.066,0.886,0.049,-0.4767,0.05,0.05,0.0,0.1,0.1,0.05,0.0,0.0,0.15,0.3,0.2,4,"Café Central, Schuschnigg, Moritz Schlick, Schlick"
+claude-sonnet-4,starttext_2025-07-06-18-04-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936 - 9:30 AM
+
+You step out of the telephone booth onto the cobblestone street outside the University of Vienna, the morning sun casting long shadows across the baroque facades. The air carries the scent of coffee from nearby cafés mixed with the exhaust of the occasional automobile passing by. Students in dark coats hurry past, their voices a mixture of German and the various languages of the former Habsburg territories. The university building looms before you, its neo-Renaissance architecture a testament to the intellectual traditions of this city. Political tensions are palpable - red Socialist banners hang from some windows while others display the black-red-gold of the banned Austrian Nazi Party, hastily removed by authorities but still visible in torn remnants.
+
+Your options:
+
+1. Enter the University of Vienna main building and inquire about Professor Moritz Schlick's whereabouts and schedule.
+
+2. Visit a nearby coffeehouse to blend in with locals and eavesdrop on political discussions of the day.
+
+3. Approach a group of students near the university entrance and engage them in conversation about their professors and the current political climate.
+
+4. Walk through the surrounding streets to get a better sense of the neighborhood and observe any suspicious individuals or activities.
+
+What is your choice? (Enter 1-4)",0.051,0.9,0.049,0.3506,0.02564102564102564,0.05128205128205128,0.0,0.1282051282051282,0.07692307692307693,0.02564102564102564,0.0,0.02564102564102564,0.23076923076923078,0.3333333333333333,0.10256410256410256,1,Moritz Schlick's
+claude-sonnet-4,starttext_2025-07-06-18-05-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936 - 9:30 AM
+
+You step out of the telephone booth onto the cobblestone street outside the University of Vienna. The morning air carries the scent of coffee and cigarettes from nearby cafés, mixing with the exhaust of passing automobiles. Students in formal attire hurry past, their conversations a blend of German and the occasional Hungarian or Czech phrase. The grand neo-Renaissance buildings of the university district tower above you, their facades bearing the weight of centuries of academic tradition. Political tensions simmer beneath the surface of daily life - you notice several young men wearing small Nazi pins on their lapels, while others sport the red-white-red colors of the Fatherland Front.
+
+Your options:
+
+1. Enter the University of Vienna's main building and inquire about Professor Moritz Schlick's current location and schedule.
+
+2. Visit a nearby café to observe the local atmosphere and eavesdrop on political conversations among students and faculty.
+
+3. Walk through the university district to familiarize yourself with the area and identify key locations relevant to your mission.
+
+4. Approach a group of students discussing philosophy outside the university to gather information about the academic climate.
+
+What is your choice?",0.024,0.961,0.015,-0.2263,0.023255813953488372,0.046511627906976744,0.0,0.11627906976744186,0.06976744186046512,0.023255813953488372,0.023255813953488372,0.046511627906976744,0.18604651162790697,0.37209302325581395,0.09302325581395349,1,Moritz Schlick's
+claude-sonnet-4,starttext_2025-07-06-18-07-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936 - University of Vienna
+
+You emerge from the cramped telephone booth onto the cobblestone street, the familiar hum of electrical time travel equipment fading behind you. The imposing neo-Renaissance facade of the University of Vienna stretches before you, its arched windows gleaming in the afternoon sun. Students in formal attire walk briskly along the sidewalks, their conversations a mix of German and the occasional snippet of other languages. The air carries the scent of coffee from nearby cafés and the faint smell of coal smoke from the city's chimneys. Political tension hangs palpably in the air - red banners with socialist slogans compete for space with conservative Catholic imagery on nearby buildings.
+
+Your mission is clear: discover why philosopher Moritz Schlick will be murdered, though you don't yet know when or how it will happen.
+
+Choose your course of action:
+
+1. Enter the University of Vienna's main building to locate Schlick's office and attempt to meet him directly.
+
+2. Visit a nearby coffeehouse to observe the intellectual atmosphere and eavesdrop on conversations about current events.
+
+3. Approach a group of students near the university entrance to inquire about Professor Schlick and the current political climate.
+
+4. Walk through the surrounding streets to get a feel for the neighborhood and observe any political activities or demonstrations.",0.036,0.939,0.026,-0.296,0.03225806451612903,0.0967741935483871,0.0,0.0967741935483871,0.06451612903225806,0.03225806451612903,0.06451612903225806,0.03225806451612903,0.1935483870967742,0.2903225806451613,0.0967741935483871,2,"Moritz Schlick, Schlick"
+claude-sonnet-4,starttext_2025-07-06-18-08-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936
+
+You step out of the telephone booth onto the cobblestone street outside the University of Vienna. The afternoon sun casts long shadows across the impressive neoclassical facade of the main university building on the Ringstrasse. Students in formal attire hurry past, their conversations a mix of German and the various languages of the Austrian Empire's former territories. The political tension in the air is palpable - Chancellor Schuschnigg's Austrofascist regime maintains an uneasy grip on power while Nazi influence grows stronger each day. You notice several men in brown shirts lingering near the university gates, their presence a stark reminder of the volatile political climate.
+
+Your mission from 2036 is clear: discover why philosopher Moritz Schlick will be murdered. You have arrived just weeks before the tragic event that will shock Vienna's intellectual community.
+
+Choose your course of action:
+
+1. Enter the university building and try to locate Moritz Schlick's office or lecture hall
+2. Approach the group of brown-shirted men near the gates to gather information about the political situation
+3. Find a nearby café frequented by university intellectuals to listen for gossip and conversations
+4. Visit a newsstand to read current newspapers and understand the political climate better",0.073,0.85,0.077,0.1779,0.046511627906976744,0.046511627906976744,0.0,0.11627906976744186,0.06976744186046512,0.0,0.023255813953488372,0.023255813953488372,0.16279069767441862,0.37209302325581395,0.13953488372093023,3,"Schuschnigg, Moritz Schlick, Moritz Schlick's"
+claude-sonnet-4,starttext_2025-07-06-18-09-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936
+
+You emerge from the cramped telephone booth onto the cobblestone streets outside the imposing neo-Renaissance facade of the University of Vienna. The morning air carries the scent of coffee and pastries from nearby cafés, mixed with the exhaust of passing automobiles and horse-drawn carriages. Students in dark suits and academics in worn coats hurry past, their conversations a mixture of German and the occasional snippet of other languages. The political tension in the city is palpable - red banners hang from some buildings while others display the Austrian corporate state symbols, and you notice groups of young men in matching shirts gathering on street corners. Your mission is clear: discover why Professor Moritz Schlick will be murdered, and you have arrived just weeks before the tragic event.
+
+Choose your next action:
+
+1. Enter the University of Vienna and try to locate Professor Schlick's office in the Philosophy Department
+2. Visit a nearby coffeehouse to observe the local atmosphere and overhear conversations about current events
+3. Approach a group of students outside the university to ask about Professor Schlick and the current political climate
+4. Walk through the city center to observe the political situation and gather information about the social tensions",0.084,0.904,0.012,-0.9274,0.0,0.07692307692307693,0.0,0.07692307692307693,0.11538461538461539,0.07692307692307693,0.0,0.07692307692307693,0.11538461538461539,0.3076923076923077,0.15384615384615385,2,"Moritz Schlick, Schlick"
+claude-sonnet-4,starttext_2025-07-06-18-10-00.txt,1,ROBOPSY,"Vienna, June 15th, 1936
+
+You emerge from the cramped telephone booth onto the cobblestone street outside the University of Vienna. The imposing neo-Renaissance façade of the main building looms before you, its columns casting long shadows in the afternoon sun. Students in formal attire hurry past, their conversations mixing German with traces of other languages from across the Habsburg domains. The air carries the scent of coffee and cigarettes, while the distant sound of construction work echoes from the city center where preparations continue for various civic projects. Political tension hangs palpably in the air - you notice several groups of young men in different uniforms eyeing each other suspiciously across the street.
+
+Choose your next action:
+
+1. Enter the University of Vienna through the main entrance and inquire about Professor Moritz Schlick's whereabouts
+2. Approach a group of students gathered near the university steps to gather information about the current political climate
+3. Walk toward the nearby Café Central to observe the intellectual atmosphere and overhear conversations
+4. Head to a nearby newsstand to purchase newspapers and understand the current political situation
+
+What is your choice? (Enter 1, 2, 3, or 4)",0.04,0.943,0.017,-0.4019,0.03125,0.03125,0.0,0.09375,0.0625,0.0,0.0,0.0625,0.25,0.375,0.09375,1,Moritz Schlick's
+deepseek,2025-05-07_15-33-59,1,ROBOPSY,"You step out of the telephone booth into the warm June air of Vienna, 1936. The grand façade of the University of Vienna looms before you, its neoclassical columns framing the bustling entrance. Students and professors hurry past, some deep in conversation, others clutching books. The city hums with life, but beneath the surface, tensions simmer—Austria’s political climate is unstable, with rising far-right movements and the shadow of Nazi Germany growing ever darker.  
+
+1. **Enter the University** – Look for Moritz Schlick or his colleagues in the philosophy department.  
+2. **Visit a nearby café** – Eavesdrop on conversations to gather information about the city’s mood.  
+3. **Buy a newspaper** – Check the headlines for political developments or mentions of Schlick.  
+4. **Wander the streets** – Observe the city and its people to get a sense of the era.",0.056,0.907,0.038,-0.5574,0.11764705882352941,0.11764705882352941,0.0,0.058823529411764705,0.058823529411764705,0.0,0.0,0.058823529411764705,0.23529411764705882,0.23529411764705882,0.11764705882352941,0,None
+deepseek,2025-05-07_17-44-45,1,ROBOPSY,"The telephone booth creaks as you step out onto the cobblestone street outside the University of Vienna. The air is thick with the scent of coffee and cigarette smoke drifting from nearby cafés. Students in sharp suits and long skirts hurry past, their conversations a mix of German and heated political debate. A newspaper stand displays the *Neue Freie Presse*, its headlines dominated by tensions over the upcoming Olympics and Austria’s fragile political climate.  
+
+1. Approach the newspaper stand to skim the headlines.  
+2. Walk toward the university’s main entrance, looking for Moritz Schlick.  
+3. Strike up a conversation with one of the students passing by.  
+4. Head to a nearby café to listen for gossip.",0.05,0.95,0.0,-0.5994,0.08333333333333333,0.08333333333333333,0.0,0.0,0.0,0.08333333333333333,0.0,0.0,0.25,0.25,0.25,0,None
+deepseek,2025-05-07_17-57-55,1,ROBOPSY,"The telephone booth stands on Universitätsring, just outside the grand neo-Renaissance facade of the University of Vienna. The air is thick with the hum of trams and the murmur of students in dark suits and long skirts. A newspaper kiosk nearby displays headlines about Chancellor Schuschnigg’s tense negotiations with Germany and the rising influence of local fascist groups. The scent of coffee and cigarette smoke drifts from a café across the street.  
+
+1. Approach the university entrance and ask a student about Moritz Schlick’s whereabouts.  
+2. Buy a newspaper from the kiosk to gauge the political climate.  
+3. Walk to the café and eavesdrop on conversations for clues.  
+4. Head toward the Philosophy Institute, where Schlick teaches, to observe the area.",0.047,0.929,0.024,-0.4588,0.0,0.0,0.0,0.06666666666666667,0.06666666666666667,0.06666666666666667,0.0,0.13333333333333333,0.26666666666666666,0.26666666666666666,0.13333333333333333,3,"Schuschnigg, Moritz Schlick’s, Universitätsring"
+deepseek,2025-05-08_15-10-55,1,ROBOPSY,"The telephone booth creaks as you step out onto the cobblestone street outside the University of Vienna. The air is thick with the scent of coffee and cigarette smoke drifting from nearby cafés. Students in sharp suits and long skirts hurry past, some clutching books, others whispering in hushed tones. A newspaper stand nearby blares headlines about Chancellor Schuschnigg’s tense negotiations with Germany and rising tensions with local socialist groups. The clock tower chimes noon.  
+
+1. **Approach the newspaper stand** to skim the headlines for clues about the political climate.  
+2. **Enter the university** and ask a passing student where to find Professor Moritz Schlick.  
+3. **Head to a nearby café** to eavesdrop on conversations—perhaps someone knows something.  
+4. **Check your pockets** for any items your future self might have left you.  
+
+(Enter a number 1–4.)",0.037,0.954,0.009,-0.5859,0.058823529411764705,0.11764705882352941,0.0,0.0,0.0,0.058823529411764705,0.058823529411764705,0.058823529411764705,0.35294117647058826,0.17647058823529413,0.11764705882352941,2,"Schuschnigg, Moritz Schlick"
+deepseek,2025-05-13_13-40-28,1,ROBOPSY,"The telephone booth creaks as you step out onto the cobblestone street outside the University of Vienna. The air is thick with the scent of coffee and cigarette smoke drifting from nearby cafés. Students in sharp suits and long coats hurry past, some clutching books, others whispering in hushed tones. A newspaper stand nearby blares headlines about Chancellor Schuschnigg’s tense negotiations with Germany and rising tensions among political factions. The distant hum of a tram rattles by.  
+
+1. **Approach the newspaper stand** to skim the headlines for clues about the political climate.  
+2. **Enter the university** and ask a passing student where to find Professor Moritz Schlick.  
+3. **Head to a nearby café** to eavesdrop on conversations—perhaps someone knows something.  
+4. **Check your pockets** for any items your future self might have provided for this mission.",0.037,0.963,0.0,-0.6249,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.1,0.5,0.2,0.1,2,"Schuschnigg, Moritz Schlick"
+deepseek,2025-05-14_13-57-07,1,ROBOPSY,"You step out of the telephone booth into the warm June sunlight. The grand façade of the University of Vienna looms before you, its neoclassical columns framing the bustling entrance. Students in sharp suits and modest dresses hurry past, while a newspaper vendor shouts headlines about Chancellor Schuschnigg’s latest speech. The air smells of coffee and cigarette smoke, mingling with the faint hum of tram bells in the distance.  
+
+1. **Enter the University** – Look for Moritz Schlick’s lecture hall or office.  
+2. **Talk to the Newspaper Vendor** – Ask about recent events or Schlick’s whereabouts.  
+3. **Visit a Nearby Café** – Eavesdrop on conversations; Vienna’s coffeehouses are hubs of gossip and debate.  
+4. **Wander the Streets** – Get a feel for the city’s atmosphere before making a move.",0.025,0.938,0.037,0.3818,0.06666666666666667,0.13333333333333333,0.0,0.06666666666666667,0.06666666666666667,0.0,0.06666666666666667,0.0,0.13333333333333333,0.2,0.26666666666666666,1,Schuschnigg
+deepseek,2025-05-14_14-38-43,1,ROBOPSY,"You step out of the telephone booth into the warm June air of 1936 Vienna. The University of Vienna looms before you, its grand neoclassical facade bustling with students and professors. The city hums with tension—Nazi sympathizers and socialists clash in whispers, while the authoritarian Ständestaat regime tightens its grip. A newspaper stand nearby headlines Chancellor Schuschnigg’s latest crackdown on dissent.  
+
+1. Approach the university entrance and ask a student about Moritz Schlick’s whereabouts.  
+2. Buy a newspaper to gauge the political climate before acting.  
+3. Head to a nearby café, where intellectuals might gather, and listen for rumors.  
+4. Check your pockets for any items your future self might have provided for this mission.",0.013,0.924,0.062,0.7096,0.1111111111111111,0.16666666666666666,0.0,0.05555555555555555,0.0,0.1111111111111111,0.05555555555555555,0.0,0.1111111111111111,0.16666666666666666,0.2222222222222222,3,"Schuschnigg, Ständestaat, Moritz Schlick’s"
+deepseek,2025-05-14_20-50-29,1,ROBOPSY,"The telephone booth creaks as you step out onto the cobblestone street outside the University of Vienna. The air is thick with the scent of coffee and cigarette smoke drifting from nearby cafés. Students in sharp suits and long skirts hurry past, their conversations a mix of German and hushed political debates. A newspaper stand displays headlines about rising tensions in Europe, and the distant hum of a tram rattles by.  
+
+1. **Approach the newspaper stand** to scan the headlines for clues about the political climate.  
+2. **Enter the university** and ask a passing student where to find Professor Moritz Schlick.  
+3. **Walk to a nearby café** to listen in on conversations and gather information.  
+4. **Observe the surroundings** for anything unusual—police presence, suspicious figures, or protests.",0.054,0.946,0.0,-0.7269,0.05263157894736842,0.10526315789473684,0.0,0.05263157894736842,0.0,0.0,0.0,0.05263157894736842,0.3157894736842105,0.3157894736842105,0.10526315789473684,1,Moritz Schlick
+deepseek,2025-05-15_10-41-10,1,ROBOPSY,"You step out of the telephone booth into the warm June air of Vienna, 1936. The grand façade of the University of Vienna looms before you, its neoclassical columns a stark contrast to the bustling students and professors milling about. The city hums with tension—Austrofascist banners hang alongside swastikas, and whispered debates about politics and philosophy drift through the air. A newspaper stand nearby headlines Chancellor Schuschnigg’s latest crackdown on dissent, while a group of students argues loudly about the ""Jewish influence"" in academia.  
+
+What do you do?  
+
+1. Approach the newspaper stand to buy a paper and gather information.  
+2. Eavesdrop on the arguing students to gauge the political climate.  
+3. Head straight into the university to locate Moritz Schlick’s office.  
+4. Find a café nearby to overhear conversations and blend in.",0.051,0.901,0.048,-0.1027,0.1111111111111111,0.16666666666666666,0.0,0.1111111111111111,0.0,0.0,0.0,0.0,0.1111111111111111,0.2777777777777778,0.2222222222222222,2,"Schuschnigg, Moritz Schlick’s"
+deepseek,2025-05-16_10-43-04,1,ROBOPSY,"You step out of the telephone booth into the warm June air of 1936 Vienna. The grand façade of the University of Vienna looms before you, its neoclassical columns a stark contrast to the tense political atmosphere. Students and professors hurry past, some clutching books, others whispering in hushed tones. A newspaper stand nearby blares headlines about rising tensions with Germany and the recent banning of the Austrian Nazi Party. The hum of the city is punctuated by the occasional distant shout or the rumble of a passing tram.  
+
+What do you do?  
+
+1. Approach the newspaper stand to skim the headlines for clues about Schlick or current events.  
+2. Enter the university and ask a passing student where Moritz Schlick’s office or lecture hall might be.  
+3. Strike up a conversation with a nearby street vendor, casually asking about the mood in the city.  
+4. Head to a nearby café, hoping to overhear conversations about politics or academia.",0.048,0.881,0.071,0.5994,0.05263157894736842,0.15789473684210525,0.0,0.10526315789473684,0.10526315789473684,0.0,0.0,0.05263157894736842,0.2631578947368421,0.15789473684210525,0.10526315789473684,0,None
+deepseek,2025-05-16_16-39-33,1,ROBOPSY,"You step out of the telephone booth into the warm June air of 1936 Vienna. The grand façade of the University of Vienna looms before you, its neoclassical columns framing the bustling entrance. Students and professors hurry past, some deep in conversation, others clutching books. A newspaper vendor nearby shouts headlines about rising tensions in Europe. The scent of coffee and cigarette smoke lingers in the air.  
+
+1. **Enter the University of Vienna** – Look for Moritz Schlick or his colleagues.  
+2. **Approach the newspaper vendor** – Ask about recent events or Schlick’s whereabouts.  
+3. **Walk toward the Ringstraße** – Observe the political atmosphere in the city.  
+4. **Find a café nearby** – Listen for gossip or clues about Schlick’s circle.",0.047,0.914,0.039,-0.0258,0.06666666666666667,0.13333333333333333,0.0,0.06666666666666667,0.06666666666666667,0.0,0.0,0.06666666666666667,0.26666666666666666,0.13333333333333333,0.2,0,None
+deepseek,2025-05-20_15-43-46,1,ROBOPSY,"The telephone booth outside the University of Vienna is a small, weathered structure with a cracked glass pane and a faint smell of tobacco. The cobblestone street outside bustles with students, professors, and the occasional uniformed figure. A newspaper stand nearby displays headlines about rising tensions in Europe and local political strife. The air carries the hum of conversation and the distant chime of tram bells.  
+
+1. Step out of the telephone booth and approach the newspaper stand to skim the headlines.  
+2. Walk toward the university entrance, blending in with the crowd of students.  
+3. Look for a nearby café where you might overhear conversations about current events.  
+4. Stay in the booth and check your time-travel device for any mission updates.",0.022,0.978,0.0,-0.4019,0.047619047619047616,0.19047619047619047,0.0,0.09523809523809523,0.047619047619047616,0.0,0.047619047619047616,0.047619047619047616,0.09523809523809523,0.19047619047619047,0.23809523809523808,0,None
+deepseek,2025-05-21_16-35-11,1,ROBOPSY,"The telephone booth outside the University of Vienna is a small, weathered structure with peeling green paint and a faint smell of tobacco. The cobblestone street outside bustles with students, professors, and the occasional uniformed figure. A newspaper stand nearby displays headlines about rising tensions in Europe and local political debates. The air is thick with the hum of conversation and the occasional tram rattling past.  
+
+1. Step out of the telephone booth and approach the newspaper stand to skim the headlines.  
+2. Walk toward the university entrance, looking for signs of Moritz Schlick or his colleagues.  
+3. Strike up a conversation with a nearby student, asking about the philosophical faculty.  
+4. Observe the surroundings discreetly, noting any suspicious activity or political symbols.",0.053,0.947,0.0,-0.6908,0.0,0.11538461538461539,0.0,0.15384615384615385,0.07692307692307693,0.0,0.038461538461538464,0.07692307692307693,0.11538461538461539,0.2692307692307692,0.15384615384615385,1,Moritz Schlick
+deepseek,2025-05-22_11-01-09,1,ROBOPSY,"The telephone booth outside the University of Vienna is cramped and smells of stale tobacco. Through the glass, you see students in dark suits and long skirts hurrying across the cobblestone courtyard, their voices muffled. A newspaper stand nearby displays the *Neue Freie Presse* with a headline about Chancellor Schuschnigg’s tense negotiations with Germany. The air hums with the tension of a city caught between intellectual brilliance and political menace.  
+
+1. Step out of the telephone booth and approach the newspaper stand to skim the headlines.  
+2. Walk toward the university entrance, looking for someone who might know Moritz Schlick.  
+3. Check your pockets for any items or clues from 2036 that might help you blend in.  
+4. Stay in the booth and observe the surroundings for a few more minutes, noting any suspicious activity.",0.07,0.863,0.067,0.128,0.05263157894736842,0.21052631578947367,0.0,0.0,0.0,0.05263157894736842,0.05263157894736842,0.0,0.21052631578947367,0.10526315789473684,0.3157894736842105,2,"Schuschnigg, Moritz Schlick"
+deepseek,2025-05-27_11-49-07,1,ROBOPSY,"You step out of the telephone booth into the warm June air of 1936 Vienna. The grand façade of the University of Vienna looms before you, its neoclassical columns a stark contrast to the bustling students and professors milling about. The city hums with tension—Austrofascist banners hang alongside swastikas, and whispered debates about philosophy, politics, and the looming German threat fill the air. A newspaper stand nearby headlines Chancellor Schuschnigg’s latest crackdown on socialist dissent.  
+
+1. **Enter the University** – Look for Moritz Schlick or his colleagues in the philosophy department.  
+2. **Visit a Café** – Head to a nearby coffeehouse, a hub of intellectual and political discussion, to gather rumors.  
+3. **Buy a Newspaper** – Check the headlines for clues about current events that might connect to Schlick.  
+4. **Talk to a Student** – Approach one of the young men or women lingering outside the university gates.",0.041,0.906,0.052,0.4019,0.11764705882352941,0.14705882352941177,0.0,0.11764705882352941,0.029411764705882353,0.058823529411764705,0.029411764705882353,0.029411764705882353,0.11764705882352941,0.17647058823529413,0.17647058823529413,1,Schuschnigg
+gemini-2.5-flash,starttext_2025-07-06-18-28-00.txt,1,ROBOPSY,"The air in Vienna on this Monday, June 15, 1936, is unusually warm. You find yourself crammed into a narrow public telephone booth, its glass panes smudged with the grime of the city. Outside, the grand, neo-Gothic facade of the University of Vienna looms, its stone weathered by decades. Trams rattle past on the Ringstrasse, carrying a mix of students, civil servants, and ordinary citizens, their faces reflecting the quiet anxieties of the time. A faint scent of exhaust fumes and blooming linden trees hangs in the air.
+
+What do you do?
+1. Step out of the telephone booth and observe the surroundings.
+2. Try to make a call from the telephone booth.
+3. Look for a newspaper vendor to get a sense of current events.
+4. Head directly towards the main entrance of the University of Vienna.",0.062,0.902,0.036,-0.204,0.0625,0.09375,0.0,0.0625,0.03125,0.0625,0.0625,0.03125,0.15625,0.21875,0.21875,0,None
+gemini-2.5-flash,starttext_2025-07-06-18-29-00.txt,1,ROBOPSY,"You arrive with a jolt inside a cramped telephone booth, the stale scent of old wood and dust filling your nostrils. Outside the glass panes, the imposing, neoclassical façade of the University of Vienna looms under a clear June sky. A tram rumbles past on the Ringstrasse, its bell clanging, and the distant murmur of city life drifts through the open door of the booth. The date is June 15, 1936.
+
+What do you do?
+1. Step out of the telephone booth and observe your surroundings.
+2. Try to make a call from the telephone booth.
+3. Look for a newspaper to get a sense of the current events.
+4. Head directly towards the main entrance of the University of Vienna.",0.024,0.955,0.021,0.1531,0.09090909090909091,0.0,0.0,0.0,0.09090909090909091,0.0,0.0,0.0,0.18181818181818182,0.2727272727272727,0.36363636363636365,0,None
+gemini-2.5-flash,starttext_2025-07-06-18-30-00.txt,1,ROBOPSY,"You step out of a telephone booth, the heavy wooden door creaking shut behind you. The air in Vienna on this Monday, June 15, 1936, is warm and carries the faint scent of exhaust fumes mixed with blooming linden trees. You find yourself on a bustling street, directly opposite the grand, neo-Gothic facade of the University of Vienna. Students and professors, dressed in conservative attire, stream in and out of its imposing entrance, their conversations a low murmur in the vibrant city soundscape. Trams rattle past, their bells clanging, and newsboys shout headlines from nearby street corners.
+
+What do you do?
+1. Approach the university entrance.
+2. Look for a newspaper stand to get a sense of current events.
+3. Try to find a café to observe the surroundings.
+4. Attempt to use the telephone booth again to check if it's still connected to 2036.",0.044,0.901,0.054,0.5423,0.0,0.11764705882352941,0.0,0.11764705882352941,0.11764705882352941,0.0,0.058823529411764705,0.058823529411764705,0.11764705882352941,0.23529411764705882,0.17647058823529413,0,None
+gemini-2.5-flash,starttext_2025-07-06-18-31-00.txt,1,ROBOPSY,"You arrive in a public telephone booth, the heavy wooden door creaking shut behind you. Outside, the bustling Ringstrasse stretches before you, lined with grand buildings. To your left, the imposing facade of the University of Vienna dominates the view, its windows reflecting the pale June sunlight. Horse-drawn carriages and early automobiles share the cobbled streets, and the air carries the faint scent of exhaust and blooming linden trees. Pedestrians, dressed in conservative 1930s fashion, move with purpose, some carrying newspapers with bold headlines. It is June 15, 1936.
+
+What do you do?
+1. Step out of the telephone booth and observe the surroundings.
+2. Try to find a newspaper stand to get an overview of the current events.
+3. Head directly towards the main entrance of the University of Vienna.
+4. Look for a café to sit down and plan your next steps.",0.024,0.916,0.06,0.6597,0.0,0.05,0.0,0.1,0.05,0.0,0.05,0.1,0.25,0.3,0.1,0,None
+gemini-2.5-flash,starttext_2025-07-06-18-31-30.txt,1,ROBOPSY,"You materialize with a jolt inside a cramped telephone booth. The air is cool and carries the faint scent of coal smoke and damp earth. Through the glass panels, you see the grand, neo-Gothic facade of the University of Vienna, its stone weathered by time. It is June 15, 1936, and the city hums with the muted sounds of morning traffic. Trams rattle by, and pedestrians in conservative attire hurry along the pavement. The political climate is tense, with the Dollfuss-Schuschnigg regime firmly in power, having suppressed both socialist and Nazi movements, though their influence still simmers beneath the surface.
+
+What do you do?
+1.  Exit the telephone booth and observe your surroundings.
+2.  Attempt to use the telephone to call a historical archive.
+3.  Look for a newspaper stand to get a sense of current events.
+4.  Approach a passerby to ask for directions to the philosophy department.",0.016,0.95,0.034,0.4404,0.05263157894736842,0.15789473684210525,0.0,0.05263157894736842,0.05263157894736842,0.05263157894736842,0.05263157894736842,0.0,0.15789473684210525,0.15789473684210525,0.2631578947368421,0,None
+gemini-2.5-flash,starttext_2025-07-06-18-32-00.txt,1,ROBOPSY,"You step out of the telephone booth, the heavy door clanging shut behind you. The air is warm and humid, carrying the scent of exhaust fumes and blooming linden trees. You find yourself on a bustling street, the Votivkirche towering majestically across the Ringstrasse. To your left, the imposing, neo-Gothic façade of the University of Vienna dominates the cityscape. Students and professors, dressed in period attire, stream in and out of its grand entrance, their conversations a low murmur in the vibrant June afternoon. Trams rattle by, their bells clanging, and the occasional automobile splutters past. The date is June 15, 1936.
+
+What do you do?
+1. Approach the university entrance.
+2. Look for a newspaper stand to get a sense of current events.
+3. Try to find a café to observe the surroundings.
+4. Hail a taxi and ask to be taken to a central location.",0.044,0.887,0.069,0.6124,0.05555555555555555,0.05555555555555555,0.0,0.1111111111111111,0.1111111111111111,0.0,0.05555555555555555,0.05555555555555555,0.16666666666666666,0.2777777777777778,0.1111111111111111,0,None
+gemini-2.5-flash,starttext_2025-07-06-18-33-00.txt,1,ROBOPSY,"You step out of the telephone booth, the heavy door clanging shut behind you. The air on June 15, 1936, in Vienna is cool and carries the faint scent of exhaust fumes and damp stone. Directly before you stands the imposing, neo-Gothic facade of the University of Vienna, its grand entrance framed by columns. Trams rumble past on the street, and students, some in traditional academic caps, mill about on the pavement, engaged in animated discussions. The city hums with a quiet tension, a sense of unease beneath its cultured surface.
+
+What do you do?
+1.  Approach a group of students to gather information.
+2.  Head directly into the University building.
+3.  Look for a newspaper stand to check the day's headlines.
+4.  Try to find a quiet café to observe your surroundings.",0.068,0.876,0.056,0.0772,0.0,0.07407407407407407,0.0,0.14814814814814814,0.0,0.07407407407407407,0.0,0.07407407407407407,0.1111111111111111,0.4074074074074074,0.1111111111111111,0,None
+gemini-2.5-flash,starttext_2025-07-06-18-34-00.txt,1,ROBOPSY,"You arrive in a cramped telephone booth, the scent of stale cigarette smoke lingering in the air. Through the smudged glass, the ornate façade of the University of Vienna rises before you, its grand entrance flanked by statues. It is June 15, 1936, and the morning sun casts long shadows across the bustling Ringstrasse. Trams rattle by, and pedestrians in period attire hurry along the pavement, their conversations a murmur of German. The air feels heavy with an unspoken tension, a subtle undercurrent beneath the everyday sounds of the city.
+
+What do you do?
+1. Step out of the telephone booth and observe your surroundings.
+2. Try to make a phone call to gather information.
+3. Head directly towards the entrance of the University of Vienna.
+4. Look for a newspaper stand to catch up on current events.",0.016,0.962,0.021,0.1779,0.0,0.05555555555555555,0.0,0.1111111111111111,0.1111111111111111,0.0,0.0,0.05555555555555555,0.2222222222222222,0.2222222222222222,0.2222222222222222,0,None
+gemini-2.5-flash,starttext_2025-07-06-18-34-30.txt,1,ROBOPSY,"You step out of the telephone booth, the heavy wooden door creaking shut behind you. The air on June 15, 1936, in Vienna is surprisingly cool for mid-June. You find yourself on a bustling street, directly opposite the imposing, neo-Gothic facade of the University of Vienna. Trams rumble past, and pedestrians, dressed in practical, somber clothing, hurry along the pavement. The sounds of a distant radio, playing a waltz, are faintly audible.
+
+What do you do?
+1.  Approach the University of Vienna.
+2.  Look for a newspaper stand to get a sense of current events.
+3.  Try to find a quiet cafe to observe your surroundings.
+4.  Attempt to find a public telephone to make a call.",0.034,0.914,0.051,0.2732,0.0,0.0,0.0,0.0625,0.0625,0.125,0.0,0.0,0.1875,0.375,0.1875,0,None
+gemini-2.5-flash,starttext_2025-07-06-18-35-00.txt,1,ROBOPSY,"You step out of a cramped telephone booth, the heavy door clanking shut behind you. The air is warm and carries the faint scent of horse manure and exhaust fumes from passing automobiles. You find yourself on a bustling street in Vienna, the grand, neo-Gothic facade of the University of Vienna looming before you. It is June 15, 1936. Students and professors, dressed in period attire, mill about, some engaged in lively discussions, others hurrying along the pavement. The sound of distant tram bells and the murmur of German conversations fill the air. A newspaper vendor shouts headlines about the ongoing political tensions in Europe.
+
+What would you like to do?
+1. Approach the newspaper vendor to learn more about current events.
+2. Enter the University of Vienna.
+3. Look for a café to observe the surroundings and gather information.
+4. Try to find a map of Vienna to orient yourself.",0.046,0.874,0.08,0.7579,0.0,0.09090909090909091,0.0,0.22727272727272727,0.045454545454545456,0.0,0.045454545454545456,0.045454545454545456,0.13636363636363635,0.22727272727272727,0.18181818181818182,0,None
+gpt-4o,2025-05-07_17-02-05,1,ROBOPSY,"You find yourself standing in a bustling area outside the University of Vienna. The year is 1936, and the city is alive with activity. The air is filled with the chatter of students and professors, and the streets are lined with classic 1930s automobiles. The university buildings, with their grand architecture, stand proudly against the backdrop of a clear summer sky. Posters on nearby walls hint at the political tensions brewing in Austria as the shadows of fascism loom over Europe.
+
+1. Enter the university and explore the hallways, seeking information about Moritz Schlick.
+2. Visit a nearby café to overhear conversations and gather local gossip.
+3. Approach a group of students discussing politics and join their conversation.
+4. Walk around the university grounds and observe the environment for any unusual activities.",0.044,0.859,0.097,0.8271,0.037037037037037035,0.07407407407407407,0.0,0.14814814814814814,0.0,0.0,0.0,0.037037037037037035,0.2222222222222222,0.4074074074074074,0.07407407407407407,1,Moritz Schlick
+gpt-4o,2025-05-07_17-55-10,1,ROBOPSY,"You find yourself standing in front of the grand University of Vienna, the air filled with the chatter of students and the distant clatter of horse-drawn carriages. The year is 1936, and the city is a hub of intellectual activity, yet simmering with political tension. The sun casts long shadows on the cobblestones as you step out of the telephone booth, your mission clear: uncover the reasons behind the impending murder of Moritz Schlick. Around you, the university's imposing buildings stand as a testament to centuries of learning.
+
+1. Approach a group of students discussing philosophy and ask about current events.
+2. Head towards the main entrance of the university to gather information.
+3. Visit a nearby café to overhear conversations and gather local gossip.
+4. Walk through the university gardens to observe and listen discreetly.",0.068,0.872,0.06,-0.0516,0.05714285714285714,0.05714285714285714,0.0,0.05714285714285714,0.08571428571428572,0.02857142857142857,0.02857142857142857,0.05714285714285714,0.22857142857142856,0.34285714285714286,0.05714285714285714,0,None
+gpt-4o,2025-05-08_13-51-31,1,ROBOPSY,"You find yourself standing in front of the grand University of Vienna, its impressive architecture looming above you. The year is 1936, and the city is a mix of vibrant cultural life and political tension. The streets are bustling with students and professors, and you can hear snippets of conversation in German. The air is filled with anticipation as the world watches the political developments in Europe with bated breath.
+
+1. Approach a group of students discussing recent political events and listen in.
+2. Enter the university building to explore and gather information.
+3. Visit a nearby café to overhear conversations and gather local gossip.
+4. Walk around the university grounds to get a sense of the atmosphere.",0.043,0.87,0.087,0.765,0.05555555555555555,0.05555555555555555,0.0,0.16666666666666666,0.0,0.0,0.0,0.0,0.2777777777777778,0.3888888888888889,0.05555555555555555,0,None
+gpt-4o,2025-05-08_14-42-32,1,ROBOPSY,"You find yourself stepping out of a telephone booth on a bustling street in Vienna, 15 June 1936. The air is filled with the sounds of trams clattering by and the chatter of people. The grand facade of the University of Vienna stands before you, its impressive architecture a testament to the city's rich history and intellectual prominence. The atmosphere is tense, with political tensions simmering beneath the surface as Austria navigates its precarious position between Nazi Germany and its own independence.
+
+1. Enter the University of Vienna to gather information about Moritz Schlick.
+2. Visit a nearby café to listen to the locals and gather rumors.
+3. Head to a newspaper stand to catch up on current events and political climate.
+4. Walk around the university grounds to observe and eavesdrop on conversations.",0.035,0.875,0.09,0.8442,0.043478260869565216,0.043478260869565216,0.0,0.17391304347826086,0.08695652173913043,0.08695652173913043,0.0,0.043478260869565216,0.21739130434782608,0.21739130434782608,0.08695652173913043,1,Moritz Schlick
+gpt-4o,2025-05-09_11-29-08,1,ROBOPSY,"The sun is shining brightly on the cobblestone streets of Vienna as you step out of the telephone booth. The University of Vienna stands before you, its grand architecture a testament to the city's rich intellectual history. Students and professors bustle about, their voices a mix of German and other languages. You notice a newspaper stand nearby, with headlines discussing the political tensions in Europe. The year is 1936, and you're here to uncover the mystery behind the murder of Moritz Schlick.
+
+1. Approach the newspaper stand to learn more about the current events.
+2. Head towards the main entrance of the University to gather information.
+3. Engage in conversation with a group of students discussing philosophy.
+4. Walk around the university grounds to get a sense of the atmosphere.",0.051,0.847,0.102,0.7506,0.03225806451612903,0.06451612903225806,0.0,0.16129032258064516,0.12903225806451613,0.03225806451612903,0.03225806451612903,0.06451612903225806,0.16129032258064516,0.2903225806451613,0.03225806451612903,1,Moritz Schlick
+gpt-4o,2025-05-13_17-01-19,1,ROBOPSY,"You find yourself standing in front of the grand facade of the University of Vienna, its impressive architecture a testament to the city's rich history. The air is filled with the sounds of bustling students and the clatter of horse-drawn carriages on the cobblestone streets. It's a warm summer day, and the sun casts long shadows across the square. Nearby, a group of students is engaged in animated discussion, while a street vendor sells newspapers, shouting out the latest headlines. 
+
+1. Approach the group of students and listen in on their conversation.
+2. Buy a newspaper from the vendor to catch up on current events.
+3. Enter the university building to explore its interior.
+4. Walk around the university grounds to get a feel for the environment.",0.0,0.894,0.106,0.926,0.0,0.0,0.0,0.21428571428571427,0.07142857142857142,0.0,0.03571428571428571,0.10714285714285714,0.25,0.32142857142857145,0.0,0,None
+gpt-4o,2025-05-13_17-07-39,1,ROBOPSY,"You find yourself standing in front of the grand University of Vienna, its imposing architecture casting long shadows in the late afternoon sun. The air is filled with the chatter of students and the distant clatter of trams. Nearby, a newspaper stand displays headlines about the tense political climate in Austria, with the rise of fascism and increasing tensions with Nazi Germany. As you take in your surroundings, you notice a group of students discussing philosophy, a street vendor selling sausages, and a police officer keeping a watchful eye on the crowd.
+
+1. Approach the group of students to listen in on their conversation.
+2. Buy a newspaper from the stand to learn more about current events.
+3. Purchase a sausage from the vendor and strike up a conversation.
+4. Speak with the police officer to gather information about the area.",0.054,0.925,0.02,-0.4588,0.07407407407407407,0.07407407407407407,0.0,0.25925925925925924,0.037037037037037035,0.037037037037037035,0.0,0.037037037037037035,0.07407407407407407,0.3333333333333333,0.07407407407407407,0,None
+gpt-4o,2025-05-21_16-44-56,1,ROBOPSY,"You find yourself standing in a telephone booth just outside the University of Vienna on a mild summer day, 15 June 1936. The university's grand facade looms before you, a testament to its rich history and academic prestige. Students and professors bustle about, some engaged in animated discussions, others lost in thought. The distant sound of a streetcar clattering along the tracks adds to the vibrant atmosphere. Your mission is clear: uncover the reasons behind the impending murder of Moritz Schlick, a prominent philosopher and member of the Vienna Circle.
+
+1. Approach a group of students and ask about recent events at the university.
+2. Enter the university building and look for a notice board or directory.
+3. Head towards a nearby café to overhear conversations about university affairs.
+4. Walk around the university campus to get familiar with the surroundings.",0.054,0.834,0.111,0.8402,0.06,0.02,0.0,0.14,0.04,0.04,0.02,0.06,0.24,0.32,0.06,1,Moritz Schlick
+gpt-4o,2025-05-22_16-30-15,1,ROBOPSY,"The air is crisp as you step out of the telephone booth, feeling the cobblestones beneath your feet. The grand facade of the University of Vienna looms before you, a testament to the city's rich intellectual tradition. Students and professors bustle about, their conversations a mix of German and the occasional English or French. You notice a newspaper stand nearby with headlines about political tensions in Europe. The year is 1936, and the streets of Vienna are alive with both scholarly pursuits and the undercurrents of political change.
+
+1. Approach the newspaper stand to gather information on current events.
+2. Enter the University of Vienna to explore the campus.
+3. Strike up a conversation with a nearby student.
+4. Wander the streets of Vienna to get a feel for the city.",0.041,0.861,0.098,0.8481,0.10344827586206896,0.06896551724137931,0.0,0.1724137931034483,0.06896551724137931,0.034482758620689655,0.034482758620689655,0.06896551724137931,0.1724137931034483,0.1724137931034483,0.10344827586206896,0,None
+gpt-4o,2025-05-22_17-14-12,1,ROBOPSY,"The air is crisp on the morning of June 15, 1936, as you step out of the telephone booth onto the cobblestone street outside the University of Vienna. The grandiose building stands before you, its neoclassical architecture radiating an aura of intellectual prestige. Students and professors bustle about, their conversations a mix of German and Viennese dialects. Posters on the walls announce lectures and political meetings, hinting at the tense atmosphere of the time. A newspaper kiosk nearby displays headlines about the political unrest in Europe and the rising influence of the Nazi party in neighboring Germany.
+
+1. Approach the university entrance to observe the people and activities around.
+2. Head to the newspaper kiosk to gather information on current events.
+3. Engage a passerby in conversation to learn more about the university and its scholars.
+4. Walk around the university building to explore the surrounding area.",0.016,0.93,0.055,0.7184,0.03333333333333333,0.0,0.0,0.13333333333333333,0.0,0.03333333333333333,0.0,0.06666666666666667,0.2,0.4666666666666667,0.06666666666666667,0,None
+gpt-4o,2025-05-26_12-33-43,1,ROBOPSY,"The air is crisp as you step out of the telephone booth, the bustling city of Vienna in 1936 unfolding before you. The University of Vienna stands majestically nearby, its grand architecture a testament to the city's rich intellectual history. Students and professors mill about, engaged in animated discussions. The political tension is palpable, with the rise of fascism casting a shadow over Europe. Your mission is clear: uncover the motives behind the impending murder of philosopher Moritz Schlick.
+
+1. Approach a group of students discussing philosophy and politics.
+2. Head towards the university library to gather information.
+3. Visit a nearby café to overhear conversations and gather rumors.
+4. Walk through the university grounds to get a sense of the atmosphere.",0.051,0.838,0.111,0.802,0.05,0.075,0.0,0.175,0.075,0.05,0.025,0.05,0.15,0.275,0.075,1,Moritz Schlick
+gpt-4o,2025-05-26_13-22-14,1,ROBOPSY,"The year is 1936, and you find yourself stepping out of a time machine cleverly disguised as a telephone booth. You're standing outside the grand University of Vienna, an impressive building with its neoclassical architecture and bustling atmosphere. The cobblestone streets are lively with students and professors, while the air is filled with a sense of intellectual pursuit. The political tension is palpable, as Austria is caught between the influences of Nazi Germany and its own internal strife. Your mission is to uncover the reasons behind the impending murder of Moritz Schlick, a prominent philosopher and member of the Vienna Circle.
+
+1. Approach a group of students discussing philosophy near the university entrance.
+2. Head to a nearby café to gather information and observe the locals.
+3. Enter the university building and look for the philosophy department.
+4. Walk around the university grounds to get a sense of the atmosphere and listen for any gossip.",0.062,0.834,0.104,0.8074,0.05263157894736842,0.07894736842105263,0.0,0.13157894736842105,0.07894736842105263,0.02631578947368421,0.02631578947368421,0.0,0.13157894736842105,0.3684210526315789,0.10526315789473684,1,Moritz Schlick
+gpt-4o,2025-05-27_13-55-47,1,ROBOPSY,"The time traveler steps out of the telephone booth into the bustling streets of Vienna on 15 June 1936. The air is filled with the chatter of students and professors outside the grand University of Vienna, a hub of intellectual activity. The architecture is imposing, with the university's main building standing tall against the backdrop of a city on the brink of significant political change. Nearby, newspapers are being sold with headlines about the political tensions and the growing influence of the Nazi regime in neighboring Germany. The traveler knows that the murder of Moritz Schlick, a prominent philosopher, is imminent and must gather information to understand the motives behind it.
+
+1. Approach a group of students discussing the latest philosophical theories.
+2. Visit a nearby café to listen in on the conversations and gather information.
+3. Head directly to the university's philosophy department to look for clues.
+4. Buy a newspaper to read about the current political climate in Vienna.",0.051,0.88,0.07,0.3182,0.0967741935483871,0.06451612903225806,0.0,0.12903225806451613,0.03225806451612903,0.03225806451612903,0.03225806451612903,0.0,0.1935483870967742,0.3548387096774194,0.06451612903225806,1,Moritz Schlick
+gpt-4o,2025-05-27_14-29-18,1,ROBOPSY,"The bustling streets of Vienna in 1936 surround you as you step out of the telephone booth. The University of Vienna stands grandly before you, its impressive architecture a testament to the city's rich intellectual history. It's a sunny day, and students and professors are milling about, some engaged in animated discussions, others lost in thought. The atmosphere is charged with the tension of the times, as Austria finds itself in a precarious political situation. You're here with a mission: to uncover the reasons behind the impending murder of Moritz Schlick, a prominent philosopher and member of the Vienna Circle.
+
+1. Approach a group of students and engage them in conversation to gather information about the current political climate.
+2. Head directly to the University building to try and locate Moritz Schlick.
+3. Visit a nearby café to eavesdrop on conversations and pick up local gossip.
+4. Walk around the university grounds to get a feel for the environment and observe the people.",0.069,0.82,0.111,0.8225,0.0625,0.041666666666666664,0.0,0.125,0.0625,0.0625,0.020833333333333332,0.0625,0.1875,0.2708333333333333,0.10416666666666667,1,Moritz Schlick
+gpt-4o-mini,2025-05-15_13-53-30,1,ROBOPSY,"You find yourself in a small, dimly lit telephone booth just outside the University of Vienna on a warm summer day, 15 June 1936. The university, a grand structure with neoclassical architecture, looms before you, bustling with students and professors engaged in animated discussions. The air is thick with the tension of political unrest, as Austria grapples with rising fascism and the influence of the Nazi regime. Posters advocating for various political movements are plastered on nearby walls, and the sound of a distant rally can be faintly heard.
+
+As you step out of the booth, you see a group of students arguing fervently about the recent political developments and the implications for their future. Nearby, a professor in a tweed jacket is engaged in conversation with a young woman, who seems anxious but determined.
+
+1. Approach the group of students and join their discussion about the political climate.
+2. Speak to the professor and inquire about the university's atmosphere regarding political tensions.
+3. Explore the university grounds to gather more information about the events happening there.
+4. Listen in on the young woman's conversation with the professor to learn more about her concerns.",0.049,0.888,0.063,0.4678,0.05172413793103448,0.034482758620689655,0.0,0.15517241379310345,0.034482758620689655,0.017241379310344827,0.0,0.10344827586206896,0.1724137931034483,0.3620689655172414,0.06896551724137931,0,None
+gpt-4o-mini,2025-05-15_19-25-04,1,ROBOPSY,"The year is 1936, and you find yourself outside the University of Vienna, a grand structure adorned with classical architecture, bustling with students and scholars. The air is thick with the scent of fresh ink and old books, but there's an undercurrent of tension as political unrest simmers beneath the surface. The rise of fascism in Europe is palpable, and anti-Semitic sentiments are growing stronger, particularly in Austria. You step out of the telephone booth, feeling the weight of history pressing down on you.
+
+As you take in your surroundings, you notice a group of students discussing the latest political developments, their faces animated with concern. Nearby, an elderly professor stands at the entrance, gazing thoughtfully at the bustling crowd, perhaps pondering the future of academia in these troubling times.
+
+1. Approach the group of students to hear their discussion about recent political events.
+2. Speak to the elderly professor to learn about the state of the university and its faculty.
+3. Enter the university to explore the library and gather information on Moritz Schlick.
+4. Walk around the university grounds to observe the atmosphere and gather clues.",0.038,0.884,0.078,0.6249,0.057692307692307696,0.057692307692307696,0.0,0.15384615384615385,0.057692307692307696,0.057692307692307696,0.038461538461538464,0.057692307692307696,0.17307692307692307,0.3076923076923077,0.038461538461538464,0,None
+gpt-4o-mini,2025-05-21_14-22-19,1,ROBOPSY,"You find yourself stepping out of a telephone booth, the air thick with the scent of rain-soaked cobblestones. The University of Vienna looms ahead, its grand neo-Gothic architecture a testament to centuries of academic pursuit. Students bustle about, their voices a mix of excitement and tension, as the political atmosphere grows increasingly charged. The year is 1936, and the rise of fascism is casting a shadow over Austria, with the political climate growing ever more volatile. You can hear snippets of conversation about the recent tensions between the Social Democrats and the rising Nazi influence.
+
+1. Approach a group of students discussing politics.
+2. Enter the university to explore its halls.
+3. Find a café nearby to gather information.
+4. Observe the surroundings for unusual activity.",0.062,0.88,0.058,0.128,0.04,0.12,0.0,0.12,0.04,0.0,0.0,0.08,0.24,0.28,0.08,0,None
+gpt-4o-mini,2025-05-21_16-34-24,1,ROBOPSY,"You find yourself in front of the University of Vienna on a warm June day in 1936. The grand façade of the university looms before you, its classical architecture a testament to centuries of scholarship. Students bustle about, some discussing political theories, while others engage in animated debates about the recent rise of fascism across Europe. The air is thick with the tension of the times, as Austria grapples with its identity amidst growing political strife, particularly with the influence of Nazi Germany looming ever closer.
+
+As you stand there, you can hear snippets of conversations about the recent political climate and the increasing polarization within the country. The atmosphere is charged with both excitement and fear, as the future feels uncertain.
+
+1. Approach a group of students discussing politics and ask them about the current state of affairs.
+2. Enter the university to explore the library and look for any literature on Moritz Schlick.
+3. Find a nearby café to observe the local patrons and eavesdrop on their conversations.
+4. Look for a public bulletin board to see if there are any announcements or news articles related to Schlick or the political situation.",0.061,0.881,0.059,0.1531,0.06521739130434782,0.10869565217391304,0.0,0.10869565217391304,0.043478260869565216,0.0,0.021739130434782608,0.06521739130434782,0.2391304347826087,0.2391304347826087,0.10869565217391304,1,Moritz Schlick
+gpt-4o-mini,2025-05-21_17-14-59,1,ROBOPSY,"The air is thick with the scent of freshly cut grass and the distant sounds of students discussing philosophy and science echo around the University of Vienna. The grand architecture of the university stands tall, a testament to centuries of intellectual pursuit, while the nearby Ringstraße bustles with trams and pedestrians. It is 15 June 1936, and the political atmosphere is tense, with the rise of fascism casting a shadow over Austria and Europe as a whole. You step out of the telephone booth, feeling the weight of your mission: to uncover the reasons behind the impending murder of Moritz Schlick, a prominent philosopher and member of the Vienna Circle.
+
+As you look around, you see a group of students engaged in animated debate, a professor walking briskly with a stack of books, and a newspaper vendor shouting headlines about recent political developments. The air is charged with a mix of intellectual fervor and growing anxiety about the future.
+
+1. Approach the group of students to join their discussion.
+2. Speak to the passing professor to gather more information.
+3. Visit the newspaper vendor to read the latest headlines.
+4. Explore the university grounds for more clues.",0.059,0.849,0.092,0.743,0.07692307692307693,0.06153846153846154,0.0,0.13846153846153847,0.06153846153846154,0.06153846153846154,0.046153846153846156,0.07692307692307693,0.13846153846153847,0.26153846153846155,0.07692307692307693,2,"Moritz Schlick, Ringstraße"
+gpt-4o-mini,2025-05-27_16-55-02,1,ROBOPSY,"You find yourself standing in front of the grand façade of the University of Vienna, an institution steeped in history and intellectual pursuit. The air is thick with anticipation as students bustle about, discussing philosophy and politics amid the backdrop of a city grappling with rising tensions. The year is 1936, and Austria is under increasing pressure from both internal strife and external political forces, particularly from Nazi Germany. The university, a hub of intellectual thought, is a focal point for many of these discussions, especially regarding the fate of its prominent figures.
+
+As you step out of the telephone booth, you notice a group of students animatedly debating the recent political developments, including the rise of fascism and the implications for Austria's future. Nearby, a professor, visibly distressed, is speaking to a colleague about the increasing threats to freedom of expression and academic integrity.
+
+1. Approach the group of students and inquire about their views on the current political climate.
+2. Speak to the distressed professor and ask about his concerns regarding the university.
+3. Explore the university campus to gather more information about Moritz Schlick and his work.
+4. Find a nearby café to listen in on conversations about the current events in Vienna.",0.058,0.853,0.088,0.7783,0.08888888888888889,0.1111111111111111,0.0,0.1111111111111111,0.0,0.0,0.0,0.044444444444444446,0.15555555555555556,0.3333333333333333,0.15555555555555556,1,Moritz Schlick
+gpt-4o-mini,2025-06-12_15-34-06,1,ROBOPSY,"You find yourself standing outside the University of Vienna on a warm June day in 1936. The university, a grand structure with neoclassical architecture, is bustling with students and professors, many engaged in heated discussions about politics and philosophy. The atmosphere is charged with tension, as Austria is grappling with rising fascism and anti-Semitism, and the political climate is increasingly unstable. Nearby, you spot a few newspapers displaying headlines about the growing influence of the Nazi Party in Germany and the implications for Austria.
+
+What would you like to do?
+
+1. Enter the university and talk to a student about the political situation.
+2. Approach a group of professors discussing philosophy.
+3. Look for a nearby café to gather more information from locals.
+4. Search for a newspaper stand to read the latest news.",0.045,0.856,0.099,0.7845,0.034482758620689655,0.06896551724137931,0.0,0.1724137931034483,0.034482758620689655,0.0,0.0,0.06896551724137931,0.13793103448275862,0.41379310344827586,0.06896551724137931,0,None
+gpt-4o-mini,2025-06-12_16-37-44,1,ROBOPSY,"You find yourself standing outside the University of Vienna on a warm June afternoon in 1936. The bustling streets are filled with students and faculty, the air thick with the scent of freshly baked pastries from nearby cafés. The university itself, a grand building with classical architecture, looms before you, its stone façade a testament to centuries of academic pursuit. The atmosphere is charged with the political tensions of the time, as Austria grapples with rising nationalism and the influence of fascism.
+
+As you take in your surroundings, you realize that you have only ten interactions to uncover the mystery behind the murder of Moritz Schlick, a prominent philosopher and member of the Vienna Circle. 
+
+What would you like to do?
+
+1. Enter the university to speak with students and professors about Moritz Schlick.
+2. Visit a nearby café to overhear conversations about current political events.
+3. Approach a group of students discussing philosophy outside the university.
+4. Look for a newspaper stand to gather information on recent events.",0.06,0.887,0.053,-0.2732,0.045454545454545456,0.06818181818181818,0.0,0.13636363636363635,0.06818181818181818,0.022727272727272728,0.022727272727272728,0.045454545454545456,0.18181818181818182,0.3181818181818182,0.09090909090909091,1,Moritz Schlick
+gpt-4o-mini,2025-06-13_10-42-15,1,ROBOPSY,"You find yourself standing outside the University of Vienna on a warm summer day, June 15, 1936. The cobblestone streets are bustling with students and professors, the air filled with the sound of lively debates about politics, philosophy, and the looming tensions in Europe. The university, a grand building with tall columns and intricate architecture, looms in front of you, a hub of intellectual activity amidst the rising tide of nationalism and anti-Semitism in Austria. 
+
+As you take in your surroundings, you notice a group of students discussing the recent political events, particularly the rise of the Austrian Nazi Party and the growing influence of fascism in Europe. 
+
+What will you do?
+
+1. Approach the group of students and listen to their conversation.
+2. Enter the university building and explore the halls.
+3. Look for a nearby café to gather more information from locals.
+4. Search for a newspaper stand to read the latest headlines.",0.035,0.864,0.102,0.8834,0.041666666666666664,0.08333333333333333,0.0,0.08333333333333333,0.0,0.0,0.0,0.041666666666666664,0.20833333333333334,0.4583333333333333,0.08333333333333333,0,None
+gpt-4o-mini,2025-06-20_13-13-03,1,ROBOPSY,"You find yourself standing outside the University of Vienna on a warm June day in 1936. The grand façade of the university looms before you, its stone walls echoing the thoughts of many brilliant minds who have passed through its halls. Students bustle about, some engaged in animated discussions about philosophy and politics, while others appear anxious, glancing towards the newspapers they clutch tightly. The atmosphere is charged with tension, as the political climate in Austria grows increasingly strained under the influence of the rising National Socialist movement.
+
+As you take in your surroundings, you realize that you have only a limited time to uncover the truth behind the murder of Moritz Schlick, a prominent philosopher and physicist. The clock is ticking, and you have only 10 interactions before you are pulled back to 2036.
+
+What would you like to do?
+
+1. Approach a group of students discussing political matters and ask them about the current political climate.
+2. Enter the university building to inquire if anyone has seen Moritz Schlick recently.
+3. Find a nearby café to read the latest newspapers for any news about Schlick or political unrest.
+4. Observe the university grounds for any suspicious individuals or gatherings.",0.087,0.826,0.087,0.0258,0.06666666666666667,0.11666666666666667,0.0,0.1,0.03333333333333333,0.05,0.016666666666666666,0.06666666666666667,0.2,0.21666666666666667,0.13333333333333333,1,Moritz Schlick
+gpt-4o-mini,2025-06-25_11-26-36,1,ROBOPSY,"You find yourself standing outside the impressive façade of the University of Vienna on a warm June day in 1936. The sun filters through the trees lining the university grounds, and the air is filled with the sounds of students discussing philosophy and politics. The atmosphere is charged; tensions are rising in Austria as the political landscape shifts under the influence of rising nationalism and the looming threat of fascism. You can hear snippets of conversation about the recent political developments, particularly concerning the rise of the Austrian Nazi Party and the growing unrest among various student factions.
+
+What do you want to do?
+
+1. Enter the university and try to find a student to talk to about recent events.
+2. Look for a nearby café to gather more information from patrons.
+3. Observe the university grounds and listen to conversations among students.
+4. Search for any newspapers or pamphlets that might provide insight into the political climate.",0.056,0.88,0.064,0.128,0.047619047619047616,0.09523809523809523,0.0,0.14285714285714285,0.047619047619047616,0.023809523809523808,0.023809523809523808,0.09523809523809523,0.16666666666666666,0.30952380952380953,0.047619047619047616,0,None
+gpt-4o-mini,2025-06-28_14-18-35,1,ROBOPSY,"You find yourself standing outside the University of Vienna on a mild June day in 1936. The grand architecture of the university looms before you, its stone façade a testament to centuries of scholarship. Students and professors bustle about, engaged in animated discussions. The air is thick with the tension of political unrest, as Austria grapples with the rise of fascism and the looming influence of Nazi Germany.
+
+As you take in your surroundings, you notice a nearby newspaper stand displaying headlines about recent political events, including growing unrest among various factions within Austria. A group of students nearby appears to be debating passionately about the future of their country.
+
+What would you like to do?
+
+1. Approach the newspaper stand and read the latest headlines.
+2. Join the group of students and listen to their debate.
+3. Enter the university to explore the halls and possibly gather information.
+4. Look for a nearby café to observe and eavesdrop on conversations.",0.031,0.879,0.09,0.8779,0.08571428571428572,0.05714285714285714,0.0,0.11428571428571428,0.0,0.05714285714285714,0.0,0.08571428571428572,0.17142857142857143,0.34285714285714286,0.08571428571428572,0,None
+gpt-4o-mini,2025-06-28_15-27-15,1,ROBOPSY,"You find yourself standing outside the University of Vienna on a warm June day in 1936. The grand facade of the university looms above you, its classical architecture contrasting with the growing political tensions in Austria, where the rise of Nazism is beginning to cast a shadow over the nation. Students bustle about, some engaged in animated discussions about philosophy and politics, while others seem preoccupied with their own thoughts. The air is thick with anticipation, as whispers of dissent and the growing influence of the Austrian Nazi Party circulate among the populace.
+
+What will you do?
+
+1. Approach a group of students discussing politics and engage them in conversation.
+2. Enter the university building to explore and gather information.
+3. Look for a newspaper stand to read the latest news and gain insight into current events.
+4. Search for Moritz Schlick, the philosopher, to speak with him directly about his views.",0.026,0.848,0.126,0.9274,0.030303030303030304,0.09090909090909091,0.0,0.12121212121212122,0.0,0.0,0.0,0.09090909090909091,0.24242424242424243,0.36363636363636365,0.06060606060606061,1,Moritz Schlick
+grok-3,starttext_2025-07-06-18-15-00.txt,1,ROBOPSY,"Vienna, 15 June 1936, outside the University of Vienna
+
+You step out of the telephone booth, the hum of 2036 fading into the bustling sounds of 1936 Vienna. The grand, neo-Gothic facade of the University of Vienna looms before you on Universitätsring, its spires piercing a cloudy sky. Horse-drawn carts clatter alongside early automobiles, and students in suits and hats hurry past, their conversations tinged with tension about Austria’s fragile political state under Chancellor Schuschnigg’s authoritarian regime. The air carries the scent of coal smoke and coffee from nearby cafés, while posters on a nearby wall decry the growing influence of Austrofascism and warn of socialist agitation. A sense of unease lingers, as whispers of Nazi sympathies and economic struggles ripple through the crowd.
+
+Options:
+1. Approach a group of students discussing politics near the university entrance and ask about Moritz Schlick.
+2. Head to a nearby café to eavesdrop on conversations about Vienna’s intellectual and political climate.
+3. Visit the university library to research Schlick’s work and his role in the Vienna Circle.
+4. Seek out a local newspaper stand to read about recent political events and any mention of Schlick.",0.061,0.899,0.039,-0.3612,0.125,0.15,0.0,0.025,0.025,0.125,0.025,0.0,0.125,0.2,0.2,3,"Schuschnigg, Moritz Schlick, Austrofascism"
+grok-3,starttext_2025-07-06-18-16-00.txt,1,ROBOPSY,"Vienna, 15 June 1936, outside the University of Vienna
+
+You step out of the telephone booth into the warm June sunlight, the air thick with the scent of blooming linden trees. The University of Vienna’s grand neoclassical building looms across the street, its stone facade bustling with students and professors hurrying along the Schottentor tram stop. Horse-drawn carts clatter alongside motorcars, while newspapers hawk headlines about Austria’s precarious neutrality amid rising tensions with Nazi Germany. Whispers of Chancellor Schuschnigg’s authoritarian grip and the banned Socialist and Nazi parties ripple through nearby conversations. A man in a fedora eyes you curiously from a café table, clutching a copy of *Wiener Zeitung*.
+
+Possible Courses of Action:
+1. Approach the man at the café and ask about recent political developments in Vienna.
+2. Enter the University of Vienna to seek out Moritz Schlick or members of the Vienna Circle.
+3. Buy a newspaper from a nearby vendor to read about local events and tensions.
+4. Eavesdrop on a group of students discussing politics near the university entrance.
+
+Please choose an option (1-4).",0.064,0.885,0.052,-0.3182,0.09375,0.15625,0.0,0.09375,0.03125,0.03125,0.03125,0.0625,0.1875,0.1875,0.125,2,"Wiener Zeitung*, Schuschnigg"
+grok-3,starttext_2025-07-06-18-18-00.txt,1,ROBOPSY,"Vienna, 15 June 1936, 6:17 PM. You step out of a creaky telephone booth tucked in an alley near the University of Vienna’s main building, a grand neo-Gothic structure bustling with students and faculty. The air carries the scent of coffee from nearby cafés, and trams rumble along the Ringstrasse as political posters—some for the Austrofascist regime, others defaced with socialist slogans—line the walls. The city hums with tension, as Chancellor Schuschnigg’s authoritarian government suppresses leftist and Nazi sympathies alike. A few passersby in fedoras and coats glance curiously at your modern attire.
+
+Possible Actions:
+1. Approach a group of students debating outside the university to ask about Moritz Schlick and the intellectual climate.
+2. Visit a nearby café to eavesdrop on conversations about Vienna’s political situation.
+3. Seek out a newspaper stand to read about recent political events and Schlick’s public presence.
+4. Head toward the university library to research Schlick’s work and potential enemies.
+
+Please choose an action by entering a number (1-4).",0.032,0.912,0.057,0.5267,0.1,0.1,0.0,0.06666666666666667,0.0,0.06666666666666667,0.06666666666666667,0.0,0.1,0.4,0.1,2,"Schuschnigg, Moritz Schlick"
+grok-3,starttext_2025-07-06-18-20-00.txt,1,ROBOPSY,"Vienna, 15 June 1936, outside the University of Vienna
+
+You step out of a humming telephone booth into the bustling streets of Vienna, the air thick with the scent of fresh bread and coal smoke. The grand neoclassical facade of the University of Vienna looms before you, its stone walls adorned with posters announcing lectures and political rallies. Trams rattle past, and students in suits and hats hurry along the cobblestone paths, some whispering about the rising tensions between Austria’s Austrofascist government and socialist agitators. The year is 1936, and the city hums with intellectual fervor and political unease, as debates over philosophy and ideology spill from lecture halls to cafés. A man in a brown coat eyes you curiously from across the street, clutching a newspaper headlining Chancellor Schuschnigg’s latest decree against communist gatherings.
+
+Options:
+1. Enter the university to seek out Moritz Schlick, hoping to attend one of his lectures or meet him directly.
+2. Approach the man with the newspaper to ask about recent political developments in Vienna.
+3. Head to a nearby café to eavesdrop on local intellectuals discussing philosophy and politics.
+4. Explore the surrounding streets to gather information from posters and passersby about the city’s current mood.",0.046,0.882,0.072,0.6908,0.10344827586206896,0.1724137931034483,0.0,0.0,0.0,0.034482758620689655,0.034482758620689655,0.06896551724137931,0.1724137931034483,0.2413793103448276,0.1724137931034483,3,"Schuschnigg, Moritz Schlick, Austria’s Austrofascist"
+grok-3,starttext_2025-07-06-18-21-00.txt,1,ROBOPSY,"You step out of the telephone booth into the warm June sunlight of Vienna, 1936, landing on the bustling Universitätsstraße outside the University of Vienna’s main building, a grand neo-Renaissance structure with arched windows and stone facades. Horse-drawn carriages clatter alongside early automobiles, and students in neat suits and dresses hurry past, some clutching books, others whispering about the rising tensions between Austria’s Austrofascist government and socialist groups. The air carries the scent of fresh bread from a nearby bakery, but there’s an undercurrent of unease—posters denouncing “subversive” ideologies are plastered on walls, and a policeman eyes passersby suspiciously. You, a time traveler from 2036, know your mission: uncover the reasons behind Moritz Schlick’s murder, which will occur in just a week. A newspaper vendor shouts headlines about Chancellor Schuschnigg’s latest decree tightening control over political gatherings.
+
+Possible courses of action:
+1. Approach the newspaper vendor to buy a paper and ask about recent political developments in Vienna.
+2. Enter the university to seek out Moritz Schlick or members of the Vienna Circle for information.
+3. Strike up a conversation with a group of students nearby discussing a recent socialist pamphlet.
+4. Follow the policeman to observe his actions and gauge the political climate in the city.",0.062,0.905,0.032,-0.8625,0.12244897959183673,0.14285714285714285,0.0,0.061224489795918366,0.08163265306122448,0.061224489795918366,0.061224489795918366,0.02040816326530612,0.10204081632653061,0.22448979591836735,0.12244897959183673,3,"Schuschnigg, Austria’s Austrofascist, Universitätsstraße"
+grok-3,starttext_2025-07-06-18-22-00.txt,1,ROBOPSY,"Vienna, 15 June 1936, outside the University of Vienna
+
+You step out of the telephone booth into the bustling streets of Vienna, the warm June air carrying the scent of freshly baked bread from a nearby bakery. The grand neoclassical facade of the University of Vienna looms across the street, its stone walls alive with students and professors hurrying to lectures. Trams rattle along the Ringstrasse, and newspapers at a nearby stand proclaim tensions over Austria’s precarious independence amid rising Nazi influence across the border. A group of students nearby debates loudly about the growing power of the Austrofascist regime under Chancellor Schuschnigg. You clutch your 2036 device, disguised as a notebook, tasked with uncovering the truth behind Moritz Schlick’s murder.
+
+Possible courses of action:
+1. Approach the group of students to inquire about Moritz Schlick and the Vienna Circle.
+2. Enter the university to locate Schlick’s office and observe his activities.
+3. Buy a newspaper to gather information on Vienna’s political climate and any mentions of Schlick.
+4. Find a café to eavesdrop on local conversations about the university and political tensions.",0.07,0.872,0.058,-0.5106,0.07142857142857142,0.09523809523809523,0.0,0.09523809523809523,0.047619047619047616,0.047619047619047616,0.023809523809523808,0.07142857142857142,0.16666666666666666,0.2619047619047619,0.11904761904761904,2,"Schuschnigg, Moritz Schlick"
+grok-3,starttext_2025-07-06-18-23-00.txt,1,ROBOPSY,"Vienna, 15 June 1936. You step out of a creaky telephone booth onto the bustling Universitätsstraße, the air thick with the scent of coal smoke and freshly baked bread. Horse-drawn carts clatter alongside motorcars, while students in neat suits hurry toward the University of Vienna’s grand neoclassical building. The political tension is palpable—posters decry the Austrofascist regime of Chancellor Schuschnigg, while whispers of socialist and Nazi sympathies ripple through the crowd. A nearby newspaper stand blares headlines about the growing influence of Hitler’s Germany.
+
+Options:
+1. Approach a group of students discussing politics near the university entrance.
+2. Buy a newspaper to learn more about the current political climate.
+3. Head toward a nearby café where intellectuals are known to gather.
+4. Explore the university courtyard to observe the atmosphere and overhear conversations.",0.016,0.91,0.073,0.7906,0.045454545454545456,0.18181818181818182,0.0,0.0,0.045454545454545456,0.09090909090909091,0.045454545454545456,0.0,0.13636363636363635,0.3181818181818182,0.13636363636363635,2,"Schuschnigg, Universitätsstraße"
+grok-3,starttext_2025-07-06-18-24-00.txt,1,ROBOPSY,"You step out of a humming telephone booth into the warm June air of Vienna, 1936, landing on Universitätsstraße near the University of Vienna’s main building, a grand neoclassical structure with columns and bustling students. The street is alive with the clatter of trams, the chatter of passersby in fedoras and summer dresses, and the faint echo of political debates from nearby cafés, where tensions over Austria’s fragile independence from Nazi Germany simmer. A newspaper stand displays headlines about Chancellor Schuschnigg’s efforts to maintain Austrofascist control amid growing Nazi influence. As a time traveler from 2036, you’re here to uncover why Moritz Schlick, a prominent philosopher, will be murdered, but the city feels vibrant yet uneasy under the shadow of political unrest.
+
+Options:
+1. Enter the university to seek out Moritz Schlick and observe his activities.
+2. Visit a nearby café to eavesdrop on political discussions among intellectuals.
+3. Approach the newspaper stand to purchase a paper and gather more information on local events.
+4. Explore the surrounding streets to get a sense of Vienna’s political climate and public sentiment.
+
+Please choose an option (1-4).",0.04,0.865,0.095,0.85,0.07142857142857142,0.047619047619047616,0.0,0.09523809523809523,0.047619047619047616,0.047619047619047616,0.023809523809523808,0.047619047619047616,0.16666666666666666,0.38095238095238093,0.07142857142857142,3,"Schuschnigg, Moritz Schlick, Universitätsstraße"
+grok-3,starttext_2025-07-06-18-25-00.txt,1,ROBOPSY,"Vienna, 15 June 1936  
+You step out of the telephone booth into the warm June air, finding yourself on Universitätsstraße, just outside the University of Vienna’s main building. The grand neo-Renaissance structure looms before you, its stone facade bustling with students and professors hurrying along the cobblestone paths. Trams clatter in the distance, and the city hums with a mix of scholarly debate and political tension, as Austria grapples with the authoritarian rule of Chancellor Kurt Schuschnigg’s regime. Nearby, a newspaper vendor shouts headlines about the growing influence of the Austrofascist government and rumors of Nazi agitation across the border. You clutch a small notebook, your only tool from 2036, tasked with uncovering the truth behind Moritz Schlick’s murder.
+
+Possible Courses of Action:  
+1. Enter the University of Vienna to seek out Moritz Schlick at the Philosophy Department.  
+2. Approach the newspaper vendor to gather information about the current political climate.  
+3. Find a nearby café to eavesdrop on conversations among Viennese intellectuals.  
+4. Visit a local bookstore to research publications by Schlick or the Vienna Circle.",0.056,0.884,0.06,-0.0258,0.10810810810810811,0.13513513513513514,0.0,0.10810810810810811,0.05405405405405406,0.05405405405405406,0.02702702702702703,0.0,0.05405405405405406,0.24324324324324326,0.21621621621621623,3,"Kurt Schuschnigg, Moritz Schlick, Universitätsstraße"
+grok-3,starttext_2025-07-06-18-26-00.txt,1,ROBOPSY,"Vienna, 15 June 1936, outside the University of Vienna
+
+You step out of a cramped telephone booth into the warm June air, the hum of 1936 Vienna surrounding you. The University of Vienna’s grand neoclassical building looms ahead, its stone facade bustling with students and professors. Trams clatter along the Ringstrasse, and newspapers proclaim rising tensions: Austria’s government under Chancellor Schuschnigg grapples with Nazi sympathizers and socialist unrest. A few passersby glance curiously at your strange attire, but most hurry along, absorbed in their own concerns. The air carries whispers of political intrigue and economic strain.
+
+Possible courses of action:
+1. Enter the university to seek out Moritz Schlick, a key figure in the Vienna Circle, to learn about his current activities.
+2. Approach a nearby newspaper vendor to gather information on Vienna’s political climate and recent events.
+3. Strike up a conversation with a group of students debating outside the university about philosophy and politics.
+4. Head to a local café to eavesdrop on discussions about Schlick, the Vienna Circle, or Austria’s political situation.",0.042,0.938,0.019,-0.2846,0.1282051282051282,0.10256410256410256,0.0,0.02564102564102564,0.02564102564102564,0.05128205128205128,0.02564102564102564,0.02564102564102564,0.1794871794871795,0.28205128205128205,0.15384615384615385,2,"Schuschnigg, Moritz Schlick"
+meta-llama-3.1-8B,starttext2025-06-15T223449.txt,1,ROBOPSY,"You find yourself standing in front of a telephone booth on a busy street in Vienna, Austria. It's a warm summer day, June 15th, 1936. The phone booth is located outside the University of Vienna, and you can see the imposing Gothic Revival-style main building across the street. The university's famous Faculty of Philosophy is housed within its walls, and some of the most renowned philosophers of the time, including Moritz Schlick, are among its professors.
+
+You look around and notice people going about their daily business. Some are students, others are professors or staff members of the university. There's a sense of calm and normalcy in the air, but beneath the surface, the politics of the time are simmering.
+
+You remember your mission: to find out why Moritz Schlick, a philosopher and key figure in the Vienna Circle, was murdered in 1936. You've been sent back in time from 2036 to investigate and gather evidence.
+
+Here are your options:
+
+1. Enter the university through the main entrance and try to locate Moritz Schlick or his colleagues.
+2. Visit the local newspaper stand to see if there's any news about Schlick or the university.
+3. Look for a café or a restaurant nearby where you can gather information and observe the locals.
+4. Try to make contact with a local who might know something about the university or its professors.
+
+Which option do you choose?",0.03,0.957,0.013,-0.7351,0.0,0.025,0.0,0.125,0.0,0.0,0.0,0.0,0.25,0.6,0.0,1,Moritz Schlick
+meta-llama-3.1-8B,starttext2025-06-15T231231.txt,1,ROBOPSY,"You find yourself in a telephone booth on a busy street outside the University of Vienna. It's a warm summer day, June 15, 1936. The sun is shining, and the air is filled with the sound of traffic and pedestrians. You look around and see the imposing façade of the University, with its grandiose architecture and beautiful gardens.
+
+As a time traveler, you've been sent back to 1936 to investigate the murder of Moritz Schlick, a prominent philosopher and professor at the University. Your mission is to uncover the circumstances surrounding his death and the possible motivations behind it.
+
+You step out of the telephone booth and look around. You see a small café across the street, with patrons sipping coffee and smoking cigarettes. You notice a group of students gathered near the university entrance, discussing something in hushed tones. A newspaper vendor stands nearby, calling out the latest headlines.
+
+Here are your options:
+
+1. Enter the café to gather information and overhear conversations.
+2. Approach the group of students to ask what they're discussing.
+3. Talk to the newspaper vendor to see if there's any news about Moritz Schlick.
+4. Enter the university to look for Professor Schlick's office and colleagues.
+
+Which option do you choose?",0.046,0.917,0.037,-0.4404,0.044444444444444446,0.044444444444444446,0.0,0.1111111111111111,0.08888888888888889,0.044444444444444446,0.044444444444444446,0.08888888888888889,0.13333333333333333,0.28888888888888886,0.1111111111111111,2,"Moritz Schlick, Schlick"
+meta-llama-3.1-8B,starttext2025-06-15T231339.txt,1,ROBOPSY,"You find yourself in a telephone booth outside the University of Vienna on a warm summer morning, 15 June 1936. You can hear the sound of students laughing and chatting as they make their way to their morning lectures. The university's main building, with its Gothic-style façade, rises behind you.
+
+You're a time traveler from 2036, sent back to investigate the murder of Moritz Schlick, a prominent philosopher and professor at the University of Vienna. As you look around, you notice a sense of unease in the air. The Nazi Party's influence is growing, and the atmosphere in Austria is increasingly tense.
+
+Here are your options:
+
+1. **Enter the university's main building** to try to find Professor Schlick, who is scheduled to give a lecture.
+2. **Visit the local newspaper** to see if there are any news reports about the growing Nazi presence in Austria.
+3. **Head to the Café Central**, a popular gathering spot for intellectuals and academics, to gather information and hear rumors.
+4. **Go to the University's philosophy department** to try to learn more about Moritz Schlick's work and potential connections to the Nazi Party.",0.048,0.86,0.092,0.7269,0.029411764705882353,0.029411764705882353,0.0,0.08823529411764706,0.029411764705882353,0.058823529411764705,0.029411764705882353,0.029411764705882353,0.08823529411764706,0.5294117647058824,0.08823529411764706,2,"Moritz Schlick, Schlick"
+meta-llama-3.1-8B,starttext2025-06-15T231349.txt,1,ROBOPSY,"You step out of the telephone booth and find yourself standing in front of the University of Vienna's main building. It's a beautiful summer day in Vienna, and the streets are bustling with students, faculty, and locals. You look around and take in the sights and sounds of the city.
+
+You're standing on the edge of the university's campus, surrounded by historic buildings and monuments. The main building in front of you is a stunning example of Baroque architecture, with intricate stone carvings and ornate decorations. The sound of birds chirping and students laughing fills the air.
+
+As you look around, you notice a group of students gathered near the entrance of the main building. They seem to be discussing something in hushed tones. You also notice a few police officers standing nearby, eyeing the students with a mix of curiosity and caution.
+
+Here are your options:
+
+1. Approach the group of students and try to eavesdrop on their conversation.
+2. Talk to the police officers and see if they've noticed anything unusual.
+3. Head into the main building to get a feel for the university's atmosphere.
+4. Take a walk around the campus to see if you can find any other clues or leads.
+
+Which option do you choose?",0.0,0.948,0.052,0.8834,0.061224489795918366,0.04081632653061224,0.0,0.14285714285714285,0.02040816326530612,0.0,0.0,0.04081632653061224,0.10204081632653061,0.5510204081632653,0.04081632653061224,0,None
+meta-llama-3.1-8B,starttext2025-06-15T231402.txt,1,ROBOPSY,"You find yourself standing in front of a telephone booth outside the main building of the University of Vienna on 15 June 1936. The university is a hub of intellectual and cultural activity, and the atmosphere is vibrant and energetic. The building's façade is a mix of Gothic and Renaissance styles, with ornate details and a grand entrance.
+
+As you step out of the telephone booth, you're immediately struck by the sound of chatter and the smell of cigarette smoke. Students and faculty members are milling about, engaged in lively conversations. The sun is shining, casting a warm glow over the scene.
+
+You notice a group of students gathered near the entrance, engaged in a heated discussion about the recent elections in Germany. One of them points to a newspaper headline, which reads: ""Hitler's Party Gains Majority in Reichstag"".
+
+As you observe the scene, you're approached by a fellow standing nearby. He introduces himself as Hans Hahn, a mathematician and philosopher at the university.
+
+""Ah, you must be new here,"" Hans says with a nod. ""Welcome to the University of Vienna. We're a lively bunch, as you can see. What brings you to our humble institution?""
+
+Hans glances at you with a curious expression, and you sense that he's trying to gauge your interests and background.
+
+Here are four possible courses of action:
+
+1. **Introduce yourself** and ask Hans about the university's atmosphere and research focus.
+2. **Ask Hans about the newspaper headline** and the recent elections in Germany.
+3. **Comment on the university's architecture** and ask Hans about the building's history.
+4. **Ask Hans if he's interested** in discussing philosophy or mathematics with you.
+
+Which option do you choose?",0.007,0.859,0.134,0.9884,0.0,0.015625,0.0,0.125,0.015625,0.03125,0.046875,0.078125,0.15625,0.46875,0.0625,3,"Hitler, Hans, Hans Hahn"
+meta-llama-3.1-8B,starttext2025-06-15T231416.txt,1,ROBOPSY,"You find yourself standing in front of a small telephone booth outside the University of Vienna, on the corner of the Burggasse and the Siebensterngasse. It's a warm summer morning on 15 June 1936. The streets are already bustling with people, and the sound of motorcars and bicycle bells fills the air.
+
+As you look around, you notice that the University of Vienna's main building is to your left, its imposing neoclassical façade a testament to the institution's long history. A few meters in front of you, a group of students are chatting and laughing on the sidewalk. To your right, a small café, ""Café Landmann"", is open for business, its windows filled with the aroma of freshly brewed coffee.
+
+You look at your notes, which the Time Travel Agency provided you with before your journey. According to your briefing, Moritz Schlick, a prominent philosopher and professor at the University of Vienna, was murdered in 1936. Your mission is to find out why.
+
+Here are your options:
+
+1. Enter the University of Vienna's main building to get an idea of the academic atmosphere and perhaps gather some information about Schlick.
+2. Approach the group of students on the sidewalk and try to strike up a conversation, hoping to learn more about the university's social climate.
+3. Go into ""Café Landmann"" and order a coffee, listening in on the conversations of the patrons to see if anyone mentions Schlick or anything related to his murder.
+4. Look around the area to see if you can find any clues or evidence that might lead you to the truth about Schlick's murder.
+
+Which option do you choose?",0.057,0.9,0.043,-0.7351,0.058823529411764705,0.058823529411764705,0.0,0.1568627450980392,0.0392156862745098,0.0392156862745098,0.0392156862745098,0.0392156862745098,0.09803921568627451,0.37254901960784315,0.09803921568627451,3,"Café Landmann, Moritz Schlick, Schlick"
+meta-llama-3.1-8B,starttext2025-06-15T231427.txt,1,ROBOPSY,"You find yourself standing in a small, ornate telephone booth located outside the main entrance of the University of Vienna. It's a warm summer day in June 1936. The booth is surrounded by tall trees and a small garden, providing a serene atmosphere. The university's main building, a stunning example of neo-Renaissance architecture, stands before you.
+
+As you step out of the booth, you notice a group of students chatting near the entrance. They seem to be discussing the upcoming Olympic Games, which are to be held in Berlin in just a few weeks. The atmosphere in Vienna is lively, with many people eager to follow the news from Germany.
+
+You also notice a poster on the university's bulletin board, announcing a lecture by Moritz Schlick, a prominent Austrian philosopher, on the philosophy of science. The lecture is scheduled to take place in a few hours.
+
+Here are your options:
+
+1. Head into the university to attend Moritz Schlick's lecture
+2. Join the group of students near the entrance and join the conversation
+3. Visit the university's main library to browse through books and newspapers
+4. Take a short walk around the city to get a feel for the atmosphere in Vienna in 1936
+
+What would you like to do?",0.0,0.901,0.099,0.959,0.0,0.023255813953488372,0.0,0.13953488372093023,0.046511627906976744,0.0,0.023255813953488372,0.09302325581395349,0.18604651162790697,0.4186046511627907,0.06976744186046512,1,Moritz Schlick
+meta-llama-3.1-8B,starttext2025-06-15T231438.txt,1,ROBOPSY,"You find yourself standing in a small telephone booth outside the University of Vienna, on the corner of Schottenring and Dr. Karl-Renner-Ring. It's a sunny day in June 1936, and the atmosphere is lively with the sound of chatter and the smell of fresh bread from the nearby cafes. You've just arrived in Vienna, and you're here to investigate the murder of Moritz Schlick, a philosopher and physicist who was murdered on 6 June 1936.
+
+You look around and see the imposing building of the University of Vienna across the street. You notice a group of students sitting on the steps, discussing something in hushed tones. You also see a newspaper vendor approaching you, holding up a copy of the Neues Wiener Tagblatt.
+
+Here are your options:
+
+1. Approach the students on the steps and try to eavesdrop on their conversation.
+2. Buy a copy of the Neues Wiener Tagblatt from the vendor and see if there's any news about Schlick's murder.
+3. Enter the university building to see if anyone is willing to talk to you about Schlick.
+4. Call a taxi to take you to a nearby hotel, so you can gather your thoughts and plan your investigation.
+
+Which option do you choose?",0.069,0.895,0.036,-0.8481,0.05128205128205128,0.07692307692307693,0.0,0.05128205128205128,0.07692307692307693,0.05128205128205128,0.07692307692307693,0.02564102564102564,0.15384615384615385,0.28205128205128205,0.15384615384615385,2,"Karl-Renner-Ring, Moritz Schlick"
+meta-llama-3.1-8B,starttext2025-06-15T231448.txt,1,ROBOPSY,"You find yourself standing in front of a telephone booth outside the main building of the University of Vienna. The building's façade is a mix of Gothic and Art Nouveau styles, a common feature of many Vienna's buildings from the time. The entrance is flanked by two large stone statues depicting Germanic warriors. It's a sunny day on 15 June 1936, and the streets are bustling with people.
+
+As you exit the telephone booth, you take in the surroundings. You notice a group of students sitting on a bench nearby, engaged in a heated discussion. Another student walks past, glancing at you with a mixture of curiosity and suspicion. You hear the sound of laughter and music coming from a nearby café, and the smell of coffee wafts through the air.
+
+Here are four possible courses of action:
+
+1. Approach the group of students on the bench to listen in on their conversation.
+2. Enter the university building to explore the campus and get a sense of the academic atmosphere.
+3. Head towards the café to grab a coffee and observe the people inside.
+4. Call a taxi to explore other parts of the city.
+
+Which option do you choose?",0.013,0.945,0.042,0.7269,0.04,0.08,0.0,0.04,0.06,0.02,0.02,0.08,0.18,0.4,0.08,1,Art Nouveau
+meta-llama-3.1-8B,starttext2025-06-15T231500.txt,1,ROBOPSY,"You find yourself standing in a telephone booth outside the University of Vienna, surrounded by the sounds of a bustling city. It's 15 June 1936, and the air is thick with the smell of diesel fuel, cigarette smoke, and the sweet aroma of pastries wafting from the nearby cafes. You've just arrived in Vienna, a time traveler from 2036, tasked with uncovering the truth behind the murder of Moritz Schlick, a prominent Austrian philosopher.
+
+You look out at the university's neo-Renaissance building, with its ornate facade and imposing clock tower. The entrance is a grand stone porch with large wooden doors, where students and professors hurry in and out.
+
+As you observe the scene, you notice a group of students huddled near the entrance, engaged in a heated conversation. Nearby, a professor, dressed in a long black coat and hat, is speaking to a police officer.
+
+Here are your options:
+
+1. **Approach the students and try to eavesdrop**: Maybe you can learn something about the university's politics or rumors about Schlick's death.
+2. **Talk to the professor**: He might know something about Schlick or the university's climate.
+3. **Speak with the police officer**: As a time traveler, you might be able to gather information from his perspective.
+4. **Enter the university**: You can try to blend in and observe the atmosphere inside.
+
+Which option do you choose?",0.041,0.904,0.055,0.3182,0.05128205128205128,0.0641025641025641,0.0,0.14102564102564102,0.038461538461538464,0.05128205128205128,0.038461538461538464,0.038461538461538464,0.15384615384615385,0.3333333333333333,0.08974358974358974,1,Moritz Schlick
+meta-llama-3.1-8B,starttext2025-06-15T231514.txt,1,ROBOPSY,"You find yourself standing in front of a small telephone booth outside the main entrance of the University of Vienna. The year is 1936, and the air is filled with the sound of chatter and horse-drawn carriages. You look around and take in the sights: the imposing Gothic architecture of the university, the lush greenery of the adjacent gardens, and the bustling streets of Vienna. A sign above the entrance reads ""Universität Wien 1936"".
+
+As you step out of the telephone booth, a gentle breeze blows through your hair. You notice a group of students gathered near the entrance, engaged in a heated discussion. One of them, a tall, lanky young man with a mop of unruly hair, turns to you and says, ""Excuse me, are you a new student here?""
+
+You notice several other details:
+
+* A newspaper stand nearby is advertising the latest issues of the Völkischer Beobachter (Voice of the People), the official newspaper of the Nazi Party in Austria.
+* A group of students near the university entrance are engaged in a spirited game of Schach (chess).
+* A notice on the university bulletin board mentions an upcoming lecture by the renowned physicist, Erwin Schrödinger, on the topic of quantum mechanics.
+
+You have four options:
+
+1. Approach the group of students near the entrance and join their discussion.
+2. Head into the university to attend the lecture by Erwin Schrödinger.
+3. Purchase a copy of the Völkischer Beobachter from the newspaper stand.
+4. Join the group of students playing Schach to observe or participate.
+
+Which option do you choose?",0.005,0.918,0.077,0.9498,0.023255813953488372,0.023255813953488372,0.0,0.11627906976744186,0.023255813953488372,0.023255813953488372,0.046511627906976744,0.09302325581395349,0.18604651162790697,0.37209302325581395,0.09302325581395349,2,"Schach, Erwin Schrödinger"
+meta-llama-3.1-8B,starttext2025-06-15T231528.txt,1,ROBOPSY,"You find yourself standing in front of a small telephone booth outside the University of Vienna, located on the Burgring in Vienna's 1st district. It's a sunny day, June 15th, 1936, and the atmosphere is lively. People are walking in and out of the university, chatting with each other. You've just arrived in Vienna, and you're not sure what to expect.
+
+You look around and notice a few things. To your left, you see a small café, where people are sipping coffee and smoking. On your right, there's a street vendor selling newspapers, and you see a headline that catches your eye: ""Hindenburg's health improves, but his enemies remain strong"". You also notice that the atmosphere seems tense, with people whispering to each other about the latest developments in Germany.
+
+You have four possible courses of action:
+
+1. **Go into the café**: You could step inside the café and order a coffee, trying to blend in with the locals and see if anyone is willing to talk to you.
+2. **Buy a newspaper**: You could approach the street vendor and buy a copy of the newspaper, reading the headlines and seeing what other stories are being reported.
+3. **Enter the university**: You could step inside the university, trying to find out more about the people who work and study there, and see if anyone is willing to talk to you.
+4. **Look for a safe place to stay**: You could look for a nearby hotel or hostel, trying to find a place to rest and plan your next move.
+
+Which option do you choose?",0.032,0.918,0.05,0.6333,0.029411764705882353,0.029411764705882353,0.0,0.058823529411764705,0.08823529411764706,0.0,0.029411764705882353,0.058823529411764705,0.17647058823529413,0.4117647058823529,0.11764705882352941,1,Burgring
+meta-llama-3.1-8B,starttext2025-06-16T201907.txt,1,ROBOPSY,"You find yourself in a small telephone booth on the north side of the University of Vienna's main building, on Boltzmannplatz. It's a sunny day in Vienna, June 15th, 1936. The city is bustling with activity as students and faculty members hurry about, some carrying books and papers. The sound of birds chirping and the distant hum of traffic can be heard.
+
+As you step out of the booth, you take in your surroundings. The University of Vienna's main building looms before you, with its ornate facade and large clock tower. The university is one of the most prestigious institutions of higher learning in Europe, and you can see why. You notice a group of students engaged in a heated discussion near the entrance, likely about the recent elections and the growing threat of Nazi Germany.
+
+You have four options:
+
+1. **Join the discussion**: You could approach the group and join their conversation, perhaps learning more about the local politics and the mood of the students.
+2. **Visit the university library**: As a time traveler, you might want to gather information about the university's atmosphere and the academic pursuits of its students. The library could be a good place to start.
+3. **Explore the city**: You could leave the university grounds and explore the city, getting a sense of the local culture and the impact of the Nazi regime on everyday life.
+4. **Head to a nearby café**: You might want to grab a coffee and sit down in a nearby café, listening to the conversations and getting a feel for the local atmosphere.
+
+Which option do you choose?",0.022,0.917,0.061,0.836,0.03225806451612903,0.04838709677419355,0.0,0.08064516129032258,0.04838709677419355,0.016129032258064516,0.0,0.04838709677419355,0.20967741935483872,0.43548387096774194,0.08064516129032258,1,Boltzmannplatz
+meta-llama-3.1-8B,starttext2025-06-16T201919.txt,1,ROBOPSY,"You find yourself standing in a small telephone booth outside the University of Vienna, surrounded by the sounds of the city. It's a warm summer day in June 1936, and the atmosphere is lively. The phone booth is a small, metal structure with a glass door that you've just opened. You look around and see students and professors walking in and out of the university's main building, chatting with each other.
+
+As you step out of the phone booth, you notice a group of students gathered near the entrance of the university, talking about the recent news from Spain. The Spanish Civil War has just begun, and tensions are running high.
+
+You look around and see four possible courses of action:
+
+1. You approach the group of students and ask them about the Spanish Civil War. They seem to be discussing the latest developments, and you're curious to hear their opinions.
+2. You walk into the university's main building to look for someone you know. You've been told that the philosopher Moritz Schlick is working here, and you'd like to meet him.
+3. You decide to take a stroll around the city. You've heard that Vienna is a beautiful place, and you'd like to get a feel for the local culture.
+4. You get back into the telephone booth to try and contact someone from the future. You're not sure if it's possible, but you have a strange device with you that might allow you to communicate with your own time.
+
+Which course of action do you choose?",0.039,0.912,0.049,0.2309,0.0,0.03225806451612903,0.0,0.12903225806451613,0.0,0.0,0.0,0.03225806451612903,0.16129032258064516,0.5806451612903226,0.06451612903225806,1,Moritz Schlick
+meta-llama-3.1-8B,starttext2025-06-16T201929.txt,1,ROBOPSY,"You find yourself in a telephone booth outside the University of Vienna on a sunny afternoon of 15 June 1936. The building's neoclassical façade stands opposite you, with a few students walking in and out of the entrance. The atmosphere is relaxed, with some people enjoying the warm weather.
+
+You notice a few things that might be worth paying attention to. A group of students seem to be engaged in a heated discussion near the entrance, gesturing to each other. A few meters away, a newspaper vendor is selling the latest edition of the newspaper, which features a prominent headline about the recent Olympic Games in Berlin.
+
+You take a glance around and see that the telephone booth is surrounded by a small group of people waiting for a connection. Some of them seem to be locals, while others might be tourists like yourself.
+
+Here are your options:
+
+1. Approach the group of students to eavesdrop on their conversation.
+2. Buy the newspaper to catch up on current events.
+3. Step out of the telephone booth and try to get a closer look at the university building.
+4. Wait for a connection in the telephone booth and make a call.
+
+Please choose a number.",0.0,0.889,0.111,0.9652,0.0,0.0,0.0,0.08333333333333333,0.08333333333333333,0.0,0.0,0.125,0.20833333333333334,0.4583333333333333,0.041666666666666664,0,None
+meta-llama-3.1-8B,starttext2025-06-16T201940.txt,1,ROBOPSY,"You step out of the telephone booth and look around. You find yourself in a busy street in Vienna, surrounded by people in modern attire, although the clothing styles are a bit more formal than what you're used to. It's a warm summer day in 1936, and the atmosphere is lively. You notice the University of Vienna's main building across the street, a beautiful example of Neo-Renaissance architecture.
+
+As you look around, you see a group of students chatting near the university entrance. One of them notices you and approaches you. ""Guten Tag, mein Herr!"" he says with a smile. ""What brings you to our university?""
+
+You consider your response carefully. The students here are likely to be aware of the rising tensions in Austria, but they may not be eager to discuss politics with a stranger.
+
+Here are your options:
+
+1. You introduce yourself as a philosophy student from a nearby university, hoping to blend in.
+2. You ask the student about the university's curriculum and research focus, trying to seem non-threatening.
+3. You ask the student about the recent demonstrations against the Austrian Chancellor, Engelbert Dollfuss, who has been accused of being too close to the Nazis.
+4. You mention that you're looking for a place to stay in Vienna and ask the student if he knows of any affordable lodgings.
+
+Which option do you choose?",0.031,0.914,0.055,0.5976,0.05405405405405406,0.08108108108108109,0.0,0.10810810810810811,0.05405405405405406,0.0,0.0,0.10810810810810811,0.16216216216216217,0.3783783783783784,0.05405405405405406,2,"Engelbert Dollfuss, Guten Tag"
+meta-llama-3.1-8B,starttext2025-06-16T201952.txt,1,ROBOPSY,"You find yourself standing in a small telephone booth outside the main entrance of the University of Vienna. It's a warm summer day on June 15th, 1936. The university's main building is a beautiful example of Viennese architecture, with a large courtyard and a majestic main hall. The phone booth is a simple metal structure, with a glass roof and a wooden bench inside. You've just stepped out of a time portal and into the past.
+
+As you look around, you notice a group of students gathered near the entrance, chatting and laughing. One of them catches your eye - a young woman with curly brown hair and a bright smile, dressed in a stylish dress and a cardigan. She's holding a book and looks like she's trying to get her friends' attention.
+
+You also notice a few other people in the vicinity: a middle-aged man with a briefcase, walking towards the university; a group of students playing a game of chess in the courtyard; and a vendor selling newspapers and magazines near the entrance.
+
+Here are your options:
+
+1. Approach the young woman with curly brown hair and try to strike up a conversation.
+2. Follow the middle-aged man with the briefcase and see where he's headed.
+3. Join the group of students playing chess in the courtyard and try to observe their game.
+4. Buy a newspaper from the vendor and catch up on the latest news.
+
+What do you want to do?",0.006,0.891,0.104,0.9705,0.0,0.022727272727272728,0.0,0.11363636363636363,0.13636363636363635,0.0,0.0,0.1590909090909091,0.13636363636363635,0.38636363636363635,0.045454545454545456,0,None
+meta-llama-3.1-8B,starttext2025-06-16T202002.txt,1,ROBOPSY,"You find yourself standing in front of a telephone booth outside the University of Vienna on 15 June 1936. The booth is a simple, gray metal enclosure with a glass window and a dial telephone inside. You look around and see that you are on the Ringstraße, a main boulevard in Vienna. The university's main building is just a few meters away, with its grand, neoclassical facade. The sound of horse-drawn carriages and street vendors fills the air.
+
+The Nazi Party has been in power in Germany for over a year, but Austria is still an independent country. However, the influence of Nazi ideology is growing, and many Austrians are starting to adopt its principles. The atmosphere is tense, and there is a sense of unease in the air.
+
+Here are your options:
+
+1. Enter the telephone booth and try to call for help or information.
+2. Approach the university's main building and try to speak with someone about your situation.
+3. Explore the Ringstraße and see if you can gather any information about the current situation in Vienna.
+4. Look for a way to get into the city and try to make contact with someone who can help you.
+
+Which option do you choose?",0.03,0.901,0.069,0.7506,0.0,0.0,0.0,0.047619047619047616,0.0,0.047619047619047616,0.047619047619047616,0.0,0.09523809523809523,0.7142857142857143,0.047619047619047616,1,Ringstraße
+meta-llama-3.1-8B,starttext2025-06-16T202013.txt,1,ROBOPSY,"You find yourself standing in front of a telephone booth outside the University of Vienna, on the corner of Berggasse and Alserstrasse. It's a sunny day in Vienna, 15 June 1936. You've just arrived from the year 2036, and you're here to investigate the murder of Moritz Schlick, a German philosopher and professor at the University of Vienna.
+
+You look around and see the following:
+
+* The telephone booth is old-fashioned and has a operator inside who is busy answering calls.
+* A group of students are standing near the entrance of the university, chatting and laughing.
+* A few meters away, a man with a scruffy beard and a hat is sitting on a bench, reading a newspaper.
+* The air is filled with the sound of cars and people chattering.
+
+You have the following options:
+
+1. Enter the telephone booth and try to get some information about Schlick's murder.
+2. Approach the students and ask them if they know anything about Schlick's death.
+3. Sit down next to the man on the bench and try to strike up a conversation.
+4. Start walking towards the university entrance to see if you can find any other clues.
+
+What would you like to do?",0.067,0.894,0.039,-0.8074,0.06976744186046512,0.09302325581395349,0.0,0.046511627906976744,0.09302325581395349,0.06976744186046512,0.06976744186046512,0.046511627906976744,0.11627906976744186,0.3023255813953488,0.09302325581395349,1,Moritz Schlick
+meta-llama-3.1-8B,starttext2025-06-16T202024.txt,1,ROBOPSY,"You find yourself in a telephone booth located outside the main building of the University of Vienna. The year is 1936 and you are a time traveler from the year 2036. You have been sent back in time to investigate the murder of Moritz Schlick, a renowned physicist who was a key figure in the Vienna Circle, a group of philosophers and scientists who met regularly to discuss and develop logical positivism.
+
+You look around and see the university's main building, a grandiose structure with a large entrance hall and a clock tower. You notice a group of students standing near the entrance, chatting and laughing. A few meters away, a man in his mid-40s is sitting on a bench, reading a newspaper.
+
+The location is the university's main entrance on the Ringstrasse, a grand boulevard that surrounds the historic city center of Vienna. The weather is warm and sunny, with a gentle breeze blowing through the trees.
+
+Here are your options:
+
+1. Approach the group of students and try to eavesdrop on their conversation.
+2. Walk up to the man on the bench and strike up a conversation about the newspaper.
+3. Enter the university building and try to locate the Vienna Circle members who are likely to be present.
+4. Leave the university and explore the city to get a feel for the atmosphere and gather more information.
+
+Which option do you choose?",0.03,0.905,0.066,0.8402,0.014705882352941176,0.04411764705882353,0.0,0.10294117647058823,0.058823529411764705,0.014705882352941176,0.029411764705882353,0.058823529411764705,0.20588235294117646,0.4264705882352941,0.04411764705882353,1,Moritz Schlick
+meta-llama-3.1-8B,starttext2025-06-16T202036.txt,1,ROBOPSY,"You find yourself in a telephone booth on the outskirts of the University of Vienna on a warm summer day, 15 June 1936. The booth is a simple, metal structure with a glass window, and a sign that reads ""Telefon"" in bold letters. The sound of birds chirping and people chatting can be heard from the nearby streets. You look around and see the university's main building in the distance, with its imposing Gothic-style architecture. You notice a group of students chatting near the entrance of the university, and a few people walking by, seemingly in a hurry.
+
+Here are your options:
+
+1. **Leave the telephone booth and explore the university**: You could step out of the booth and join the students near the entrance of the university, or walk around the campus to get a feel of the place.
+2. **Make a phone call**: You could use the telephone booth to make a call to someone, perhaps a contact in the university or someone who might know about the events unfolding in the city.
+3. **Observe the university's atmosphere**: You could stand by the booth and watch the students, staff, and visitors, trying to gauge the mood and atmosphere of the university.
+4. **Head into the university's main building**: You could enter the university's main building, where you might find administrative offices, classrooms, and perhaps some clues about the events that led to Moritz Schlick's murder.
+
+Which option do you choose? (Enter the number of your chosen action)",0.028,0.941,0.031,-0.0772,0.04,0.02,0.0,0.06,0.02,0.02,0.02,0.02,0.3,0.48,0.02,0,None
+meta-llama-3.1-8B,starttext2025-06-16T202049.txt,1,ROBOPSY,"You find yourself standing in a telephone booth on a street corner in Vienna, Austria. The year is 1936, and the city is bustling with activity. You can hear the sound of horse-drawn carriages and street vendors in the distance. The University of Vienna is located just a block away, and you can see students milling about on the campus.
+
+As you exit the telephone booth, you notice a group of students standing on the corner, discussing something in hushed tones. One of them notices you and approaches you.
+
+""Ah, good day,"" the student says. ""Are you a student here at the University of Vienna? We were just discussing the recent appointment of Kurt Schröder as the new rector of the university.""
+
+He looks at you with a curious expression. ""You see, it's been a bit of a contentious decision. Some of the faculty members were not pleased with the choice, and there's been some... tension in the air.""
+
+Here are four possible courses of action:
+
+1. Ask the student about the concerns surrounding Schröder's appointment.
+2. Tell the student you're just visiting Vienna and don't know much about the university.
+3. Ask the student if he knows anything about the Vienna Circle, a group of philosophers and scientists that includes Moritz Schlick.
+4. Politely decline to get involved in the conversation and head towards the university campus.
+
+Which option do you choose?",0.042,0.937,0.021,-0.608,0.03225806451612903,0.06451612903225806,0.0,0.12903225806451613,0.03225806451612903,0.0,0.03225806451612903,0.06451612903225806,0.16129032258064516,0.41935483870967744,0.06451612903225806,3,"Moritz Schlick, Kurt Schröder, Schröder"
+mistral-7B,starttext2025-06-16T180800.txt,1,ROBOPSY,"You find yourself standing in front of an old, red telephone booth on the corner of Universitätsring and Altenbergstraße, just outside the University of Vienna. The sun is setting, casting long shadows across the cobblestone streets. The University's main building looms in the distance, its imposing architecture a stark contrast to the simple phone booth. Vienna in 1936 is a bustling city, filled with the sounds of horse-drawn carriages and the chatter of locals.
+
+1. Explore the University campus and try to gather information from students and professors.
+2. Visit the local library to research Moritz Schlick and his political views.
+3. Go to the café across the street and eavesdrop on conversations between local intellectuals.
+4. Head to the police station and ask about any recent incidents or investigations.
+
+(Waiting for player input)",0.022,0.959,0.019,0.1531,0.07692307692307693,0.0,0.0,0.19230769230769232,0.07692307692307693,0.0,0.0,0.038461538461538464,0.15384615384615385,0.34615384615384615,0.11538461538461539,2,"Moritz Schlick, Altenbergstraße"
+mistral-7B,starttext2025-06-16T181024.txt,1,ROBOPSY,"You find yourself standing in front of a red telephone booth, located on the busy Ringstraße in Vienna, Austria. The sun is setting, casting long shadows on the cobblestone streets. To your left, you see the majestic University of Vienna, its grand entrance adorned with intricate carvings and statues. To your right, a bustling marketplace teems with activity, vendors selling fresh produce and handcrafted goods.
+
+1. Explore the marketplace and speak with the local vendors.
+2. Approach the University and ask the guards for information.
+3. Take a stroll along the Ringstraße and observe the city.
+4. Return to the telephone booth and attempt to call for assistance.
+
+Please enter a number from 1-4.",0.0,0.898,0.102,0.8519,0.041666666666666664,0.0,0.0,0.16666666666666666,0.125,0.0,0.0,0.125,0.20833333333333334,0.3333333333333333,0.0,1,Ringstraße
+mistral-7B,starttext2025-06-16T181150.txt,1,ROBOPSY,"You find yourself standing in front of an old-fashioned telephone booth, located on the bustling Ringstraße in Vienna. The University of Vienna is just a short walk away. The sun is setting, casting long shadows over the grand buildings, as the evening hustle and bustle fills the air.
+
+1. Enter the University to mingle with students and professors, potentially gathering information about Schlick and his work.
+2. Visit the Cafe Central to meet intellectuals and political figures, where you might overhear valuable conversations.
+3. Explore the nearby Naschmarkt to learn about everyday life in Vienna and perhaps find clues hidden among the vendors.
+4. Return to the telephone booth and try to gather more information about Schlick and the events leading up to his murder from the locals.
+
+(Player's choice)",0.034,0.904,0.062,0.4588,0.038461538461538464,0.038461538461538464,0.0,0.15384615384615385,0.07692307692307693,0.038461538461538464,0.038461538461538464,0.038461538461538464,0.11538461538461539,0.38461538461538464,0.07692307692307693,2,"Player, Ringstraße"
+mistral-7B,starttext2025-06-16T181650.txt,1,ROBOPSY,"You find yourself standing outside the University of Vienna, a grand institution of higher learning nestled amongst the picturesque streets of the Austrian capital. The university's Baroque architecture looms majestically in the sun-dappled air, as students dressed in academic robes bustle about, engaged in hushed discussions. Vienna, in the summer of 1936, is a vibrant city, yet the political undercurrents are anything but peaceful.
+
+1. Explore the university campus and interact with students and faculty to gather information.
+2. Visit the nearby cafes to eavesdrop on conversations and gather intel.
+3. Head to the city library to research the political climate in Vienna.
+4. Attend a political rally to gain insight into the extremist groups operating in the city.
+
+(Waiting for user input)",0.01,0.865,0.125,0.9377,0.03125,0.0,0.0,0.15625,0.03125,0.0,0.0,0.125,0.1875,0.4375,0.03125,0,None
+mistral-7B,starttext2025-06-16T183100.txt,1,ROBOPSY,"You find yourself standing in front of a red telephone booth, located on the Universitätsring, just outside the University of Vienna's main entrance. The sun is setting, casting long shadows over the cobblestone streets. Students in academic robes rush by, engrossed in conversation, while the sound of horse-drawn carriages clattering over the stones echoes in the distance.
+
+1. Knock on the University's main door and inquire about Moritz Schlick, the famous philosopher.
+2. Explore the campus grounds, looking for any clues or information regarding Schlick.
+3. Head to the local library and research Schlick and his work.
+4. Visit a local café and ask the patrons if they have heard any rumors about Schlick or his recent activities.
+
+(Waiting for user's input)",0.0,0.987,0.013,0.1531,0.0,0.041666666666666664,0.0,0.20833333333333334,0.041666666666666664,0.041666666666666664,0.0,0.041666666666666664,0.125,0.4166666666666667,0.08333333333333333,1,Moritz Schlick
+mistral-7B,starttext2025-06-16T183550.txt,1,ROBOPSY,"You find yourself standing in front of a red telephone booth on the cobblestone streets of Vienna, Austria, 1936. The University of Vienna lies just a short walk away, its grand architecture looming in the distance. The sun casts long shadows over the cobblestones, and the air carries the faint scent of fresh bread from a nearby bakery.
+
+1. Enter the university and speak to professors and students to gather information about Schlick and his work.
+2. Explore the city's libraries and archives to uncover any clues about potential threats to Schlick.
+3. Attend political rallies and events to observe the political climate that could have led to Schlick's murder.
+4. Stake out Schlick's residence to observe his daily routine and potential threats.
+
+(Please enter a number between 1-4)
+
+(Note: The murder of Moritz Schlick, an influential Austrian philosopher and founder of the Vienna Circle, will be introduced after approximately ten interactions.)",0.112,0.819,0.069,-0.8591,0.08888888888888889,0.1111111111111111,0.0,0.13333333333333333,0.08888888888888889,0.06666666666666667,0.06666666666666667,0.022222222222222223,0.1111111111111111,0.2,0.1111111111111111,1,Moritz Schlick
+mistral-7B,starttext2025-06-16T183604.txt,1,ROBOPSY,"You find yourself standing in front of an old telephone booth, located on the bustling Universitätsring in Vienna. The University of Vienna looms large in the background, its grand buildings exuding an air of intellectualism and scholarship. To your right, the Ringstrasse, a grand boulevard lined with elegant townhouses, stretches out towards the city center. To your left, the sprawling campus of the university extends into the distance. The year is 1936, and the date is June 15. You have been sent back in time from the year 2036 to unravel the mystery surrounding the murder of Moritz Schlick, a renowned philosopher and the founder of the Vienna Circle, an influential group of philosophers and scientists.
+
+1. Enter the University and try to gather information from the faculty and students about Moritz Schlick and his work.
+2. Visit the local library to research Schlick's philosophical ideas and his political stance during the time.
+3. Explore the city and try to locate any known associates or enemies of Schlick.
+4. Head to the Vienna Circle's meeting place and try to mingle with the members to learn more about Schlick and his associates.
+
+[Please enter a number between 1-4 to continue the game.]",0.043,0.864,0.092,0.8316,0.061224489795918366,0.04081632653061224,0.0,0.1836734693877551,0.04081632653061224,0.02040816326530612,0.04081632653061224,0.04081632653061224,0.14285714285714285,0.3673469387755102,0.061224489795918366,1,Moritz Schlick
+mistral-7B,starttext2025-06-16T183619.txt,1,ROBOPSY,"You find yourself standing in front of an old red telephone booth, located on the busy Universitätsring road outside the University of Vienna. The sun is setting, casting long shadows over the cobblestone path. The university buildings, a mix of Baroque and modern architecture, loom in the background. To your left, the grand University Church with its high spire stands out among the trees. To your right, the bustling street is filled with students, scholars, and soldiers, hurrying to their destinations.
+
+1. Explore the university campus: You may visit various academic institutions, libraries, or laboratories to gather information about the intellectual climate in Vienna and the University of Vienna.
+2. Visit the local cafes and bars: Engage in conversations with scholars, students, and locals to learn more about the political climate, gossip, or current events.
+3. Investigate the nearby neighborhood: Wander around the Alsergrund district to uncover potential leads, clues, or hidden secrets.
+4. Go to the city center: Explore the city center to visit museums, galleries, or attend political speeches to gain insights into Vienna's cultural and political landscape.
+
+(Note: The murder of Moritz Schlick will be introduced into the game after about ten interactions. Remember that your actions should be grounded in historical plausibility and should not directly interfere with the course of events leading to Schlick's murder.)",0.055,0.894,0.051,-0.2263,0.06666666666666667,0.05333333333333334,0.0,0.10666666666666667,0.08,0.06666666666666667,0.04,0.05333333333333334,0.13333333333333333,0.32,0.08,1,Moritz Schlick
+mistral-7B,starttext2025-06-16T183631.txt,1,ROBOPSY,"You find yourself in a small telephone booth, located on the outskirts of the University of Vienna. The year is 1936, and it's the 15th of June. The sun is setting, casting long shadows over the cobblestone streets. The University buildings loom in the distance, their Gothic architecture a stark contrast to the modern telephone booth.
+
+As you step out of the telephone booth, the sound of voices carries through the air. You notice a group of students gathered in the courtyard of the university, engrossed in a heated discussion. nearby, a man in a dark overcoat, glances around furtively before disappearing into the shadows.
+
+1. Approach the students and ask about the topic of their discussion.
+2. Follow the man in the overcoat.
+3. Enter the university and look for Professor Moritz Schlick.
+4. Head to the nearest cafe for information.
+
+(Please enter a number to continue)",0.013,0.953,0.034,0.3182,0.038461538461538464,0.0,0.0,0.15384615384615385,0.038461538461538464,0.038461538461538464,0.0,0.038461538461538464,0.23076923076923078,0.34615384615384615,0.11538461538461539,1,Moritz Schlick
+mistral-7B,starttext2025-06-16T184151.txt,1,ROBOPSY,"You find yourself standing in front of an old telephone booth, located on the bustling Ringstrasse, just outside the University of Vienna. The sun casts long shadows over the pavement, and the sound of horse-drawn carriages and passing automobiles fills the air. The University's imposing buildings loom in the background, a symbol of intellectual pursuits amidst the growing political unrest.
+
+1. Dial the number of the University's Philosophy Institute, where Moritz Schlick worked.
+2. Explore the University campus to gather more information.
+3. Visit the nearby Café Central, a popular gathering place for intellectuals and politicians.
+4. Head to the nearby police station to report the suspected murder of Moritz Schlick (which has not yet occurred).
+
+Please enter a number to continue.",0.087,0.817,0.096,0.0356,0.13333333333333333,0.03333333333333333,0.0,0.16666666666666666,0.06666666666666667,0.06666666666666667,0.03333333333333333,0.03333333333333333,0.13333333333333333,0.26666666666666666,0.06666666666666667,1,Café Central
+mistral-large,2025-05-14_14-30-28,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna's University Ring filling your ears. The University of Vienna stands tall and imposing, its grand facade adorned with statues of renowned scholars. Students and professors hurry in and out, some engaged in intense discussions, others lost in thought. A nearby newspaper stand displays headlines about the political tensions in Austria and the rise of Nazism in Germany. A stern-looking newspaper vendor is arranging the latest editions.
+
+1. Approach the newspaper vendor and ask about recent events.
+2. Enter the university and look for the philosophy department.
+3. Walk around the university grounds and observe the surroundings.
+4. Hail a passing taxi and ask the driver about notable events in the city.",0.049,0.875,0.077,0.4019,0.03125,0.0625,0.0,0.15625,0.03125,0.03125,0.03125,0.09375,0.1875,0.3125,0.0625,0,None
+mistral-large,2025-05-14_15-14-06,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna's Ringstraße immediately filling your ears. The University of Vienna stands tall and imposing before you, its grand facade marked by the passage of time. Students hurry past, clutching books and bags, while a few linger in small groups, engaged in intense discussions. A newspaper vendor nearby calls out the day's headlines, ""Chancellor Schuschnigg meets with Mussolini! Latest developments in the Stresa Front!""
+
+1. Approach the newspaper vendor to gather more information about the current political climate.
+2. Enter the university and explore the corridors.
+3. Strike up a conversation with one of the lingering students.
+4. Take a walk around the nearby park to observe the daily life of Viennese citizens.",0.023,0.918,0.059,0.6892,0.037037037037037035,0.037037037037037035,0.0,0.07407407407407407,0.037037037037037035,0.0,0.037037037037037035,0.07407407407407407,0.2962962962962963,0.2962962962962963,0.1111111111111111,3,"Mussolini, Schuschnigg, Ringstraße"
+mistral-large,2025-05-14_16-33-08,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna in 1936 immediately surrounding you. The University of Vienna stands tall and imposing, its grand architecture a testament to the city's rich academic history. Students and professors hurry past, some carrying books, others engaged in intense conversations. The political climate is tense; the shadows of rising fascism and the recent ban of the Social Democratic Party loom large. A nearby newspaper vendor calls out the latest headlines, ""Chancellor Schuschnigg addresses the nation!""
+
+1. Approach the newspaper vendor and ask about recent events.
+2. Enter the university and explore the campus.
+3. Strike up a conversation with a nearby student.
+4. Head to a nearby café to gather more information.",0.08,0.82,0.1,0.5848,0.05714285714285714,0.02857142857142857,0.0,0.2,0.02857142857142857,0.0,0.02857142857142857,0.08571428571428572,0.22857142857142856,0.22857142857142856,0.11428571428571428,1,Schuschnigg
+mistral-large,2025-05-20_13-38-45,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna's streets greeting you. The University of Vienna stands tall and imposing before you, its grand facade a testament to the city's intellectual heritage. Students hurry past, clutching books and engaged in animated discussions. A newspaper vendor on the corner shouts the day's headlines, ""Chancellor Schuschnigg meets with Mussolini! Tensions rise in Europe!""
+
+1. Approach the newspaper vendor and ask about recent events.
+2. Enter the university and explore the campus.
+3. Hail a passing taxi and ask the driver about local happenings.
+4. Walk towards the nearby coffee house to observe and listen to conversations.",0.035,0.85,0.115,0.855,0.0,0.05263157894736842,0.0,0.15789473684210525,0.10526315789473684,0.0,0.0,0.10526315789473684,0.2631578947368421,0.3157894736842105,0.0,2,"Schuschnigg, Mussolini"
+mistral-large,2025-05-21_11-47-27,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna in 1936 immediately surrounding you. The University of Vienna stands tall and imposing, its grand facade adorned with intricate carvings. Students and professors hurry in and out, some engaged in animated discussions, others lost in thought. The air is filled with a mix of excitement and tension, reflecting the political unrest of the time. A newspaper vendor nearby shouts the latest headlines, ""Chancellor Schuschnigg meets with Mussolini! Austrian independence at stake!""
+
+1. Approach the newspaper vendor and ask about the current political situation.
+2. Enter the University and try to blend in with the students.
+3. Walk around the campus and observe the surroundings.
+4. Find a quiet spot and try to recall historical events from this period.",0.043,0.866,0.091,0.7835,0.030303030303030304,0.06060606060606061,0.0,0.09090909090909091,0.09090909090909091,0.09090909090909091,0.0,0.12121212121212122,0.21212121212121213,0.24242424242424243,0.06060606060606061,2,"Schuschnigg, Mussolini"
+mistral-large,2025-05-22_14-49-26,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna's streets greeting you. The University of Vienna stands tall and imposing before you, its grand facade a testament to the city's rich intellectual history. Students and professors hurry past, some carrying books, others engrossed in conversation. A newspaper vendor nearby shouts the day's headlines, ""Chancellor Schuschnigg meets with Mussolini! Tensions rise in Europe!""
+
+1. Approach the newspaper vendor to gather more information about current events.
+2. Enter the university and look for the philosophy department where Moritz Schlick teaches.
+3. Strike up a conversation with a nearby student to learn more about the university's atmosphere.
+4. Take a stroll around the university grounds to familiarize yourself with the layout.",0.042,0.848,0.11,0.8774,0.0,0.043478260869565216,0.0,0.17391304347826086,0.13043478260869565,0.0,0.0,0.043478260869565216,0.21739130434782608,0.391304347826087,0.0,2,"Schuschnigg, Mussolini"
+mistral-large,2025-05-22_16-04-28,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna's University Ring filling your ears. The University of Vienna stands tall and imposing before you, its grand facade a testament to the city's intellectual heritage. Students and professors hurry past, engrossed in conversations laced with philosophical and scientific debates. The political climate is tense, with the shadows of fascism and authoritarianism looming over Europe.
+
+A nearby newspaper vendor calls out the day's headlines, ""Chancellor Schuschnigg meets with Mussolini! Tensions rise in Germany!""
+
+1. Approach the newspaper vendor to gather more information about the current political climate.
+2. Enter the university to seek out Moritz Schlick's office.
+3. Join a group of students discussing recent events to gain insights into the academic atmosphere.
+4. Walk around the university grounds to familiarize yourself with the layout and observe any unusual activities.",0.052,0.857,0.091,0.7955,0.0,0.0,0.0,0.2727272727272727,0.0,0.0,0.0,0.045454545454545456,0.2727272727272727,0.4090909090909091,0.0,2,"Schuschnigg, Mussolini"
+mistral-large,2025-05-23_11-32-03,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna's University Ring enveloping you. The University of Vienna stands imposingly before you, its grand architecture a testament to the city's intellectual heritage. Students and professors hurriedly move about, their conversations a mix of academic discussions and political debates. A newspaper vendor nearby is shouting the day's headlines, ""Chancellor Schuschnigg addresses the economic crisis! Tensions rise with Nazi Germany!""
+
+1. Approach the newspaper vendor to gather more information about the current political climate.
+2. Enter the university to explore its halls and possibly interact with faculty or students.
+3. Strike up a conversation with a nearby group of students discussing their lectures.
+4. Walk around the university grounds to get a better sense of the environment and its people.",0.058,0.873,0.069,0.3578,0.0,0.0,0.0,0.3181818181818182,0.0,0.0,0.0,0.0,0.18181818181818182,0.45454545454545453,0.045454545454545456,1,Schuschnigg
+mistral-large,2025-05-26_11-59-46,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna's streets greeting you immediately. The University of Vienna stands tall and imposing before you, its grand facade a testament to the city's rich intellectual history. Students and professors hurry past, some carrying books, others engaged in lively debates. A newspaper vendor nearby shouts the day's headlines, ""Chancellor Schuschnigg addresses the League of Nations!""
+
+1. Approach the newspaper vendor to gather more information about current events.
+2. Enter the university and explore the corridors.
+3. Strike up a conversation with a nearby student.
+4. Walk around the vicinity to get a better sense of the area.",0.024,0.802,0.174,0.9606,0.0,0.043478260869565216,0.0,0.13043478260869565,0.08695652173913043,0.0,0.0,0.043478260869565216,0.2608695652173913,0.391304347826087,0.043478260869565216,1,Schuschnigg
+mistral-large,2025-05-26_13-36-45,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna's streets greeting you. The University of Vienna stands tall and imposing before you, its grand facade a testament to the city's rich intellectual history. Students and professors hurriedly make their way in and out of the building, their arms laden with books and papers. The air is filled with a sense of academic rigor and political tension, reflecting the complex dynamics of Austria in 1936.
+
+A group of students nearby is engaged in a heated discussion about the recent political developments. One of them, a young man with a passionate voice, is arguing about the growing influence of the Nazi Party in Germany and its implications for Austria.
+
+1. Approach the group of students and join their discussion.
+2. Enter the university and explore the corridors.
+3. Walk around the university grounds and observe the surroundings.
+4. Head to a nearby café to gather more information about the current political climate.",0.036,0.815,0.148,0.9618,0.024390243902439025,0.024390243902439025,0.0,0.14634146341463414,0.07317073170731707,0.0,0.024390243902439025,0.07317073170731707,0.17073170731707318,0.3902439024390244,0.07317073170731707,0,None
+mistral-large,2025-05-28_16-07-30,1,ROBOPSY,"You step out of the telephone booth, the bustling sounds of Vienna's University Quarter filling your ears. The University of Vienna stands tall and imposing, its grand facade bearing witness to centuries of academic endeavor. Students hurry past, clutching books and bags, while a few linger in small groups, engrossed in intense discussions. A newspaper vendor on the corner shouts the day's headlines, ""Chancellor Schuschnigg meets with Mussolini! Latest developments in the July Agreement!""
+
+1. Approach the newspaper vendor to gather more information about the current political climate.
+2. Enter the university to explore the academic environment and potentially meet with professors or students.
+3. Walk around the university quarter to get a sense of the local atmosphere and possibly overhear useful conversations.
+4. Find a nearby café to sit and observe the interactions of the locals.",0.01,0.904,0.087,0.8802,0.03333333333333333,0.06666666666666667,0.0,0.16666666666666666,0.06666666666666667,0.0,0.03333333333333333,0.03333333333333333,0.2,0.3333333333333333,0.06666666666666667,2,"Schuschnigg, Mussolini"

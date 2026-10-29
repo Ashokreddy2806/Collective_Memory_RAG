@@ -6,12 +6,14 @@ from dotenv import load_dotenv
 # Resolve project root path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
-# Load environment variables from .env in project root
+# Load environment variables from .env in project root and config directory
 dotenv_path = PROJECT_ROOT / ".env"
+config_dotenv = PROJECT_ROOT / "config" / ".env"
+
 if dotenv_path.exists():
-    load_dotenv(dotenv_path=dotenv_path)
-else:
-    load_dotenv()
+    load_dotenv(dotenv_path=dotenv_path, override=True)
+if config_dotenv.exists():
+    load_dotenv(dotenv_path=config_dotenv, override=True)
 
 # Load YAML config
 config_path = PROJECT_ROOT / "config" / "config.yaml"
@@ -40,8 +42,8 @@ SPACY_DE = CONFIG.get("models", {}).get("spacy_de", "de_dep_news_trf")
 SPACY_EN_LIGHT = CONFIG.get("models", {}).get("spacy_en_light", "en_core_web_sm")
 MULTILINGUAL_NER = CONFIG.get("models", {}).get("multilingual_ner", "Babelscape/wikineural-multilingual-ner")
 EMBEDDINGS_MODEL = CONFIG.get("models", {}).get("embeddings", "sentence-transformers/all-MiniLM-L6-v2")
-LOCAL_LLM = CONFIG.get("models", {}).get("local_llm", "llama3")
-EVALUATOR_LLM = CONFIG.get("models", {}).get("evaluator_llm", "llama-3.3-70b-versatile")
+LOCAL_LLM = CONFIG.get("models", {}).get("local_llm", "openai/gpt-oss-20b")
+EVALUATOR_LLM = CONFIG.get("models", {}).get("evaluator_llm", "openai/gpt-oss-120b")
 
 # RAG settings
 CHUNK_SIZE = CONFIG.get("rag", {}).get("chunk_size", 800)

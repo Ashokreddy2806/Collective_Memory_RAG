@@ -6,10 +6,10 @@ from src import config
 
 def query_nvidia_api(
     prompt: str,
-    model: str = "meta/llama-3.1-8b-instruct",
+    model: str = "nvidia/nemotron-3.5-lightning-30b-a3b",
     temperature: float = 0.1,
     format_json: bool = False,
-    max_tokens: int = 1024
+    max_tokens: int = 4096
 ) -> str:
     """
     Directly queries NVIDIA AI Foundation Endpoints / NIM (https://integrate.api.nvidia.com/v1).
@@ -29,7 +29,8 @@ def query_nvidia_api(
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
         "temperature": temperature,
-        "max_tokens": max_tokens
+        "max_tokens": max_tokens,
+        "chat_template_kwargs": {"enable_thinking": False}
     }
     
     if format_json:
@@ -42,7 +43,7 @@ def query_nvidia_api(
 
 def query_groq_api(
     prompt: str,
-    model: str = "llama-3.1-8b-instant",
+    model: str = "openai/gpt-oss-20b",
     temperature: float = 0.1,
     format_json: bool = False
 ) -> str:
@@ -69,15 +70,15 @@ def query_llm(
 ) -> str:
     """
     Universal LLM query function:
-    1. Checks if NVIDIA_API_KEY is present -> Uses NVIDIA NIM (meta/llama-3.1-8b-instruct or meta/llama-3.3-70b-instruct).
-    2. Else if GROQ_API_KEY is present -> Uses Groq (llama-3.1-8b-instant or llama-3.3-70b-versatile).
+    1. Checks if NVIDIA_API_KEY is present -> Uses NVIDIA NIM.
+    2. Else if GROQ_API_KEY is present -> Uses Groq Cloud API.
     """
     nvidia_key = config.NVIDIA_API_KEY or os.environ.get("NVIDIA_API_KEY")
     groq_key = config.GROQ_API_KEY or os.environ.get("GROQ_API_KEY")
     
     # 1. Try NVIDIA API if configured
     if nvidia_key:
-        model = "meta/llama-3.3-70b-instruct" if role == "judge" else "meta/llama-3.1-8b-instruct"
+        model = "nvidia/nemotron-3.5-lightning-30b-a3b"
         try:
             return query_nvidia_api(prompt, model=model, temperature=temperature, format_json=format_json)
         except Exception as e:
@@ -89,7 +90,7 @@ def query_llm(
 
     # 2. Try Groq API
     if groq_key:
-        model = "llama-3.3-70b-versatile" if role == "judge" else "llama-3.1-8b-instant"
+        model = config.EVALUATOR_LLM if role == "judge" else config.LOCAL_LLM
         return query_groq_api(prompt, model=model, temperature=temperature, format_json=format_json)
         
     raise ValueError("No API key configured. Please set NVIDIA_API_KEY or GROQ_API_KEY in your .env file.")

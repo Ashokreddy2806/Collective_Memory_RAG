@@ -15,8 +15,8 @@ models:
   spacy_en_light: "en_core_web_sm"
   multilingual_ner: "Babelscape/wikineural-multilingual-ner"
   embeddings: "sentence-transformers/all-MiniLM-L6-v2"
-  local_llm: "llama3.2:latest"
-  evaluator_llm: "llama-3.3-70b-versatile"
+  local_llm: "openai/gpt-oss-20b"
+  evaluator_llm: "openai/gpt-oss-120b"
 
 rag:
   chunk_size: 800

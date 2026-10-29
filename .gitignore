@@ -5,6 +5,8 @@ __pycache__/
 *.so
 .Python
 env/
+venv/
+.venv/
 build/
 develop-eggs/
 dist/
@@ -25,27 +27,37 @@ wheels/
 .ipynb_checkpoints
 */.ipynb_checkpoints/*
 
-# Project Specific Data
+# Heavy Raw Data Directories & Vector DB Indexes
 data/archiv/
 data/historical_corpus/
 data/saved_chats/
 data/raw/
-data/output/
-name_ranking_german.csv
-ollama_extractions_batch.csv
-final_evaluated_results_batch.csv
+data/output/historical_rag_store/
+data/output/consolidated_rag_store/
+data/output/*.jsonl
 
-# API Keys
+# Specific Output Reports to keep tracked
+# (all_62_names_api_results.csv, all_62_names_api_results.json, interactive_audit_dashboard.html)
+
+# ==========================================
+# STRICT SECURITY: API Keys & Secrets
+# NEVER COMMIT .ENV OR CREDENTIALS TO GIT
+# ==========================================
 .env
+*.env
+.env.*
 config/.env
+config/*.env
+*.pem
+*.key
 
-# IDEs
+# IDEs & System files
 .vscode/
 .idea/
 .DS_Store
+Thumbs.db
 
 # Zip archives and backups
 *.zip
 *.tar.gz
 *.rar
-*.7z

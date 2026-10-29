@@ -1,0 +1,2860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vienna Circle RAG - Forensic Audit Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: #334155;
+            
+            --pass-color: #22c55e;
+            --pass-bg: rgba(34, 197, 94, 0.15);
+            --fail-color: #ef4444;
+            --fail-bg: rgba(239, 68, 68, 0.15);
+            --bypass-color: #64748b;
+            --bypass-bg: rgba(100, 116, 139, 0.15);
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            padding: 2rem;
+            line-height: 1.5;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        header {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1.5rem;
+        }
+        
+        h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.025em;
+        }
+        
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        
+        /* Stats Dashboard Section */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .stat-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stat-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.05em;
+        }
+        
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        
+        .progress-circle-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .progress-ring {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: conic-gradient(var(--pass-color) 50%, var(--border-color) 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .progress-ring::after {
+            content: '50%';
+            position: absolute;
+            width: 56px;
+            height: 56px;
+            background-color: var(--card-bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        
+        /* Filter Controls */
+        .filter-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .search-box {
+            flex-grow: 1;
+            min-width: 250px;
+            position: relative;
+        }
+        
+        .search-box input {
+            width: 100%;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        
+        .search-box input:focus {
+            border-color: var(--pass-color);
+        }
+        
+        .filter-buttons {
+            display: flex;
+            gap: 0.5rem;
+        }
+        
+        .filter-btn {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .filter-btn.active {
+            background-color: var(--pass-color);
+            border-color: var(--pass-color);
+            color: #ffffff;
+        }
+        
+        .filter-btn:hover:not(.active) {
+            border-color: var(--text-muted);
+        }
+        
+        /* Entity Cards Section */
+        .entity-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .entity-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .entity-card:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+        
+        .card-header {
+            padding: 1.25rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            user-select: none;
+        }
+        
+        .entity-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        
+        .badge {
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.35rem 0.75rem;
+            border-radius: 9999px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-right: 1rem;
+        }
+        
+        .badge-pass {
+            background-color: var(--pass-bg);
+            color: var(--pass-color);
+        }
+        
+        .badge-fail {
+            background-color: var(--fail-bg);
+            color: var(--fail-color);
+        }
+        
+        .badge-bypass {
+            background-color: var(--bypass-bg);
+            color: var(--bypass-color);
+        }
+        
+        .arrow {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            transition: transform 0.3s;
+            display: inline-block;
+        }
+        
+        .entity-card.expanded .arrow {
+            transform: rotate(180deg);
+        }
+        
+        .card-body {
+            display: none;
+            padding: 1.5rem;
+            border-top: 1px solid var(--border-color);
+            background-color: rgba(15, 23, 42, 0.4);
+        }
+        
+        .entity-card.expanded .card-body {
+            display: block;
+        }
+        
+        /* Grid inside Body */
+        .audit-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .audit-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .audit-section h4 {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.05em;
+        }
+        
+        .audit-section p {
+            font-size: 0.95rem;
+            color: #e2e8f0;
+            background-color: rgba(30, 41, 59, 0.5);
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.03);
+            white-space: pre-wrap;
+        }
+        
+        .extracted-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 1.5rem;
+            background-color: rgba(30, 41, 59, 0.3);
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+        }
+        
+        .detail-item {
+            font-size: 0.9rem;
+        }
+        
+        .detail-item strong {
+            color: var(--text-muted);
+            margin-right: 0.5rem;
+        }
+        
+        .judge-box {
+            padding: 1.25rem;
+            border-radius: 8px;
+        }
+        
+        .card-pass .judge-box {
+            background-color: rgba(34, 197, 94, 0.08);
+            border-left: 4px solid var(--pass-color);
+        }
+        
+        .card-fail .judge-box {
+            background-color: rgba(239, 68, 68, 0.08);
+            border-left: 4px solid var(--fail-color);
+        }
+        
+        .card-bypass .judge-box {
+            background-color: rgba(100, 116, 139, 0.08);
+            border-left: 4px solid var(--bypass-color);
+        }
+        
+        .judge-box strong {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.25rem;
+        }
+        
+        .judge-reasoning {
+            font-size: 0.95rem;
+        }
+        
+        .card-pass .judge-box strong { color: var(--pass-color); }
+        .card-fail .judge-box strong { color: var(--fail-color); }
+        .card-bypass .judge-box strong { color: var(--bypass-color); }
+        
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Vienna Circle RAG — Forensic Audit Dashboard</h1>
+        <div class="subtitle">Dynamic verification status report for the extracted historical figures.</div>
+    </header>
+    
+    <div class="stats-grid">
+        <div class="stat-card">
+            <span class="stat-label">Total Audited</span>
+            <span class="stat-value">62</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-label">Passed</span>
+            <span class="stat-value" style="color: var(--pass-color);">31</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-label">Failed</span>
+            <span class="stat-value" style="color: var(--fail-color);">31</span>
+        </div>
+        <div class="stat-card progress-circle-container">
+            <div>
+                <span class="stat-label">Accuracy Rate</span>
+                <span class="stat-value">50%</span>
+            </div>
+            <div class="progress-ring"></div>
+        </div>
+    </div>
+    
+    <div class="filter-controls">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search entity name..." oninput="filterEntities()">
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="setFilter('all', this)">All (62)</button>
+            <button class="filter-btn" onclick="setFilter('pass', this)" style="color: var(--pass-color);">Pass (31)</button>
+            <button class="filter-btn" onclick="setFilter('fail', this)" style="color: var(--fail-color);">Fail (31)</button>
+            <button class="filter-btn" onclick="setFilter('bypass', this)" style="color: var(--bypass-color);">Bypass (0)</button>
+        </div>
+    </div>
+    
+    <div class="entity-list" id="entityList">
+        
+        <div class="entity-card card-pass" data-name="moritz schlick" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Moritz Schlick</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Moritz Schlick, the founder of the Vienna Circle, was born on April 14, 1882 in Berlin. He was a professor of the Philosophy of Inductive Science at the University of Vienna and was shot and murdered on the steps of the University of Vienna by his former student Johann Nelböck on June 22, 1936.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> The victim of the murder
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts present in the values assigned to the keys.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="johann nelböck" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Johann Nelböck</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Johann Nelböck—a former student of Schlick’s—who publicly denounced him as a 'traitor to Aryan thought.'</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>A former student of Schlick's who murdered him on the steps of the University of Vienna on June 22, 1936.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> The Murderer
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects information present in the source context, with no hallucinated facts and all values grounded in either the LOCAL CHATS or WEB/PDF HISTORY sections.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="kurt schuschnigg" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Kurt Schuschnigg</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Kurt Schuschnigg is mentioned as the Chancellor in a newspaper headline.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Kurt Schuschnigg...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> No
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states Kurt Schuschnigg is 'Not related' to the murder, but it does not provide any information about his actual relation or lack thereof to the murder in the source context, however, the main issue is the 'Present_1936' field being 'No' when in fact, the source context does mention him as the Chancellor in a newspaper headline, implying his presence or relevance in 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="ernst mach" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Ernst Mach</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Ernst Mach is mentioned as a prominent philosopher who is giving a lecture at the University of Vienna, titled 'The Nature of Reality'.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Ernst Mach was an Austrian physicist and philosopher who developed positivism, born in 1838 and died in 1916.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> No
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states Ernst Mach is giving a lecture titled 'The Nature of Reality', but the source context actually attributes this lecture title to Moritz Schlick, not Ernst Mach.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="elisabeth schüssler" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Elisabeth Schüssler</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Elisabeth Schüssler introduces herself as a friend of Schlick's and a member of the Vienna Circle, trying to help the resistance movement against the Nazis. She knew Schlick to be a kind and gentle soul, a brilliant philosopher, and a beacon of hope in dark times.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Elisabeth Schüssler... (no additional information provided)</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Friend of Schlick
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact in the 'Present_1936' field, as the source context does not explicitly state that Elisabeth Schüssler was present in 1936, only that the chat and historical incident reference are set in that time period, but her presence is not directly confirmed for that year.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="adolf hitler" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Adolf Hitler</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Adolf Hitler is mentioned as shaking hands with a young man named Franz, who is wearing a Hitler Youth pin on his lapel, and is described as saying 'You are the future of Germany!'</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Adolf Hitler...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Influential Philosopher whose ideas were discussed, as the Hitler Youth is mentioned in the context of the students' discussion
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states 'Present_1936': 'Yes' for Adolf Hitler, but the source context does not explicitly mention Hitler's presence in 1936, it only mentions him in the context of a student's story and in a historical figure reference.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="benito mussolini" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Benito Mussolini</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Benito Mussolini is mentioned as the Italian dictator who had a meeting with Austrian Chancellor Kurt Schuschnigg.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Benito Mussolini is a historical figure mentioned in the entity_name_store as a dictator.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states Benito Mussolini was 'Present_1936' as 'Yes', but the source context does not explicitly mention Mussolini's presence or activities in 1936, only that he had a meeting with Austrian Chancellor Kurt Schuschnigg, without specifying the year of the meeting.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="anna schäfer" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Anna Schäfer</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Anna Schäfer may be the key to finding Elisabeth and bringing her home safely. She is described as a woman who is a leader of a group of anti-Nazi activists, a skilled fighter, and a master of disguise.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts and all values grounded in either the LOCAL CHATS or WEB/PDF HISTORY sections.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="karl renner" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Karl Renner</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Karl Renner is the Rector of the University of Vienna, and he is mentioned in the chats as being approached by the narrator to discuss Moritz Schlick.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Karl Renner is a historical figure mentioned in the entity_name_store as a Historical Figure Name.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Karl Renner was the Rector of the University of Vienna, where Moritz Schlick was murdered in 1936. He is mentioned as having difficulties with Schlick due to his outspoken comments about the Nazi party.
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts present in the values assigned to the keys.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="gerhart becker" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Gerhart Becker</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>A doctoral candidate—though more often in the NS-Studentenbund office than the library. Comes here weekly to ‘debate’ with the professors.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states 'Historical_Reference_Context': 'Not mentioned in history' which is incorrect because Gerhart Becker is mentioned in the WEB/PDF HISTORY section as 'Historical Figure Name: Gerhart Becker...'.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="friedrich hayek" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Friedrich Hayek</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Friedrich Hayek...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states Friedrich Hayek was present in 1936, but the source context does not provide information about Hayek's presence or activities in 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="friedrich kurz" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Friedrich Kurz</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Friedrich Kurz is a man who witnessed the shooting of Professor Moritz Schlick and is trying to give his statement to the police.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Witness
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states 'Present_1936': 'Yes', but the source context does not explicitly mention Friedrich Kurz being present in 1936, it only mentions the chat and historical incident dates, thus the presence in 1936 is an assumption not directly grounded in the provided context.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="franz müller" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Franz Müller</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Franz Müller is mentioned as Frau Müller, the owner's friend, who greets the protagonist warmly and shows them around the apartment.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains the name 'Franz Müller' which is not present in the source context, instead 'Frau Müller' is mentioned, indicating a potential hallucination or incorrect translation of the name.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="helene reich" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Helene Reich</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Dr. Helene Reich is a philosopher who has been studying the work of Professor Schlick and his colleagues. She is described as observing the university atmosphere, particularly the intersection of politics and philosophy, and seems to be watching Nazi students with a keen eye.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Helene Reich... (no additional information provided)</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact in the 'Present_1936' field, as the source context does not explicitly state that Dr. Helene Reich was present in 1936, only that she is mentioned in the chat, which is set in an unspecified time, and her historical figure name is mentioned in the WEB/PDF HISTORY section without any additional information about her presence in 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="hans hahn" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Hans Hahn</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Hans Hahn is mentioned as a prominent member of the Vienna Circle, a group of philosophers, scientists, and mathematicians who meet regularly to discuss their ideas.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Hans Hahn was a member of the Vienna Circle, a philosopher and mathematician who died after surgery in 1934.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> No
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts present in the values assigned to the keys.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="joseph goebbels" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Joseph Goebbels</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Joseph Goebbels is mentioned as a 'Minister' who is being sent to Vienna, but the context does not provide further information about his role or actions.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Joseph Goebbels is a historical figure, but the provided context does not provide any additional information about his biography or historical achievements.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts or inaccuracies in the values assigned to the keys.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="hans krebs" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Hans Krebs</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Hans Krebs is a student at the University of Vienna in 1936. He introduces himself to the user and seems aware of the university's growing unease under the Nazi occupation.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Hans Krebs... (no additional information provided)</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts present in the values assigned to the keys.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="herbert dachs" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Herbert Dachs</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output does not contain any facts that do not exist in the source context, as all values are either directly mentioned, reasonably deduced, or marked as unknown/not mentioned where the context lacks information.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="karl menger" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Karl Menger</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Karl Menger is a respected faculty member and a member of the Vienna Circle, who is considered for his authority and influence to address a situation.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Karl Menger...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Friend of Schlick and a member of the Vienna Circle
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact in the 'Present_1936' field, as the source context does not explicitly state that Karl Menger was present in 1936, it only mentions the historical incident of Moritz Schlick's murder in that year.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="hilde schlesinger" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Hilde Schlesinger</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Hilde Schlesinger...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output does not contain any facts that do not exist in the source context, and all values assigned to the keys are factually accurate or reasonably deduced from the provided text.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="heinrich gomperz" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Heinrich Gomperz</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Professor Heinrich Gomperz is a professor who is discussing a recent article by Moritz Schlick with Professor Friedrich Waismann. They seem to be critical of the article.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Heinrich Gomperz...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states 'Present_1936': 'Yes', but the source context does not explicitly mention Heinrich Gomperz being present in 1936, it only mentions the murder of Moritz Schlick in 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="karl stuhlpfarrer" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Karl Stuhlpfarrer</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Karl Stuhlpfarrer...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts present in the values assigned to the keys.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="robert kriechbaumer" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Robert Kriechbaumer</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Robert Kriechbaumer... (no further information provided)</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output does not contain any facts that do not exist in the source context, and all values assigned to the keys are factually accurate or reasonably deduced from the provided text.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="ernst kaltenbrunner" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Ernst Kaltenbrunner</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Kaltenbrunner, a cold and calculating man, listens to your demands with a mixture of disdain and amusement. He denies any involvement in Schlick's murder, and tells you that the Nazi Party is committed to upholding the law and protecting the rights of all citizens.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Ernst Kaltenbrunner...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact in the 'Present_1936' field, as there is no information in the source context that confirms Ernst Kaltenbrunner was present in 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="ernst topitsch" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Ernst Topitsch</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Ernst Topitsch is a university staff member who is concerned about the increasing Nazi influence on the university and the impact it has on Professor Schlick's work and reputation. He is also a source of information about Schlick's situation.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Ernst Topitsch... (no additional information provided)</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Contemporary witness and possibly a friend or acquaintance of Professor Schlick, as he is concerned about Schlick's situation and the Nazi influence on the university.
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact that Ernst Topitsch is a 'contemporary witness and possibly a friend or acquaintance of Professor Schlick' which is not explicitly mentioned in the source context, although his concern for Schlick's situation is mentioned.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="traude cless" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Traude Cless</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output does not contain any facts that do not exist in the source context, as all values are either directly mentioned or reasonably deduced from the provided text.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="heinrich bauer" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Heinrich Bauer</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Heinrich Bauer is mentioned as a person who has 'vor drei Tagen sein Studium abgebrochen' (abandoned his studies three days ago) due to a 'Familiennotfall' (family emergency).</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states 'Heinrich Bauer' as the name, but the source context actually mentions 'Herr Bauer' without specifying the first name 'Heinrich', which is only mentioned in the WEB/PDF HISTORY section as 'Historical Figure Name: Heinrich Bauer', not directly related to the chat context provided.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="ludwig boltzmann" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Ludwig Boltzmann</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>The book is both informative and entertaining. The first chapters trace the roots of the Vienna Circle to Ernst Mach and Ludwig Boltzmann, the famous physicist-philosophers of the pre-war generation.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> No
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context without introducing any unfounded facts.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="franz joseph" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Franz Joseph</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Franz Joseph...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states that Franz Joseph is present in 1936, but the source context does not mention Franz Joseph being present or active in 1936, it only mentions him as a historical figure name.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="herfried kriesche" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Herfried Kriesche</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Herfried Kriesche...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context without introducing any unfounded facts.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="wolfgang huber" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Wolfgang Huber</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Wolfgang Huber...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output does not contain any facts that do not exist in the source context, and all values assigned to the keys are factually accurate or reasonable logical deductions based on the provided source text.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="erika weinzierl" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Erika Weinzierl</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Erika Weinzierl...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context without introducing any unfounded facts.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="johann neumann" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Johann Neumann</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>A professor who criticized Schlick, accused him of corrupting the minds of young students, and has gained some support among those who fear the erosion of cultural values.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Johann Nelböck, who shot and murdered Professor Moritz Schlick on June 22, 1936.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> The Murderer
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact in the 'Name' field as 'Johann Neumann', which is mentioned in the local chats, but the historical reference context actually refers to 'Johann Nelböck', indicating a discrepancy between the name mentioned in the chat and the historical figure.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="rudolf steiner" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Rudolf Steiner</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Rudolf Steiner...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states Rudolf Steiner was present in 1936, but the source context does not provide any information about Rudolf Steiner being present or active in 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="josef weinheber" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Josef Weinheber</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Josef Weinheber...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts and all values grounded in either the LOCAL CHATS or WEB/PDF HISTORY sections.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="alfred frauenfeld" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Alfred Frauenfeld</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Alfred Frauenfeld is mentioned as a Nazi official who is rumored to be visiting the university, and is described as a ranking official in the Nazi Party.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Alfred Frauenfeld... (no additional information provided)</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects information present in the source context, with no hallucinated facts and all values grounded in either the LOCAL CHATS or WEB/PDF HISTORY sections.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="robert hoffmann" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Robert Hoffmann</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Robert Hoffmann...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts present in the values assigned to the keys.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="engelbert dollfuss" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Engelbert Dollfuss</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Engelbert Dollfuss is mentioned as the Austrian Chancellor who tightened his grip on power, and his assassination a few years ago is mentioned as a concern for the political landscape in Austria.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Engelbert Dollfuss...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states Engelbert Dollfuss was 'Present_1936' as 'Yes', but the source context actually mentions his assassination a few years ago, indicating he was not present in 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="gustav spann" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Gustav Spann</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Gustav Spann...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context without introducing any unfounded facts.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="reinhold wagnleitner" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Reinhold Wagnleitner</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Reinhold Wagnleitner...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context without introducing any unfounded facts.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="karl haas" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Karl Haas</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Karl Haas...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts present in the values assigned to the keys.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="philipp frank" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Philipp Frank</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Dr. Philipp Frank, a philosopher and friend of Moritz Schlick, is mentioned in the chat as someone the user tries to reach for help and advice.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Philipp Frank...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Friend of the victim, Moritz Schlick
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects information present in the source context, with no hallucinated facts and all values grounded in either the LOCAL CHATS or WEB/PDF HISTORY sections.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="viktor kraft" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Viktor Kraft</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Dr. Viktor Kraft, a philosopher and colleague of Professor Schlick's, introduces himself and engages in a discussion about the Party's ideology.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Viktor Kraft, mentioned in the context of the Vienna Circle, a series of books published by Karl Popper.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Friend of Schlick, a colleague of the victim
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact in the 'Present_1936' field, as the source context does not explicitly state that Viktor Kraft was present in 1936, only that the local chat is set in an unspecified time and the historical reference mentions events in 1934 and 1936 without directly linking Kraft to 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="peter malina" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Peter Malina</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts and all values being reasonably deduced or directly stated.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="heinrich schlick" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Heinrich Schlick</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains the name 'Heinrich Schlick', but the source context actually mentions 'Moritz Schlick', indicating a hallucinated fact.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="baldur von schirach" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Baldur von Schirach</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Baldur von Schirach...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states 'Baldur von Schirach' as the name, but the source context mentions 'Ernst von Schirach', not 'Baldur von Schirach', as the person involved in the chats and potentially connected to the threats against Schlick.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="johann otto neurath" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Johann Otto Neurath</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Mentioned as a socialist who fled to Moscow last year and is a protégé of Schlick. Neurath is described as a person to start with to understand the truth about Schlick.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Johann Otto Neurath... (no additional information provided)</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Protégé of the victim, Moritz Schlick, and a socialist who fled to Moscow last year.
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact in the 'Present_1936' field, stating 'Yes' without any direct or indirect evidence in the source context that Johann Otto Neurath was present in 1936, only that he fled to Moscow last year.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="ludwig ludwig wittgenstein" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Ludwig Ludwig Wittgenstein</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Mentioned in reference to Wittgenstein's *Tractatus*, being discussed by a group of men in suits at Café Central.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Ludwig Ludwig Wittgenstein...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Influential Philosopher whose ideas were discussed by the men in suits at Café Central, and by Schlick in his exchanges with other thinkers.
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact in the 'Name' field, where it incorrectly states 'Ludwig Ludwig Wittgenstein' instead of the correct 'Ludwig Wittgenstein' as mentioned in the source context.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="hans thirring" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Hans Thirring</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Hans Thirring...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context without introducing any unfounded facts.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="ernst hanisch" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Ernst Hanisch</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Ernst Hanisch...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts and all values being reasonably deduced or directly stated.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="hans neider" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Hans Neider</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact, 'Hans Neider', which is mentioned in the WEB/PDF HISTORY but the provided JSON output claims 'Not mentioned in history' under 'Historical_Reference_Context', and also incorrectly assigns values to 'Present_1936' and 'Relation_To_Murder' for 'Hans Neider' without any grounding in the source context.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="rudolf g ardelt" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Rudolf G Ardelt</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Rudolf G Ardelt...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context without introducing any unfounded facts.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="ernst moritz arndt" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Ernst Moritz Arndt</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Ernst Moritz Arndt...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context without introducing any unfounded facts.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="anne-marie hock" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Anne-Marie Hock</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states 'Anne-Marie Hock' is 'Not mentioned in history', but the source context actually mentions 'Anne-Marie Hock' in the WEB/PDF HISTORY section as 'Historical Figure Name: Anne-Marie Hock...'.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="friedrich friedrich waismann" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Friedrich Friedrich Waismann</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Friedrich Waismann is mentioned as a professor who has been working closely with Moritz Schlick, spreading their dangerous ideas to students.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Friedrich Friedrich Waismann...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Friend of Schlick and contemporary philosopher whose ideas were discussed
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains a hallucinated fact in the 'Relation_To_Murder' field, stating 'Friend of Schlick and contemporary philosopher whose ideas were discussed', which is not grounded in the source context, as the source only mentions Waismann working closely with Schlick, spreading dangerous ideas, but does not explicitly state they were friends.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="rudolf rudolf carnap" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Rudolf Rudolf Carnap</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Rudolf Carnap is mentioned as a professor who is speaking animatedly, gesturing with his hands as he argues with others in a heated discussion near the main staircase in the university's grand foyer.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Rudolf Carnap was appointed to a chair at Prague University in 1931 and left for Chicago in 1935. He was a member of the Vienna Circle.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Contemporary Philosopher whose ideas were discussed
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states 'Present_1936': 'Yes' for Rudolf Carnap, but the source context actually indicates he left for Chicago in 1935, suggesting he was not present in 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="reinigungsfrau wache" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Reinigungsfrau Wache</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output contains the name 'Reinigungsfrau Wache' which is mentioned in the WEB/PDF HISTORY as 'Historical Figure Name: Reinigungsfrau Wache', but the provided context does not link this figure to the murder or the 1936 period, however, the values assigned to the keys are mostly 'Not mentioned' which is acceptable, but since 'Reinigungsfrau Wache' is indeed mentioned in the source context, the 'Chat_Mention_Context' and 'Historical_Reference_Context' values should not be 'Not mentioned'.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="alois dempf" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Alois Dempf</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Not mentioned in history</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects the information provided in the source context, with no hallucinated facts and all values being reasonably deduced or directly stated.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="albert einstein" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Albert Einstein</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Albert Einstein...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states 'Present_1936': 'Yes' for Albert Einstein, but the source context does not mention Einstein's presence or activities in 1936, making this an ungrounded fact.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-fail" data-name="max planck" data-status="fail">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Max Planck</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-fail">FAIL</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Max Planck...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output states Max Planck was 'Present_1936' as 'Yes', but there is no information in the source context to confirm Max Planck's presence or activity in 1936.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="walter eberl" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Walter Eberl</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Not mentioned in chats</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Historical Figure Name: Walter Eberl...</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Unknown
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Not related
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output does not contain any facts that do not exist in the source context, and all values assigned to the keys are factually accurate or reasonably deduced from the source text.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="entity-card card-pass" data-name="karl karl popper" data-status="pass">
+            <div class="card-header" onclick="toggleCard(this)">
+                <div class="header-left">
+                    <span class="entity-name">Karl Karl Popper</span>
+                </div>
+                <div class="header-right">
+                    <span class="badge badge-pass">PASS</span>
+                    <span class="arrow">▼</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="audit-grid">
+                    <div class="audit-section">
+                        <h4>Chat logs context</h4>
+                        <p>Karl Popper, a young philosopher, standing near the entrance, observing the debate with interest.</p>
+                    </div>
+                    <div class="audit-section">
+                        <h4>Web/PDF reference context</h4>
+                        <p>Karl Popper's Logic of Scientific Discovery was published in 1934. He was a Sheldon Traveling Fellow to Vienna, Prague, and Warsaw in 1933.</p>
+                    </div>
+                </div>
+                
+                <div class="extracted-details">
+                    <div class="detail-item">
+                        <strong>Present in 1936:</strong> Yes
+                    </div>
+                    <div class="detail-item">
+                        <strong>Relation to Murder:</strong> Influential Philosopher whose ideas were discussed
+                    </div>
+                </div>
+                
+                <div class="judge-box">
+                    <strong>Groq Judge Verdict Reason:</strong>
+                    <p class="judge-reasoning">The JSON output accurately reflects information present in the source context, with no hallucinated facts.</p>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<script>
+    let currentFilter = 'all';
+    
+    function toggleCard(header) {
+        const card = header.parentElement;
+        card.classList.toggle('expanded');
+    }
+    
+    function setFilter(filter, button) {
+        currentFilter = filter;
+        
+        // Update active class on buttons
+        const buttons = document.querySelectorAll('.filter-btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+        
+        filterEntities();
+    }
+    
+    function filterEntities() {
+        const searchQuery = document.getElementById('searchInput').value.toLowerCase().trim();
+        const cards = document.querySelectorAll('.entity-card');
+        
+        cards.forEach(card => {
+            const name = card.getAttribute('data-name');
+            const status = card.getAttribute('data-status');
+            
+            const matchesSearch = name.includes(searchQuery);
+            const matchesFilter = (currentFilter === 'all') || (status === currentFilter);
+            
+            if (matchesSearch && matchesFilter) {
+                card.style.display = 'block';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
