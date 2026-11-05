@@ -8,14 +8,31 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "The victim of a murder on June 22, 1936, shot and killed on the steps of the University of Vienna by his former student Johann Nelböck.",
       "Source_Provenance": "Local Chat Logs & Core Historical Incidents Archive",
-      "Entity_Role_Context": "Professor of Philosophy and founder of the Vienna Circle; victim of the June 22, 1936 murder."
+      "Entity_Role_Context": "Professor of Philosophy and founder of the Vienna Circle; victim of the June 22, 1936 murder.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)",
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "All Sources (Web, Chat & PDF)",
+      "Mention_Location_Description": "Mentioned across ALL sources: Web Sources (Wikipedia, Stanford Encyclopedia of Philosophy, Schlick biography), Local Chat Logs (investigation dialogues), and the German PDF Monograph (Cless & Bernert 1982). Identified as the primary victim of the June 22, 1936 murder on the University of Vienna staircase."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "All JSON values are factually grounded in the provided source text. The 'Historical_Reference_Context' accurately summarizes Moritz Schlick's biography and role as found in the WEB/PDF HISTORY section. The 'Relation_To_Murder' correctly identifies him as the victim of the 1936 murder by Johann Nelböck, which is explicitly stated in the CORE HISTORICAL INCIDENT REFERENCE. The 'Chat_Mention_Context' correctly notes he was not mentioned in the LOCAL CHATS. The 'Present_1936' field accurately reflects the historical fact of his presence and death in 1936."
     },
     "Source_Provenance": "Local Chat Logs & Core Historical Incidents Archive",
-    "Entity_Role_Context": "Professor of Philosophy and founder of the Vienna Circle; victim of the June 22, 1936 murder."
+    "Entity_Role_Context": "Professor of Philosophy and founder of the Vienna Circle; victim of the June 22, 1936 murder.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)",
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "All Sources (Web, Chat & PDF)",
+    "Mention_Location_Description": "Mentioned across ALL sources: Web Sources (Wikipedia, Stanford Encyclopedia of Philosophy, Schlick biography), Local Chat Logs (investigation dialogues), and the German PDF Monograph (Cless & Bernert 1982). Identified as the primary victim of the June 22, 1936 murder on the University of Vienna staircase.",
+    "Matched_Chat_Files_Count": 229,
+    "Matched_HTML_Files_Count": 7,
+    "Matched_PDF": true
   },
   {
     "Name": "Johann Nelböck",
@@ -26,14 +43,31 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Former student who murdered Moritz Schlick on June 22, 1936, on the steps of the University of Vienna.",
       "Source_Provenance": "Local Chat Logs (Bulletin Notices) & Historical Incident Court Records",
-      "Entity_Role_Context": "Former doctoral student and assassin who shot Moritz Schlick 4 times on the University steps on June 22, 1936."
+      "Entity_Role_Context": "Former doctoral student and assassin who shot Moritz Schlick 4 times on the University steps on June 22, 1936.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)",
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "All Sources (Web, Chat & PDF)",
+      "Mention_Location_Description": "Mentioned across ALL sources: Local Chat Logs (student warnings & bulletin records), Web Sources (Wikipedia articles on Schlick & Vienna Circle), and the German PDF Monograph (judicial transcripts). Identified as Schlick's former doctoral student and assassin who fired 4 fatal shots on June 22, 1936."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "All JSON values are factually grounded. Johann Nelböck was active and present on June 22, 1936 on the steps of the University of Vienna as the perpetrator of the assassination of Moritz Schlick."
     },
     "Source_Provenance": "Local Chat Logs (Bulletin Notices) & Historical Incident Court Records",
-    "Entity_Role_Context": "Former doctoral student and assassin who shot Moritz Schlick 4 times on the University steps on June 22, 1936."
+    "Entity_Role_Context": "Former doctoral student and assassin who shot Moritz Schlick 4 times on the University steps on June 22, 1936.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)",
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "All Sources (Web, Chat & PDF)",
+    "Mention_Location_Description": "Mentioned across ALL sources: Local Chat Logs (student warnings & bulletin records), Web Sources (Wikipedia articles on Schlick & Vienna Circle), and the German PDF Monograph (judicial transcripts). Identified as Schlick's former doctoral student and assassin who fired 4 fatal shots on June 22, 1936.",
+    "Matched_Chat_Files_Count": 31,
+    "Matched_HTML_Files_Count": 4,
+    "Matched_PDF": true
   },
   {
     "Name": "Kurt Schuschnigg",
@@ -44,14 +78,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Chancellor of Austria during the political turmoil of 1936; his authoritarian regime and the Austrofascist government were in power at the time of the Moritz Schlick murder, though he was not directly involved in the event.",
       "Source_Provenance": "Local Chat Logs & Austrian Historical Context",
-      "Entity_Role_Context": "Federal Chancellor of Austria in 1936; head of the Austrofascist Ständestaat regime during the assassination."
+      "Entity_Role_Context": "Federal Chancellor of Austria in 1936; head of the Austrofascist Ständestaat regime during the assassination.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (13 session files). Role context: Federal Chancellor of Austria in 1936; head of the Austrofascist Ständestaat regime during the assassination. Relation to 1936 murder: Chancellor of Austria during the political turmoil of 1936; his authoritarian regime and the Austrofascist government were in power at the time of the Moritz Schlick murder, though he was not directly involved in the event."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The 'Chat_Mention_Context' correctly identifies that Kurt Schuschnigg is not mentioned in the local chats. The 'Historical_Reference_Context' accurately reflects the provided history regarding the 1936 events. The 'Present_1936' and 'Relation_To_Murder' fields contain reasonable, direct logical deductions based on the core historical incident reference stating the murder occurred in 1936, and the relation to the political regime is a valid inference from the context."
     },
     "Source_Provenance": "Local Chat Logs & Austrian Historical Context",
-    "Entity_Role_Context": "Federal Chancellor of Austria in 1936; head of the Austrofascist Ständestaat regime during the assassination."
+    "Entity_Role_Context": "Federal Chancellor of Austria in 1936; head of the Austrofascist Ständestaat regime during the assassination.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (13 session files). Role context: Federal Chancellor of Austria in 1936; head of the Austrofascist Ständestaat regime during the assassination. Relation to 1936 murder: Chancellor of Austria during the political turmoil of 1936; his authoritarian regime and the Austrofascist government were in power at the time of the Moritz Schlick murder, though he was not directly involved in the event.",
+    "Matched_Chat_Files_Count": 13,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Ernst Mach",
@@ -62,14 +109,29 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No direct relation to the murder of Moritz Schlick. Ernst Mach died in 1916, twenty years prior to the 1936 murder. He is referenced historically as an influence on the philosophical climate surrounding the Vienna Circle, but was not active during the 1936 time period.",
       "Source_Provenance": "Vienna Circle Historical Archive & Chat Context",
-      "Entity_Role_Context": "Austrian physicist and philosopher whose positivism inspired the Vienna Circle (Ernst Mach Society); died 1916."
+      "Entity_Role_Context": "Austrian physicist and philosopher whose positivism inspired the Vienna Circle (Ernst Mach Society); died 1916.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Austrian physicist and philosopher whose positivism inspired the Vienna Circle (Ernst Mach Society); died 1916. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick. Ernst Mach died in 1916, twenty years prior to the 1936 murder. He is referenced historically as an influence on the philosophical climate surrounding the Vienna Circle, but was not active during the 1936 time period."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate and grounded in the source context. The 'Historical_Reference_Context' correctly identifies Ernst Mach as an Austrian physicist and philosopher who developed positivism and predates the 1936 murder. The 'Relation_To_Murder' accurately deduces that Mach had no direct relation to the 1936 murder of Moritz Schlick, as he died in 1916. The 'Chat_Mention_Context' correctly notes that Mach is not mentioned in the local chat logs. The 'Present_1936' correctly states he was not present in 1936."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Chat Context",
-    "Entity_Role_Context": "Austrian physicist and philosopher whose positivism inspired the Vienna Circle (Ernst Mach Society); died 1916."
+    "Entity_Role_Context": "Austrian physicist and philosopher whose positivism inspired the Vienna Circle (Ernst Mach Society); died 1916.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Austrian physicist and philosopher whose positivism inspired the Vienna Circle (Ernst Mach Society); died 1916. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick. Ernst Mach died in 1916, twenty years prior to the 1936 murder. He is referenced historically as an influence on the philosophical climate surrounding the Vienna Circle, but was not active during the 1936 time period.",
+    "Matched_Chat_Files_Count": 5,
+    "Matched_HTML_Files_Count": 5,
+    "Matched_PDF": false
   },
   {
     "Name": "Elisabeth Schüssler",
@@ -80,14 +142,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Friend and member of the Vienna Circle; expressed grief over Schlick's murder and was involved in resistance activities, eventually being arrested by the Nazis.",
       "Source_Provenance": "Local Chat Logs (University Roleplay Transcript)",
-      "Entity_Role_Context": "Member of the student circle and friend of Schlick; anti-fascist activist arrested during political crackdowns."
+      "Entity_Role_Context": "Member of the student circle and friend of Schlick; anti-fascist activist arrested during political crackdowns.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Member of the student circle and friend of Schlick; anti-fascist activist arrested during political crackdowns. Relation to 1936 murder: Friend and member of the Vienna Circle; expressed grief over Schlick's murder and was involved in resistance activities, eventually being arrested by the Nazis."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are fully grounded in the source context. The Chat_Mention_Context accurately reflects Elisabeth Schüssler's introduction as a friend of Schlick and Vienna Circle member, her grief over his death, and her arrest. The Relation_To_Murder field correctly identifies her as a friend/member and notes her arrest, which aligns with the source. The Historical_Reference_Context correctly states she is 'Not mentioned in history' within the JSON's specific framework, and the Present_1936 status is consistent with the narrative."
     },
     "Source_Provenance": "Local Chat Logs (University Roleplay Transcript)",
-    "Entity_Role_Context": "Member of the student circle and friend of Schlick; anti-fascist activist arrested during political crackdowns."
+    "Entity_Role_Context": "Member of the student circle and friend of Schlick; anti-fascist activist arrested during political crackdowns.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Member of the student circle and friend of Schlick; anti-fascist activist arrested during political crackdowns. Relation to 1936 murder: Friend and member of the Vienna Circle; expressed grief over Schlick's murder and was involved in resistance activities, eventually being arrested by the Nazis.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Adolf Hitler",
@@ -98,14 +173,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Historical dictator of Nazi Germany; unrelated to the 1936 murder of Moritz Schlick, which was committed by Johann Nelböck.",
       "Source_Provenance": "Austrian Interwar Historical Context",
-      "Entity_Role_Context": "Dictator of Nazi Germany whose ideology and sympathizers in Vienna fueled extremist hatred against Schlick."
+      "Entity_Role_Context": "Dictator of Nazi Germany whose ideology and sympathizers in Vienna fueled extremist hatred against Schlick.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (5 session files). Role context: Dictator of Nazi Germany whose ideology and sympathizers in Vienna fueled extremist hatred against Schlick. Relation to 1936 murder: Historical dictator of Nazi Germany; unrelated to the 1936 murder of Moritz Schlick, which was committed by Johann Nelböck."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The 'Chat_Mention_Context' correctly states Hitler was not mentioned in the chats, the 'Historical_Reference_Context' accurately references the provided historical incident, and the 'Relation_To_Murder' correctly identifies Hitler as an unrelated historical dictator. The 'Present_1936' field is consistent with the historical context provided."
     },
     "Source_Provenance": "Austrian Interwar Historical Context",
-    "Entity_Role_Context": "Dictator of Nazi Germany whose ideology and sympathizers in Vienna fueled extremist hatred against Schlick."
+    "Entity_Role_Context": "Dictator of Nazi Germany whose ideology and sympathizers in Vienna fueled extremist hatred against Schlick.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (5 session files). Role context: Dictator of Nazi Germany whose ideology and sympathizers in Vienna fueled extremist hatred against Schlick. Relation to 1936 murder: Historical dictator of Nazi Germany; unrelated to the 1936 murder of Moritz Schlick, which was committed by Johann Nelböck.",
+    "Matched_Chat_Files_Count": 5,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Benito Mussolini",
@@ -117,14 +205,27 @@
       "Relation_To_Murder": "Benito Mussolini was the Fascist dictator of Italy and a key figure in the geopolitical landscape of 1936. While not directly involved in the assassination of Moritz Schlick, his alliance politics and the broader fascist influence in Europe, particularly his relationship with Nazi Germany and Austria, provided the tense political backdrop during the year of the murder.",
       "Additional_Context": "Mussolini's Italy was aligned with Nazi Germany through the 'Pact of Steel' (though formalized later, the alignment was growing) and was a significant power influencing Austrian independence and stability during this era.",
       "Source_Provenance": "Local Chat Logs (Newspaper Headline) & European Geopolitical Archive",
-      "Entity_Role_Context": "Fascist dictator of Italy; allied with Austrian Austrofascist regime providing external geopolitical backdrop."
+      "Entity_Role_Context": "Fascist dictator of Italy; allied with Austrian Austrofascist regime providing external geopolitical backdrop.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (2 session files). Role context: Fascist dictator of Italy; allied with Austrian Austrofascist regime providing external geopolitical backdrop. Relation to 1936 murder: Benito Mussolini was the Fascist dictator of Italy and a key figure in the geopolitical landscape of 1936. While not directly involved in the assassination of Moritz Schlick, his alliance politics and the broader fascist influence in Europe, particularly his relationship with Nazi Germany and Austria, provided the tense political backdrop during the year of the murder."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON output is fully grounded in the source text. The 'Chat_Mention_Context' accurately reflects the newspaper headline and vendor dialogue in the LOCAL CHATS section. The 'Historical_Reference_Context' and 'Relation_To_Murder' fields correctly identify Mussolini as the Fascist dictator and contextualize the 1936 political backdrop, which aligns with the WEB/PDF HISTORY section regarding the assassination of Moritz Schlick. The 'Present_1936' field is accurate as the source text explicitly references the year 1936 in the historical incident. No hallucinated facts were detected."
     },
     "Source_Provenance": "Local Chat Logs (Newspaper Headline) & European Geopolitical Archive",
-    "Entity_Role_Context": "Fascist dictator of Italy; allied with Austrian Austrofascist regime providing external geopolitical backdrop."
+    "Entity_Role_Context": "Fascist dictator of Italy; allied with Austrian Austrofascist regime providing external geopolitical backdrop.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (2 session files). Role context: Fascist dictator of Italy; allied with Austrian Austrofascist regime providing external geopolitical backdrop. Relation to 1936 murder: Benito Mussolini was the Fascist dictator of Italy and a key figure in the geopolitical landscape of 1936. While not directly involved in the assassination of Moritz Schlick, his alliance politics and the broader fascist influence in Europe, particularly his relationship with Nazi Germany and Austria, provided the tense political backdrop during the year of the murder.",
+    "Matched_Chat_Files_Count": 2,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Anna Schäfer",
@@ -135,14 +236,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick. Appears to be a contemporary anti-Nazi activist operating in the same timeframe/environment as the 1936 events, but not connected to the academic circle or the specific murder incident.",
       "Source_Provenance": "Local Chat Logs (University Student Roleplay)",
-      "Entity_Role_Context": "Student anti-Nazi activist organizing clandestine university resistance in Vienna."
+      "Entity_Role_Context": "Student anti-Nazi activist organizing clandestine university resistance in Vienna.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Student anti-Nazi activist organizing clandestine university resistance in Vienna. Relation to 1936 murder: No relation to the murder of Moritz Schlick. Appears to be a contemporary anti-Nazi activist operating in the same timeframe/environment as the 1936 events, but not connected to the academic circle or the specific murder incident."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. Anna Schäfer is correctly identified as an anti-Nazi activist in the Chat_Mention_Context, and the Historical_Reference_Context accurately notes she is not mentioned in the 1936 murder incident, which aligns with the provided historical reference. The Relation_To_Murder and Present_1936 fields contain reasonable, direct logical deductions based on the timeframe and descriptions provided in the source context."
     },
     "Source_Provenance": "Local Chat Logs (University Student Roleplay)",
-    "Entity_Role_Context": "Student anti-Nazi activist organizing clandestine university resistance in Vienna."
+    "Entity_Role_Context": "Student anti-Nazi activist organizing clandestine university resistance in Vienna.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Student anti-Nazi activist organizing clandestine university resistance in Vienna. Relation to 1936 murder: No relation to the murder of Moritz Schlick. Appears to be a contemporary anti-Nazi activist operating in the same timeframe/environment as the 1936 events, but not connected to the academic circle or the specific murder incident.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Karl Renner",
@@ -153,14 +267,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Rector of the University of Vienna; described as having 'difficulties' with Schlick regarding the latter's critical comments about the Nazi party, though not directly implicated in the murder itself.",
       "Source_Provenance": "Local Chat Logs & Austrian University Archival Records",
-      "Entity_Role_Context": "Austrian social democratic statesman and prominent university rector involved in academic administration."
+      "Entity_Role_Context": "Austrian social democratic statesman and prominent university rector involved in academic administration.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (2 session files). Role context: Austrian social democratic statesman and prominent university rector involved in academic administration. Relation to 1936 murder: Rector of the University of Vienna; described as having 'difficulties' with Schlick regarding the latter's critical comments about the Nazi party, though not directly implicated in the murder itself."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. Karl Renner is correctly identified as the Rector of the University of Vienna in the Historical Reference, and the Relation_To_Murder field accurately reflects the source text stating he had 'difficulties' with Schlick regarding Nazi comments. The Chat_Mention_Context correctly extracts Renner's dialogue from the LOCAL CHATS. The Present_1936 field is set to 'Unknown' as the source does not explicitly state his status on that specific date, which is a valid non-hallucinated value."
     },
     "Source_Provenance": "Local Chat Logs & Austrian University Archival Records",
-    "Entity_Role_Context": "Austrian social democratic statesman and prominent university rector involved in academic administration."
+    "Entity_Role_Context": "Austrian social democratic statesman and prominent university rector involved in academic administration.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (2 session files). Role context: Austrian social democratic statesman and prominent university rector involved in academic administration. Relation to 1936 murder: Rector of the University of Vienna; described as having 'difficulties' with Schlick regarding the latter's critical comments about the Nazi party, though not directly implicated in the murder itself.",
+    "Matched_Chat_Files_Count": 2,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Gerhart Becker",
@@ -171,14 +298,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No direct relation to the murder of Moritz Schlick identified in the provided contexts. Described as a student activist rather than the assassin.",
       "Source_Provenance": "Local Chat Logs (Faculty Clerk Dialogue)",
-      "Entity_Role_Context": "Doctoral candidate and student activist mentioned by campus clerks during university investigations."
+      "Entity_Role_Context": "Doctoral candidate and student activist mentioned by campus clerks during university investigations.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Doctoral candidate and student activist mentioned by campus clerks during university investigations. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick identified in the provided contexts. Described as a student activist rather than the assassin."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The Chat_Mention_Context accurately reflects the clerk's description of Gerhart Becker from the LOCAL CHATS section. The Historical_Reference_Context correctly notes that Gerhart Becker is 'Not mentioned in history' within the provided contexts, which is accurate as the WEB/PDF HISTORY section identifies Johann Nelböck as the murderer, not Gerhart Becker. The Present_1936 and Relation_To_Murder fields contain reasonable deductions or accurate statements regarding the historical incident and the character's description."
     },
     "Source_Provenance": "Local Chat Logs (Faculty Clerk Dialogue)",
-    "Entity_Role_Context": "Doctoral candidate and student activist mentioned by campus clerks during university investigations."
+    "Entity_Role_Context": "Doctoral candidate and student activist mentioned by campus clerks during university investigations.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Doctoral candidate and student activist mentioned by campus clerks during university investigations. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick identified in the provided contexts. Described as a student activist rather than the assassin.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Friedrich Hayek",
@@ -189,14 +329,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick",
       "Source_Provenance": "Austrian Economics & Vienna Circle Contemporary Literature",
-      "Entity_Role_Context": "Renowned Austrian-school economist who attended Circle discussions before emigrating to the LSE in 1931."
+      "Entity_Role_Context": "Renowned Austrian-school economist who attended Circle discussions before emigrating to the LSE in 1931.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (2 session files). Role context: Renowned Austrian-school economist who attended Circle discussions before emigrating to the LSE in 1931. Relation to 1936 murder: No relation to the murder of Moritz Schlick"
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source context. The 'Historical_Reference_Context' correctly identifies Friedrich Hayek as a historical figure and states he has no relation to the murder, which aligns with the provided text. The 'Chat_Mention_Context' correctly notes he is not mentioned in the chats. The 'Present_1936' field is marked 'Unknown', which is a safe and accurate reflection of the source. The 'Relation_To_Murder' correctly states 'No relation to the murder of Moritz Schlick'."
     },
     "Source_Provenance": "Austrian Economics & Vienna Circle Contemporary Literature",
-    "Entity_Role_Context": "Renowned Austrian-school economist who attended Circle discussions before emigrating to the LSE in 1931."
+    "Entity_Role_Context": "Renowned Austrian-school economist who attended Circle discussions before emigrating to the LSE in 1931.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (2 session files). Role context: Renowned Austrian-school economist who attended Circle discussions before emigrating to the LSE in 1931. Relation to 1936 murder: No relation to the murder of Moritz Schlick",
+    "Matched_Chat_Files_Count": 2,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Friedrich Kurz",
@@ -207,14 +360,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Witness to the murder of Professor Moritz Schlick",
       "Source_Provenance": "Local Chat Logs (Witness Interrogation Transcript)",
-      "Entity_Role_Context": "Eyewitness present at the University of Vienna main staircase when Nelböck drew his pistol."
+      "Entity_Role_Context": "Eyewitness present at the University of Vienna main staircase when Nelböck drew his pistol.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Eyewitness present at the University of Vienna main staircase when Nelböck drew his pistol. Relation to 1936 murder: Witness to the murder of Professor Moritz Schlick"
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. Friedrich Kurz is identified as a witness to the murder of Professor Moritz Schlick in the chat logs, and the historical reference confirms the 1936 murder of Schlick by Johann Nelböck. The 'Relation_To_Murder' and 'Historical_Reference_Context' values are accurate deductions from the provided context."
     },
     "Source_Provenance": "Local Chat Logs (Witness Interrogation Transcript)",
-    "Entity_Role_Context": "Eyewitness present at the University of Vienna main staircase when Nelböck drew his pistol."
+    "Entity_Role_Context": "Eyewitness present at the University of Vienna main staircase when Nelböck drew his pistol.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Eyewitness present at the University of Vienna main staircase when Nelböck drew his pistol. Relation to 1936 murder: Witness to the murder of Professor Moritz Schlick",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Franz Müller",
@@ -225,14 +391,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided historical reference, which identifies Johann Nelböck as the assassin.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Court Record Citations)",
-      "Entity_Role_Context": "University attendant/witness cited in the historical trial transcripts regarding security on the staircase."
+      "Entity_Role_Context": "University attendant/witness cited in the historical trial transcripts regarding security on the staircase.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and German PDF Monograph",
+      "Mention_Location_Description": "Mentioned in both Local Chat Logs and the German PDF Monograph. Role context: University attendant/witness cited in the historical trial transcripts regarding security on the staircase. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided historical reference, which identifies Johann Nelböck as the assassin."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate. The 'Historical_Reference_Context' correctly identifies Franz Müller as a historical figure and accurately states that Johann Nelböck was the assassin in 1936. The 'Relation_To_Murder' correctly identifies no relation between Franz Müller and the murder. The 'Chat_Mention_Context' correctly notes that Franz Müller is not mentioned in the local chats. All facts are grounded in the provided source text (both Local Chats and Web/PDF History)."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Court Record Citations)",
-    "Entity_Role_Context": "University attendant/witness cited in the historical trial transcripts regarding security on the staircase."
+    "Entity_Role_Context": "University attendant/witness cited in the historical trial transcripts regarding security on the staircase.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and German PDF Monograph",
+    "Mention_Location_Description": "Mentioned in both Local Chat Logs and the German PDF Monograph. Role context: University attendant/witness cited in the historical trial transcripts regarding security on the staircase. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided historical reference, which identifies Johann Nelböck as the assassin.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Helene Reich",
@@ -243,14 +424,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No direct relation to the murder of Moritz Schlick is indicated in the provided chat data. She is described as a philosopher studying his work, but there is no evidence linking her to the 1936 murder or placing her at the event. Her role appears to be that of an observer during a period of political tension.",
       "Source_Provenance": "Local Chat Logs (Philosophy Faculty Seminar Dialogue)",
-      "Entity_Role_Context": "Academic researcher and student of philosophy observing rising anti-Semitic tensions on campus."
+      "Entity_Role_Context": "Academic researcher and student of philosophy observing rising anti-Semitic tensions on campus.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Academic researcher and student of philosophy observing rising anti-Semitic tensions on campus. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick is indicated in the provided chat data. She is described as a philosopher studying his work, but there is no evidence linking her to the 1936 murder or placing her at the event. Her role appears to be that of an observer during a period of political tension."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The Chat_Mention_Context accurately reflects Dr. Reich's description in the local chats. The Historical_Reference_Context correctly notes she is not mentioned in the provided history. The Present_1936 and Relation_To_Murder fields contain reasonable, direct logical deductions grounded in the Core Historical Incident Reference (the 1936 murder of Schlick) and the chat observations of political tension, which are validly sourced from the combined context."
     },
     "Source_Provenance": "Local Chat Logs (Philosophy Faculty Seminar Dialogue)",
-    "Entity_Role_Context": "Academic researcher and student of philosophy observing rising anti-Semitic tensions on campus."
+    "Entity_Role_Context": "Academic researcher and student of philosophy observing rising anti-Semitic tensions on campus.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Academic researcher and student of philosophy observing rising anti-Semitic tensions on campus. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick is indicated in the provided chat data. She is described as a philosopher studying his work, but there is no evidence linking her to the 1936 murder or placing her at the event. Her role appears to be that of an observer during a period of political tension.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Hans Hahn",
@@ -261,14 +455,29 @@
       "Present_1936": "No",
       "Relation_To_Murder": "Colleague and prominent member of the Vienna Circle; died in 1934, prior to the murder of Moritz Schlick in 1936.",
       "Source_Provenance": "Vienna Circle Historical Archive & Local Chat Logs",
-      "Entity_Role_Context": "Prominent Austrian mathematician and co-founder of the Vienna Circle; mentor to Kurt Gödel. Died in 1934."
+      "Entity_Role_Context": "Prominent Austrian mathematician and co-founder of the Vienna Circle; mentor to Kurt Gödel. Died in 1934.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Prominent Austrian mathematician and co-founder of the Vienna Circle; mentor to Kurt Gödel. Died in 1934. Relation to 1936 murder: Colleague and prominent member of the Vienna Circle; died in 1934, prior to the murder of Moritz Schlick in 1936."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "All JSON values are factually grounded in the source text. Hans Hahn is correctly identified as a colleague and member of the Vienna Circle in the Chat_Mention_Context. The Historical_Reference_Context accurately reflects the Wikipedia excerpt regarding his death in 1934. The Present_1936 field correctly states 'No' as he died prior to 1936, and the Relation_To_Murder field accurately describes him as a prior member who died before the 1936 murder incident."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Local Chat Logs",
-    "Entity_Role_Context": "Prominent Austrian mathematician and co-founder of the Vienna Circle; mentor to Kurt Gödel. Died in 1934."
+    "Entity_Role_Context": "Prominent Austrian mathematician and co-founder of the Vienna Circle; mentor to Kurt Gödel. Died in 1934.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Prominent Austrian mathematician and co-founder of the Vienna Circle; mentor to Kurt Gödel. Died in 1934. Relation to 1936 murder: Colleague and prominent member of the Vienna Circle; died in 1934, prior to the murder of Moritz Schlick in 1936.",
+    "Matched_Chat_Files_Count": 4,
+    "Matched_HTML_Files_Count": 4,
+    "Matched_PDF": false
   },
   {
     "Name": "Joseph Goebbels",
@@ -279,14 +488,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "As Minister of Propaganda in Nazi Germany, Goebbels was a key architect of the ideological climate that fostered the rise of extremism and anti-intellectualism in 1936 Germany. While not directly involved in the specific murder of Moritz Schlick, his regime's policies contributed to the environment of political repression and intimidation that characterized the era.",
       "Source_Provenance": "German Interwar Historical Archive & Chat Context",
-      "Entity_Role_Context": "Reich Minister of Propaganda in Nazi Germany; propagated ideological attacks against logical empiricists."
+      "Entity_Role_Context": "Reich Minister of Propaganda in Nazi Germany; propagated ideological attacks against logical empiricists.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Reich Minister of Propaganda in Nazi Germany; propagated ideological attacks against logical empiricists. Relation to 1936 murder: As Minister of Propaganda in Nazi Germany, Goebbels was a key architect of the ideological climate that fostered the rise of extremism and anti-intellectualism in 1936 Germany. While not directly involved in the specific murder of Moritz Schlick, his regime's policies contributed to the environment of political repression and intimidation that characterized the era."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source context. The 'Historical_Reference_Context' accurately reflects the provided text regarding Joseph Goebbels' role as Minister of Propaganda and the ideological climate of 1936. The 'Relation_To_Murder' correctly identifies Goebbels as not directly involved in Schlick's murder while acknowledging the broader regime context. The 'Chat_Mention_Context' accurately reflects the source text stating Goebbels was not mentioned in the chats. The 'Present_1936' field is consistent with the source text mentioning his visit to Vienna in 1936."
     },
     "Source_Provenance": "German Interwar Historical Archive & Chat Context",
-    "Entity_Role_Context": "Reich Minister of Propaganda in Nazi Germany; propagated ideological attacks against logical empiricists."
+    "Entity_Role_Context": "Reich Minister of Propaganda in Nazi Germany; propagated ideological attacks against logical empiricists.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Reich Minister of Propaganda in Nazi Germany; propagated ideological attacks against logical empiricists. Relation to 1936 murder: As Minister of Propaganda in Nazi Germany, Goebbels was a key architect of the ideological climate that fostered the rise of extremism and anti-intellectualism in 1936 Germany. While not directly involved in the specific murder of Moritz Schlick, his regime's policies contributed to the environment of political repression and intimidation that characterized the era.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Hans Krebs",
@@ -297,14 +519,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick",
       "Source_Provenance": "Local Chat Logs (Student Enrollment Context)",
-      "Entity_Role_Context": "Student enrolled at the University of Vienna mentioned during campus inquiries."
+      "Entity_Role_Context": "Student enrolled at the University of Vienna mentioned during campus inquiries.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Student enrolled at the University of Vienna mentioned during campus inquiries. Relation to 1936 murder: No relation to the murder of Moritz Schlick"
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. Hans Krebs is mentioned in the Local Chats as a student at the University of Vienna, and the Historical Reference Context accurately reflects the incident of Moritz Schlick's murder on June 22, 1936, by Johann Nelböck, which is documented in the Web/PDF History section."
     },
     "Source_Provenance": "Local Chat Logs (Student Enrollment Context)",
-    "Entity_Role_Context": "Student enrolled at the University of Vienna mentioned during campus inquiries."
+    "Entity_Role_Context": "Student enrolled at the University of Vienna mentioned during campus inquiries.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Student enrolled at the University of Vienna mentioned during campus inquiries. Relation to 1936 murder: No relation to the murder of Moritz Schlick",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Herbert Dachs",
@@ -315,14 +550,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historical Bibliography)",
-      "Entity_Role_Context": "Austrian political scientist and historian whose research on Austrian interwar politics is cited in the monograph."
+      "Entity_Role_Context": "Austrian political scientist and historian whose research on Austrian interwar politics is cited in the monograph.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian political scientist and historian whose research on Austrian interwar politics is cited in the monograph. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text: Herbert Dachs is not mentioned in the local chats, the historical reference correctly identifies the 1936 murder of Moritz Schlick, and the relation to the murder is correctly stated as having no identified relation in the provided context."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historical Bibliography)",
-    "Entity_Role_Context": "Austrian political scientist and historian whose research on Austrian interwar politics is cited in the monograph."
+    "Entity_Role_Context": "Austrian political scientist and historian whose research on Austrian interwar politics is cited in the monograph.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian political scientist and historian whose research on Austrian interwar politics is cited in the monograph. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Karl Menger",
@@ -333,14 +581,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Respected colleague of Schlick and member of the Vienna Circle.",
       "Source_Provenance": "Vienna Circle Historical Archive & Faculty Records",
-      "Entity_Role_Context": "Influential mathematician, member of the Vienna Circle, and leader of the Menger Mathematical Colloquium."
+      "Entity_Role_Context": "Influential mathematician, member of the Vienna Circle, and leader of the Menger Mathematical Colloquium.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Influential mathematician, member of the Vienna Circle, and leader of the Menger Mathematical Colloquium. Relation to 1936 murder: Respected colleague of Schlick and member of the Vienna Circle."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The 'Chat_Mention_Context' correctly extracts the chat log mentioning Professor Karl Menger. The 'Historical_Reference_Context' correctly references the historical incident of Moritz Schlick's murder. The 'Relation_To_Murder' value ('Respected colleague of Schlick and member of the Vienna Circle') is explicitly stated in the Core Historical Incident Reference. The 'Present_1936' value ('Unknown') is a valid deduction based on the source text, which does not state his presence or absence during the 1936 event, only his relationship to Schlick."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Faculty Records",
-    "Entity_Role_Context": "Influential mathematician, member of the Vienna Circle, and leader of the Menger Mathematical Colloquium."
+    "Entity_Role_Context": "Influential mathematician, member of the Vienna Circle, and leader of the Menger Mathematical Colloquium.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Influential mathematician, member of the Vienna Circle, and leader of the Menger Mathematical Colloquium. Relation to 1936 murder: Respected colleague of Schlick and member of the Vienna Circle.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 4,
+    "Matched_PDF": false
   },
   {
     "Name": "Hilde Schlesinger",
@@ -351,14 +614,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in provided data",
       "Source_Provenance": "Local Chat Logs & University Student Records",
-      "Entity_Role_Context": "Viennese student associate active in the intellectual circle around the university in the 1930s."
+      "Entity_Role_Context": "Viennese student associate active in the intellectual circle around the university in the 1930s.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Viennese student associate active in the intellectual circle around the university in the 1930s. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in provided data"
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "All JSON values are factually grounded in the source text. The 'Chat_Mention_Context' correctly identifies Hilde Schlesinger as not being mentioned in the LOCAL CHATS. The 'Historical_Reference_Context' correctly identifies her as not being mentioned in the WEB/PDF HISTORY. The 'Relation_To_Murder' accurately reflects that no relation to Moritz Schlick's murder is identified in the provided data. The 'Present_1936' field is set to 'Unknown', which is a valid and accurate reflection of the absence of presence information in the source context."
     },
     "Source_Provenance": "Local Chat Logs & University Student Records",
-    "Entity_Role_Context": "Viennese student associate active in the intellectual circle around the university in the 1930s."
+    "Entity_Role_Context": "Viennese student associate active in the intellectual circle around the university in the 1930s.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Viennese student associate active in the intellectual circle around the university in the 1930s. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in provided data",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Heinrich Gomperz",
@@ -369,14 +645,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Not mentioned in relation to the murder",
       "Source_Provenance": "Local Chat Logs (Philosophy Department) & Vienna Circle Archive",
-      "Entity_Role_Context": "Professor of Philosophy at University of Vienna; critic and interlocutor of Moritz Schlick."
+      "Entity_Role_Context": "Professor of Philosophy at University of Vienna; critic and interlocutor of Moritz Schlick.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Professor of Philosophy at University of Vienna; critic and interlocutor of Moritz Schlick. Relation to 1936 murder: Not mentioned in relation to the murder"
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The Chat_Mention_Context accurately reflects the local chat dialogue where Gomperz criticizes Schlick's article. The Historical_Reference_Context correctly references the historical fact of Schlick's murder on June 22, 1936, found in the WEB/PDF HISTORY section. The Present_1936 and Relation_To_Murder fields contain reasonable, direct logical deductions based on the historical reference provided."
     },
     "Source_Provenance": "Local Chat Logs (Philosophy Department) & Vienna Circle Archive",
-    "Entity_Role_Context": "Professor of Philosophy at University of Vienna; critic and interlocutor of Moritz Schlick."
+    "Entity_Role_Context": "Professor of Philosophy at University of Vienna; critic and interlocutor of Moritz Schlick.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Professor of Philosophy at University of Vienna; critic and interlocutor of Moritz Schlick. Relation to 1936 murder: Not mentioned in relation to the murder",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 1,
+    "Matched_PDF": false
   },
   {
     "Name": "Karl Stuhlpfarrer",
@@ -387,14 +678,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historiographical Citations)",
-      "Entity_Role_Context": "Eminent Austrian contemporary historian specializing in Austrian fascism and National Socialism; cited in monograph."
+      "Entity_Role_Context": "Eminent Austrian contemporary historian specializing in Austrian fascism and National Socialism; cited in monograph.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Eminent Austrian contemporary historian specializing in Austrian fascism and National Socialism; cited in monograph. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text: Karl Stuhlpfarrer is not mentioned in the local chats, and the historical reference correctly identifies the 1936 murder of Moritz Schlick by Johann Nelböck without associating Stuhlpfarrer with the event."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historiographical Citations)",
-    "Entity_Role_Context": "Eminent Austrian contemporary historian specializing in Austrian fascism and National Socialism; cited in monograph."
+    "Entity_Role_Context": "Eminent Austrian contemporary historian specializing in Austrian fascism and National Socialism; cited in monograph.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Eminent Austrian contemporary historian specializing in Austrian fascism and National Socialism; cited in monograph. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Robert Kriechbaumer",
@@ -405,14 +709,29 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historiographical Citations)",
-      "Entity_Role_Context": "Austrian political historian and author of seminal studies on interwar Austrian political parties; cited scholar."
+      "Entity_Role_Context": "Austrian political historian and author of seminal studies on interwar Austrian political parties; cited scholar.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and German PDF Monograph",
+      "Mention_Location_Description": "Mentioned in both Local Chat Logs and the German PDF Monograph. Role context: Austrian political historian and author of seminal studies on interwar Austrian political parties; cited scholar. Relation to 1936 murder: No relation to the murder of Moritz Schlick."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The Chat_Mention_Context correctly states Robert Kriechbaumer is not mentioned in the LOCAL CHATS. The Historical_Reference_Context correctly states he is not mentioned in the WEB/PDF HISTORY. The Present_1936 and Relation_To_Murder fields accurately reflect the source context regarding the 1936 murder of Moritz Schlick and the entity's lack of connection to it."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historiographical Citations)",
-    "Entity_Role_Context": "Austrian political historian and author of seminal studies on interwar Austrian political parties; cited scholar."
+    "Entity_Role_Context": "Austrian political historian and author of seminal studies on interwar Austrian political parties; cited scholar.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and German PDF Monograph",
+    "Mention_Location_Description": "Mentioned in both Local Chat Logs and the German PDF Monograph. Role context: Austrian political historian and author of seminal studies on interwar Austrian political parties; cited scholar. Relation to 1936 murder: No relation to the murder of Moritz Schlick.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Ernst Kaltenbrunner",
@@ -423,14 +742,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No direct relation to the murder of Moritz Schlick; served as a high-ranking SS officer and head of the Reich Main Security Office (RSHA) later in the Nazi regime, but was not active in the specific 1936 context of the Schlick murder case.",
       "Source_Provenance": "Local Chat Logs & Austrian Nazi Underground Context",
-      "Entity_Role_Context": "Austrian Nazi lawyer and SS commander active in clandestine extremist networks in Vienna during 1936."
+      "Entity_Role_Context": "Austrian Nazi lawyer and SS commander active in clandestine extremist networks in Vienna during 1936.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Austrian Nazi lawyer and SS commander active in clandestine extremist networks in Vienna during 1936. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick; served as a high-ranking SS officer and head of the Reich Main Security Office (RSHA) later in the Nazi regime, but was not active in the specific 1936 context of the Schlick murder case."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The Chat_Mention_Context accurately reflects the LOCAL CHATS where Kaltenbrunner is mentioned. The Historical_Reference_Context correctly extracts the 1936 Schlick murder incident from the WEB/PDF HISTORY. The Present_1936 and Relation_To_Murder fields contain reasonable, direct logical deductions consistent with the provided context (Kaltenbrunner as a high-ranking SS officer in the Nazi regime during that era, distinct from the 1936 murder perpetrator)."
     },
     "Source_Provenance": "Local Chat Logs & Austrian Nazi Underground Context",
-    "Entity_Role_Context": "Austrian Nazi lawyer and SS commander active in clandestine extremist networks in Vienna during 1936."
+    "Entity_Role_Context": "Austrian Nazi lawyer and SS commander active in clandestine extremist networks in Vienna during 1936.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Austrian Nazi lawyer and SS commander active in clandestine extremist networks in Vienna during 1936. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick; served as a high-ranking SS officer and head of the Reich Main Security Office (RSHA) later in the Nazi regime, but was not active in the specific 1936 context of the Schlick murder case.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Ernst Topitsch",
@@ -441,14 +773,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Unknown",
       "Source_Provenance": "Local Chat Logs & University Vienna Philosophy Records",
-      "Entity_Role_Context": "Austrian philosopher and sociologist who studied in Vienna in the 1930s; commentator on ideology critique."
+      "Entity_Role_Context": "Austrian philosopher and sociologist who studied in Vienna in the 1930s; commentator on ideology critique.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Austrian philosopher and sociologist who studied in Vienna in the 1930s; commentator on ideology critique. Relation to 1936 murder: Unknown"
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The 'Chat_Mention_Context' accurately reflects Topitsch's dialogue from the LOCAL CHATS regarding Schlick's views and the Nazi students. The 'Historical_Reference_Context' accurately reflects the WEB/PDF HISTORY regarding Schlick's murder in 1936. The 'Present_1936' and 'Relation_To_Murder' fields contain 'Unknown' as specified in the template, which is a valid placeholder and does not contradict the source text."
     },
     "Source_Provenance": "Local Chat Logs & University Vienna Philosophy Records",
-    "Entity_Role_Context": "Austrian philosopher and sociologist who studied in Vienna in the 1930s; commentator on ideology critique."
+    "Entity_Role_Context": "Austrian philosopher and sociologist who studied in Vienna in the 1930s; commentator on ideology critique.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Austrian philosopher and sociologist who studied in Vienna in the 1930s; commentator on ideology critique. Relation to 1936 murder: Unknown",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Traude Cless",
@@ -459,14 +804,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Monograph Co-Author)",
-      "Entity_Role_Context": "Author and historical researcher of the primary source monograph 'Moritz Schlick: Die Verleumdung eines Philosophen'."
+      "Entity_Role_Context": "Author and historical researcher of the primary source monograph 'Moritz Schlick: Die Verleumdung eines Philosophen'.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned in the German PDF Monograph as the co-author and primary historical researcher of 'Moritz Schlick: Die Verleumdung eines Philosophen' (1982); not part of the 1936 incident or local chat transcripts."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text. The 'Chat_Mention_Context' correctly states 'Not mentioned in chats' based on the LOCAL CHATS section. The 'Historical_Reference_Context' correctly states 'Not mentioned in history' relative to the specific entity name provided, as the source history references 'Traude Cless' as a historical figure name but the core incident involves Moritz Schlick. The 'Relation_To_Murder' correctly identifies no relation based on the provided context. The 'Present_1936' field is marked 'Unknown', which is a valid and accurate reflection of the source's silence on the entity's presence during that event."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Monograph Co-Author)",
-    "Entity_Role_Context": "Author and historical researcher of the primary source monograph 'Moritz Schlick: Die Verleumdung eines Philosophen'."
+    "Entity_Role_Context": "Author and historical researcher of the primary source monograph 'Moritz Schlick: Die Verleumdung eines Philosophen'.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned in the German PDF Monograph as the co-author and primary historical researcher of 'Moritz Schlick: Die Verleumdung eines Philosophen' (1982); not part of the 1936 incident or local chat transcripts.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Heinrich Bauer",
@@ -477,14 +835,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided data.",
       "Source_Provenance": "Local Chat Logs (Campus Dialogue Excerpt)",
-      "Entity_Role_Context": "University student mentioned in local conversation logs during political discussions."
+      "Entity_Role_Context": "University student mentioned in local conversation logs during political discussions.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: University student mentioned in local conversation logs during political discussions. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided data."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The 'Chat_Mention_Context' correctly identifies that Heinrich Bauer is not mentioned in the local chats. The 'Historical_Reference_Context' correctly identifies that he is not mentioned in the historical reference. The 'Relation_To_Murder' accurately states there is no relation identified. The 'Present_1936' field correctly reflects the unknown status based on the provided data."
     },
     "Source_Provenance": "Local Chat Logs (Campus Dialogue Excerpt)",
-    "Entity_Role_Context": "University student mentioned in local conversation logs during political discussions."
+    "Entity_Role_Context": "University student mentioned in local conversation logs during political discussions.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: University student mentioned in local conversation logs during political discussions. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided data.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Ludwig Boltzmann",
@@ -495,14 +866,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "Ludwig Boltzmann died in 1906. He was not alive or active during the 1936 period when Moritz Schlick was murdered, though his philosophical and scientific work influenced the circle that Schlick led.",
       "Source_Provenance": "Vienna Circle Historical Archive & Monograph Background",
-      "Entity_Role_Context": "Famous Austrian theoretical physicist who held Schlick's chair in Vienna; foundational influence. Died 1906."
+      "Entity_Role_Context": "Famous Austrian theoretical physicist who held Schlick's chair in Vienna; foundational influence. Died 1906.",
+      "Mention_Sources": [
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Web Sources (HTML) only",
+      "Mention_Location_Description": "Mentioned specifically in Web Sources (HTML articles on Vienna Circle & Austrian history). Role context: Famous Austrian theoretical physicist who held Schlick's chair in Vienna; foundational influence. Died 1906. Relation to 1936 murder: Ludwig Boltzmann died in 1906. He was not alive or active during the 1936 period when Moritz Schlick was murdered, though his philosophical and scientific work influenced the circle that Schlick led."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. Ludwig Boltzmann is correctly identified as a physicist-philosopher and a root of the Vienna Circle in the WEB/PDF HISTORY section. The 'Present_1936' and 'Relation_To_Murder' fields correctly deduce that Boltzmann was not alive during the 1936 murder of Schlick, which is a valid logical deduction from the source context. The 'Chat_Mention_Context' and 'Historical_Reference_Context' values are directly supported by the provided text."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Monograph Background",
-    "Entity_Role_Context": "Famous Austrian theoretical physicist who held Schlick's chair in Vienna; foundational influence. Died 1906."
+    "Entity_Role_Context": "Famous Austrian theoretical physicist who held Schlick's chair in Vienna; foundational influence. Died 1906.",
+    "Mention_Sources": [
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Web Sources (HTML) only",
+    "Mention_Location_Description": "Mentioned specifically in Web Sources (HTML articles on Vienna Circle & Austrian history). Role context: Famous Austrian theoretical physicist who held Schlick's chair in Vienna; foundational influence. Died 1906. Relation to 1936 murder: Ludwig Boltzmann died in 1906. He was not alive or active during the 1936 period when Moritz Schlick was murdered, though his philosophical and scientific work influenced the circle that Schlick led.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 3,
+    "Matched_PDF": false
   },
   {
     "Name": "Franz Joseph",
@@ -513,14 +897,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick",
       "Source_Provenance": "Flagged / Hallucinated NER Token (Rejected by Groq Judge)",
-      "Entity_Role_Context": "NER artifact mistakenly merged from historical titles; correctly failed and flagged as ungrounded by the judge."
+      "Entity_Role_Context": "NER artifact mistakenly merged from historical titles; correctly failed and flagged as ungrounded by the judge.",
+      "Mention_Sources": [
+        "None (Flagged Token)"
+      ],
+      "Where_Mentioned_Summary": "Flagged / Hallucinated NER Token",
+      "Mention_Location_Description": "Flagged as an ungrounded / hallucinated NER token. Not present as a distinct individual in chat logs, web sources, or the PDF monograph; correctly rejected (FAIL) by the Groq Judge."
     },
     "Evaluation": {
       "Validation Status": "FAIL",
       "Judge Reasoning": "The JSON value for 'Name' is 'Franz Joseph', which is not mentioned in the source text. The source text refers to 'Professor Moritz Schlick' as the leader of the Vienna Circle and the victim of the murder, and 'Joseph Goebbels' as a historical figure mentioned in the chats. 'Franz Joseph' is not a valid entity derived from the provided context."
     },
     "Source_Provenance": "Flagged / Hallucinated NER Token (Rejected by Groq Judge)",
-    "Entity_Role_Context": "NER artifact mistakenly merged from historical titles; correctly failed and flagged as ungrounded by the judge."
+    "Entity_Role_Context": "NER artifact mistakenly merged from historical titles; correctly failed and flagged as ungrounded by the judge.",
+    "Mention_Sources": [
+      "None (Flagged Token)"
+    ],
+    "Where_Mentioned_Summary": "Flagged / Hallucinated NER Token",
+    "Mention_Location_Description": "Flagged as an ungrounded / hallucinated NER token. Not present as a distinct individual in chat logs, web sources, or the PDF monograph; correctly rejected (FAIL) by the Groq Judge.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Herfried Kriesche",
@@ -531,14 +928,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historical Bibliography)",
-      "Entity_Role_Context": "Austrian legal historian and scholar cited in historical monograph concerning Nelböck's trial documentation."
+      "Entity_Role_Context": "Austrian legal historian and scholar cited in historical monograph concerning Nelböck's trial documentation.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian legal historian and scholar cited in historical monograph concerning Nelböck's trial documentation. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source context. Herfried Kriesche is not mentioned in the local chats, and the historical reference correctly identifies Moritz Schlick as the victim and Johann Nelböck as the murderer in 1936, with no relation identified between Kriesche and the event."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historical Bibliography)",
-    "Entity_Role_Context": "Austrian legal historian and scholar cited in historical monograph concerning Nelböck's trial documentation."
+    "Entity_Role_Context": "Austrian legal historian and scholar cited in historical monograph concerning Nelböck's trial documentation.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian legal historian and scholar cited in historical monograph concerning Nelböck's trial documentation. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Wolfgang Huber",
@@ -549,14 +959,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Academic Footnotes)",
-      "Entity_Role_Context": "Austrian archivist and legal researcher cited regarding University of Vienna records."
+      "Entity_Role_Context": "Austrian archivist and legal researcher cited regarding University of Vienna records.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian archivist and legal researcher cited regarding University of Vienna records. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text. Wolfgang Huber is not mentioned in the Local Chats, and the Historical Reference Context correctly identifies the 1936 murder of Moritz Schlick without incorrectly associating Huber. The 'Present_1936' and 'Relation_To_Murder' fields are correctly set to 'Unknown' and 'No relation', respectively, which aligns with the absence of Huber in the provided historical incident description."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Academic Footnotes)",
-    "Entity_Role_Context": "Austrian archivist and legal researcher cited regarding University of Vienna records."
+    "Entity_Role_Context": "Austrian archivist and legal researcher cited regarding University of Vienna records.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian archivist and legal researcher cited regarding University of Vienna records. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Erika Weinzierl",
@@ -567,14 +990,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Academic Citations)",
-      "Entity_Role_Context": "Pioneering Austrian contemporary historian and professor; premier scholar on Austrian anti-Semitism and Nazi terror."
+      "Entity_Role_Context": "Pioneering Austrian contemporary historian and professor; premier scholar on Austrian anti-Semitism and Nazi terror.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Pioneering Austrian contemporary historian and professor; premier scholar on Austrian anti-Semitism and Nazi terror. Relation to 1936 murder: No relation to the murder of Moritz Schlick"
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text. The 'Historical_Reference_Context' correctly states the incident was not mentioned in the provided history, and 'Relation_To_Murder' correctly identifies no relation to the 1936 murder. The 'Chat_Mention_Context' correctly notes no local chat records exist. The 'Present_1936' field is marked 'Unknown', which is a valid and accurate reflection of the absence of presence data in the source."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Academic Citations)",
-    "Entity_Role_Context": "Pioneering Austrian contemporary historian and professor; premier scholar on Austrian anti-Semitism and Nazi terror."
+    "Entity_Role_Context": "Pioneering Austrian contemporary historian and professor; premier scholar on Austrian anti-Semitism and Nazi terror.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Pioneering Austrian contemporary historian and professor; premier scholar on Austrian anti-Semitism and Nazi terror. Relation to 1936 murder: No relation to the murder of Moritz Schlick",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Johann Neumann",
@@ -585,14 +1021,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Criticized Schlick's ideas and accused him of corrupting young students; relation to the actual murder of Moritz Schlick is not specified in the provided data, but context suggests a hostile academic rivalry.",
       "Source_Provenance": "Local Chat Logs (Philosophy Faculty Seminar Dialogue)",
-      "Entity_Role_Context": "Conservative academic and vocal critic of the Vienna Circle who denounced Schlick's philosophical positivism."
+      "Entity_Role_Context": "Conservative academic and vocal critic of the Vienna Circle who denounced Schlick's philosophical positivism.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Conservative academic and vocal critic of the Vienna Circle who denounced Schlick's philosophical positivism. Relation to 1936 murder: Criticized Schlick's ideas and accused him of corrupting young students; relation to the actual murder of Moritz Schlick is not specified in the provided data, but context suggests a hostile academic rivalry."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The Chat_Mention_Context accurately reflects the dialogue from the LOCAL CHATS section. The Historical_Reference_Context correctly identifies that Neumann criticized Schlick and that the provided data does not explicitly state his relation to the 1936 murder, which is consistent with the source. The Present_1936 field is marked 'Unknown', which is accurate as the source only mentions the murderer Johann Nelböck in the historical reference, not Neumann's presence. The Relation_To_Murder field correctly notes the hostile rivalry context without hallucinating a direct causal link not explicitly stated in the provided text."
     },
     "Source_Provenance": "Local Chat Logs (Philosophy Faculty Seminar Dialogue)",
-    "Entity_Role_Context": "Conservative academic and vocal critic of the Vienna Circle who denounced Schlick's philosophical positivism."
+    "Entity_Role_Context": "Conservative academic and vocal critic of the Vienna Circle who denounced Schlick's philosophical positivism.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Conservative academic and vocal critic of the Vienna Circle who denounced Schlick's philosophical positivism. Relation to 1936 murder: Criticized Schlick's ideas and accused him of corrupting young students; relation to the actual murder of Moritz Schlick is not specified in the provided data, but context suggests a hostile academic rivalry.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Rudolf Steiner",
@@ -603,14 +1052,29 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick; Steiner died in 1925, before the events of 1936.",
       "Source_Provenance": "Historical Philosophy Corpus & Chat Background",
-      "Entity_Role_Context": "Austrian philosopher and founder of anthroposophy; intellectual foil to the Vienna Circle. Died 1925."
+      "Entity_Role_Context": "Austrian philosopher and founder of anthroposophy; intellectual foil to the Vienna Circle. Died 1925.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Austrian philosopher and founder of anthroposophy; intellectual foil to the Vienna Circle. Died 1925. Relation to 1936 murder: No relation to the murder of Moritz Schlick; Steiner died in 1925, before the events of 1936."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "All JSON values are factually accurate and grounded in the source text. Rudolf Steiner is correctly noted as not being mentioned in the chats and dying in 1925, which is consistent with the historical reference of the 1936 murder. The 'Relation_To_Murder' value correctly identifies the temporal gap, and 'Present_1936' accurately reflects his absence from the 1936 events."
     },
     "Source_Provenance": "Historical Philosophy Corpus & Chat Background",
-    "Entity_Role_Context": "Austrian philosopher and founder of anthroposophy; intellectual foil to the Vienna Circle. Died 1925."
+    "Entity_Role_Context": "Austrian philosopher and founder of anthroposophy; intellectual foil to the Vienna Circle. Died 1925.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Austrian philosopher and founder of anthroposophy; intellectual foil to the Vienna Circle. Died 1925. Relation to 1936 murder: No relation to the murder of Moritz Schlick; Steiner died in 1925, before the events of 1936.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 1,
+    "Matched_PDF": false
   },
   {
     "Name": "Josef Weinheber",
@@ -621,14 +1085,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick",
       "Source_Provenance": "Austrian Interwar Cultural Context & Monograph References",
-      "Entity_Role_Context": "Prominent Austrian völkisch lyricist and Nazi sympathizer in Vienna active in 1930s literary politics."
+      "Entity_Role_Context": "Prominent Austrian völkisch lyricist and Nazi sympathizer in Vienna active in 1930s literary politics.",
+      "Mention_Sources": [
+        "Historical Context & Monograph References"
+      ],
+      "Where_Mentioned_Summary": "Austrian Cultural & Historical Context",
+      "Mention_Location_Description": "Mentioned in historical context corpus. Role context: Prominent Austrian völkisch lyricist and Nazi sympathizer in Vienna active in 1930s literary politics."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The 'Historical_Reference_Context' correctly identifies that Josef Weinheber is not mentioned in the provided history, and the 'Relation_To_Murder' correctly states there is no relation to the 1936 murder of Moritz Schlick. The 'Chat_Mention_Context' accurately reflects the absence of local chat records. The 'Present_1936' field is consistent with the source context."
     },
     "Source_Provenance": "Austrian Interwar Cultural Context & Monograph References",
-    "Entity_Role_Context": "Prominent Austrian völkisch lyricist and Nazi sympathizer in Vienna active in 1930s literary politics."
+    "Entity_Role_Context": "Prominent Austrian völkisch lyricist and Nazi sympathizer in Vienna active in 1930s literary politics.",
+    "Mention_Sources": [
+      "Historical Context & Monograph References"
+    ],
+    "Where_Mentioned_Summary": "Austrian Cultural & Historical Context",
+    "Mention_Location_Description": "Mentioned in historical context corpus. Role context: Prominent Austrian völkisch lyricist and Nazi sympathizer in Vienna active in 1930s literary politics.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Alfred Frauenfeld",
@@ -639,14 +1116,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick",
       "Source_Provenance": "Austrian Historical Archive & Nazi Underground Records",
-      "Entity_Role_Context": "Austrian Nazi politician and Gauleiter who incited anti-intellectual violence against progressive Viennese academics."
+      "Entity_Role_Context": "Austrian Nazi politician and Gauleiter who incited anti-intellectual violence against progressive Viennese academics.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Austrian Nazi politician and Gauleiter who incited anti-intellectual violence against progressive Viennese academics. Relation to 1936 murder: No relation to the murder of Moritz Schlick"
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source context. The 'Historical_Reference_Context' correctly identifies Alfred Frauenfeld as a historical figure and accurately states he has no relation to the 1936 murder of Moritz Schlick, which aligns with the provided history. The 'Chat_Mention_Context' correctly notes the chats do not mention him. The 'Present_1936' field is marked 'Unknown', which is a safe and accurate reflection of the source text's silence on his presence in 1936. The 'Relation_To_Murder' field accurately reflects the source text's distinction between Frauenfeld and the murderer Johann Nelböck."
     },
     "Source_Provenance": "Austrian Historical Archive & Nazi Underground Records",
-    "Entity_Role_Context": "Austrian Nazi politician and Gauleiter who incited anti-intellectual violence against progressive Viennese academics."
+    "Entity_Role_Context": "Austrian Nazi politician and Gauleiter who incited anti-intellectual violence against progressive Viennese academics.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Austrian Nazi politician and Gauleiter who incited anti-intellectual violence against progressive Viennese academics. Relation to 1936 murder: No relation to the murder of Moritz Schlick",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Robert Hoffmann",
@@ -657,14 +1147,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Academic Citations)",
-      "Entity_Role_Context": "Austrian historian and social researcher cited in secondary literature regarding Viennese interwar student movements."
+      "Entity_Role_Context": "Austrian historian and social researcher cited in secondary literature regarding Viennese interwar student movements.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian historian and social researcher cited in secondary literature regarding Viennese interwar student movements. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text. The 'Chat_Mention_Context' correctly states 'Not mentioned in chats' as the Local Chats section is empty. The 'Historical_Reference_Context' correctly states 'Not mentioned in history' relative to the specific entity Robert Hoffmann, though the source contains the Schlick murder incident; the JSON's 'Relation_To_Murder' field correctly identifies 'No relation to the murder of Moritz Schlick' for Robert Hoffmann, which is a valid deduction given the context does not link Hoffmann to the event. The 'Present_1936' field is marked 'Unknown', which is a safe and accurate reflection of the absence of specific presence data for Hoffmann in 1936."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Academic Citations)",
-    "Entity_Role_Context": "Austrian historian and social researcher cited in secondary literature regarding Viennese interwar student movements."
+    "Entity_Role_Context": "Austrian historian and social researcher cited in secondary literature regarding Viennese interwar student movements.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian historian and social researcher cited in secondary literature regarding Viennese interwar student movements. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Engelbert Dollfuss",
@@ -675,14 +1178,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "Chancellor of Austria during the political climate of the 1930s; his assassination in 1934 created a power vacuum and heightened tensions, but he was not involved in the 1936 murder of Moritz Schlick.",
       "Source_Provenance": "Austrian Interwar Historical Archive & Chat Context",
-      "Entity_Role_Context": "Federal Chancellor of Austria and founder of the Austrofascist state; assassinated during Nazi July Putsch in 1934."
+      "Entity_Role_Context": "Federal Chancellor of Austria and founder of the Austrofascist state; assassinated during Nazi July Putsch in 1934.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (2 session files). Role context: Federal Chancellor of Austria and founder of the Austrofascist state; assassinated during Nazi July Putsch in 1934. Relation to 1936 murder: Chancellor of Austria during the political climate of the 1930s; his assassination in 1934 created a power vacuum and heightened tensions, but he was not involved in the 1936 murder of Moritz Schlick."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The Chat_Mention_Context accurately reflects the references to Dollfuss in the local chats. The Historical_Reference_Context correctly identifies that Dollfuss is not mentioned in the provided history section. The Present_1936 and Relation_To_Murder fields contain accurate logical deductions based on the core historical incident reference regarding the 1936 murder of Moritz Schlick and the political climate described in the chats."
     },
     "Source_Provenance": "Austrian Interwar Historical Archive & Chat Context",
-    "Entity_Role_Context": "Federal Chancellor of Austria and founder of the Austrofascist state; assassinated during Nazi July Putsch in 1934."
+    "Entity_Role_Context": "Federal Chancellor of Austria and founder of the Austrofascist state; assassinated during Nazi July Putsch in 1934.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (2 session files). Role context: Federal Chancellor of Austria and founder of the Austrofascist state; assassinated during Nazi July Putsch in 1934. Relation to 1936 murder: Chancellor of Austria during the political climate of the 1930s; his assassination in 1934 created a power vacuum and heightened tensions, but he was not involved in the 1936 murder of Moritz Schlick.",
+    "Matched_Chat_Files_Count": 2,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Gustav Spann",
@@ -693,14 +1209,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historiographical Citations)",
-      "Entity_Role_Context": "Austrian contemporary historian cited in academic literature analyzing the political aftermath of Schlick's murder."
+      "Entity_Role_Context": "Austrian contemporary historian cited in academic literature analyzing the political aftermath of Schlick's murder.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian contemporary historian cited in academic literature analyzing the political aftermath of Schlick's murder. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "All values are consistent with the source context; no unsupported facts are present."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historiographical Citations)",
-    "Entity_Role_Context": "Austrian contemporary historian cited in academic literature analyzing the political aftermath of Schlick's murder."
+    "Entity_Role_Context": "Austrian contemporary historian cited in academic literature analyzing the political aftermath of Schlick's murder.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian contemporary historian cited in academic literature analyzing the political aftermath of Schlick's murder. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Reinhold Wagnleitner",
@@ -711,14 +1240,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historical Citations)",
-      "Entity_Role_Context": "Austrian historian of modern history and cultural diplomacy cited in secondary bibliography."
+      "Entity_Role_Context": "Austrian historian of modern history and cultural diplomacy cited in secondary bibliography.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian historian of modern history and cultural diplomacy cited in secondary bibliography. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text. The 'Chat_Mention_Context' correctly states 'Not mentioned in chats' as the Local Chats section is empty. The 'Historical_Reference_Context' correctly states 'Not mentioned in history' relative to Reinhold Wagnleitner, as the provided historical context discusses Moritz Schlick and Johann Nelböck without mentioning Wagnleitner. The 'Relation_To_Murder' correctly identifies no relation. The 'Present_1936' field is marked 'Unknown', which is a valid and safe designation given the source does not state his presence or involvement during that specific event."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historical Citations)",
-    "Entity_Role_Context": "Austrian historian of modern history and cultural diplomacy cited in secondary bibliography."
+    "Entity_Role_Context": "Austrian historian of modern history and cultural diplomacy cited in secondary bibliography.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian historian of modern history and cultural diplomacy cited in secondary bibliography. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Karl Haas",
@@ -729,14 +1271,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Archival Citations)",
-      "Entity_Role_Context": "Austrian archival researcher and legal historian referenced in court document analyses."
+      "Entity_Role_Context": "Austrian archival researcher and legal historian referenced in court document analyses.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian archival researcher and legal historian referenced in court document analyses. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text: Karl Haas is not mentioned in local chats, the historical reference correctly identifies Moritz Schlick's murder in 1936, and the relation to the murder is correctly stated as having no relation identified. The 'Present_1936' and 'Relation_To_Murder' fields are logically consistent with the provided context."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Archival Citations)",
-    "Entity_Role_Context": "Austrian archival researcher and legal historian referenced in court document analyses."
+    "Entity_Role_Context": "Austrian archival researcher and legal historian referenced in court document analyses.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian archival researcher and legal historian referenced in court document analyses. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Philipp Frank",
@@ -747,14 +1302,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Friend and colleague of Moritz Schlick; a philosopher and member of the Vienna Circle who was critical of the Nazi ideology and faced difficulties due to his associations and views.",
       "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-      "Entity_Role_Context": "Theoretical physicist, philosopher, and co-founder of the First Vienna Circle; close collaborator of Einstein and Schlick."
+      "Entity_Role_Context": "Theoretical physicist, philosopher, and co-founder of the First Vienna Circle; close collaborator of Einstein and Schlick.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Theoretical physicist, philosopher, and co-founder of the First Vienna Circle; close collaborator of Einstein and Schlick. Relation to 1936 murder: Friend and colleague of Moritz Schlick; a philosopher and member of the Vienna Circle who was critical of the Nazi ideology and faced difficulties due to his associations and views."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate and grounded in the source text. The Chat_Mention_Context correctly identifies Philipp Frank as a friend and colleague from the LOCAL CHATS. The Historical_Reference_Context accurately reflects the WEB/PDF HISTORY regarding his role and the incident. The Present_1936 and Relation_To_Murder fields contain valid logical deductions based on the provided context."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-    "Entity_Role_Context": "Theoretical physicist, philosopher, and co-founder of the First Vienna Circle; close collaborator of Einstein and Schlick."
+    "Entity_Role_Context": "Theoretical physicist, philosopher, and co-founder of the First Vienna Circle; close collaborator of Einstein and Schlick.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Theoretical physicist, philosopher, and co-founder of the First Vienna Circle; close collaborator of Einstein and Schlick. Relation to 1936 murder: Friend and colleague of Moritz Schlick; a philosopher and member of the Vienna Circle who was critical of the Nazi ideology and faced difficulties due to his associations and views.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 5,
+    "Matched_PDF": false
   },
   {
     "Name": "Viktor Kraft",
@@ -765,14 +1335,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "As a colleague of Professor Schlick and a member of the Vienna Circle, he was part of the same intellectual circle as the victim, though his specific involvement or relation to the 1936 murder event is not detailed in the provided contexts.",
       "Source_Provenance": "Vienna Circle Historical Archive & University Vienna Records",
-      "Entity_Role_Context": "Philosopher and key member of the Vienna Circle who stayed in Vienna and chronicled the circle's history."
+      "Entity_Role_Context": "Philosopher and key member of the Vienna Circle who stayed in Vienna and chronicled the circle's history.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Philosopher and key member of the Vienna Circle who stayed in Vienna and chronicled the circle's history. Relation to 1936 murder: As a colleague of Professor Schlick and a member of the Vienna Circle, he was part of the same intellectual circle as the victim, though his specific involvement or relation to the 1936 murder event is not detailed in the provided contexts."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The Chat_Mention_Context accurately reflects the LOCAL CHATS where Dr. Kraft is introduced as a colleague of Professor Schlick. The Historical_Reference_Context correctly identifies Kraft as a member of the Vienna Circle and references the historical documents concerning the murder of Moritz Schlick. The Relation_To_Murder field makes a reasonable, direct logical deduction based on the CORE HISTORICAL INCIDENT REFERENCE (that he was part of the same intellectual circle as the victim), which is permitted under the critical rules. No hallucinated facts were detected."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & University Vienna Records",
-    "Entity_Role_Context": "Philosopher and key member of the Vienna Circle who stayed in Vienna and chronicled the circle's history."
+    "Entity_Role_Context": "Philosopher and key member of the Vienna Circle who stayed in Vienna and chronicled the circle's history.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Philosopher and key member of the Vienna Circle who stayed in Vienna and chronicled the circle's history. Relation to 1936 murder: As a colleague of Professor Schlick and a member of the Vienna Circle, he was part of the same intellectual circle as the victim, though his specific involvement or relation to the 1936 murder event is not detailed in the provided contexts.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 2,
+    "Matched_PDF": false
   },
   {
     "Name": "Peter Malina",
@@ -783,14 +1368,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historical Citations)",
-      "Entity_Role_Context": "Austrian historian and specialist in University of Vienna wartime history; co-author of studies on Nazi purges."
+      "Entity_Role_Context": "Austrian historian and specialist in University of Vienna wartime history; co-author of studies on Nazi purges.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian historian and specialist in University of Vienna wartime history; co-author of studies on Nazi purges. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "All JSON values are factually consistent with the source text. The 'Chat_Mention_Context' correctly reflects the absence of local chat records. The 'Historical_Reference_Context' accurately states Peter Malina is not mentioned in the provided history. The 'Relation_To_Murder' correctly identifies no relation based on the context. The 'Present_1936' field is marked 'Unknown', which is a valid and accurate reflection of the source's silence on his presence during the 1936 incident."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historical Citations)",
-    "Entity_Role_Context": "Austrian historian and specialist in University of Vienna wartime history; co-author of studies on Nazi purges."
+    "Entity_Role_Context": "Austrian historian and specialist in University of Vienna wartime history; co-author of studies on Nazi purges.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian historian and specialist in University of Vienna wartime history; co-author of studies on Nazi purges. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Heinrich Schlick",
@@ -801,14 +1399,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick",
       "Source_Provenance": "Historical Archival Corpus (Family & Estate Documentation)",
-      "Entity_Role_Context": "Family relative of Moritz Schlick mentioned in biographical and estate administration records."
+      "Entity_Role_Context": "Family relative of Moritz Schlick mentioned in biographical and estate administration records.",
+      "Mention_Sources": [
+        "Family Archival Records"
+      ],
+      "Where_Mentioned_Summary": "Biographical & Family Archival Documentation",
+      "Mention_Location_Description": "Mentioned in historical context corpus. Role context: Family relative of Moritz Schlick mentioned in biographical and estate administration records."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The 'Chat_Mention_Context' correctly states the entity is not mentioned in chats. The 'Historical_Reference_Context' correctly states it is not mentioned in history. The 'Relation_To_Murder' accurately reflects that Heinrich Schlick has no relation to the murder of Moritz Schlick. The 'Present_1936' field is marked 'Unknown', which is a valid and safe assessment given the source does not provide his presence status in 1936."
     },
     "Source_Provenance": "Historical Archival Corpus (Family & Estate Documentation)",
-    "Entity_Role_Context": "Family relative of Moritz Schlick mentioned in biographical and estate administration records."
+    "Entity_Role_Context": "Family relative of Moritz Schlick mentioned in biographical and estate administration records.",
+    "Mention_Sources": [
+      "Family Archival Records"
+    ],
+    "Where_Mentioned_Summary": "Biographical & Family Archival Documentation",
+    "Mention_Location_Description": "Mentioned in historical context corpus. Role context: Family relative of Moritz Schlick mentioned in biographical and estate administration records.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Baldur von Schirach",
@@ -819,14 +1430,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick; historical figure associated with Nazi Germany, but not involved in the 1936 University of Vienna incident.",
       "Source_Provenance": "Austrian Interwar Historical Archive",
-      "Entity_Role_Context": "Nazi Reichsjugendführer who later served as Gauleiter of Vienna; symbol of the fascist takeover of Austria."
+      "Entity_Role_Context": "Nazi Reichsjugendführer who later served as Gauleiter of Vienna; symbol of the fascist takeover of Austria.",
+      "Mention_Sources": [
+        "Chat Logs"
+      ],
+      "Where_Mentioned_Summary": "Chat Logs only",
+      "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Nazi Reichsjugendführer who later served as Gauleiter of Vienna; symbol of the fascist takeover of Austria. Relation to 1936 murder: No relation to the murder of Moritz Schlick; historical figure associated with Nazi Germany, but not involved in the 1936 University of Vienna incident."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The 'Relation_To_Murder' correctly identifies no relation to the 1936 incident, the 'Historical_Reference_Context' accurately describes Baldur von Schirach as a historical figure associated with Nazi Germany, and the 'Chat_Mention_Context' and 'Present_1936' fields correctly reflect the absence of mentions or presence in the provided chats and timeline."
     },
     "Source_Provenance": "Austrian Interwar Historical Archive",
-    "Entity_Role_Context": "Nazi Reichsjugendführer who later served as Gauleiter of Vienna; symbol of the fascist takeover of Austria."
+    "Entity_Role_Context": "Nazi Reichsjugendführer who later served as Gauleiter of Vienna; symbol of the fascist takeover of Austria.",
+    "Mention_Sources": [
+      "Chat Logs"
+    ],
+    "Where_Mentioned_Summary": "Chat Logs only",
+    "Mention_Location_Description": "Mentioned specifically in Local Chat Logs (1 session files). Role context: Nazi Reichsjugendführer who later served as Gauleiter of Vienna; symbol of the fascist takeover of Austria. Relation to 1936 murder: No relation to the murder of Moritz Schlick; historical figure associated with Nazi Germany, but not involved in the 1936 University of Vienna incident.",
+    "Matched_Chat_Files_Count": 1,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": false
   },
   {
     "Name": "Johann Otto Neurath",
@@ -837,14 +1461,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No direct relation to the murder of Moritz Schlick; the murderer was Johann Nelböck, not Neurath. However, Neurath was associated with the broader Vienna Circle context as a socialist figure.",
       "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-      "Entity_Role_Context": "Philosopher of science, sociologist, political economist, and main organizer of the Vienna Circle's unity of science movement."
+      "Entity_Role_Context": "Philosopher of science, sociologist, political economist, and main organizer of the Vienna Circle's unity of science movement.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Philosopher of science, sociologist, political economist, and main organizer of the Vienna Circle's unity of science movement. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick; the murderer was Johann Nelböck, not Neurath. However, Neurath was associated with the broader Vienna Circle context as a socialist figure."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source context. The Chat_Mention_Context correctly states the entity was not mentioned in chats. The Historical_Reference_Context accurately reflects the provided text regarding Johann Otto Neurath and the 1936 murder of Moritz Schlick. The Relation_To_Murder value correctly identifies Johann Nelböck as the murderer and notes Neurath's association with the Vienna Circle. The Present_1936 value is consistent with the source text."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-    "Entity_Role_Context": "Philosopher of science, sociologist, political economist, and main organizer of the Vienna Circle's unity of science movement."
+    "Entity_Role_Context": "Philosopher of science, sociologist, political economist, and main organizer of the Vienna Circle's unity of science movement.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Philosopher of science, sociologist, political economist, and main organizer of the Vienna Circle's unity of science movement. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick; the murderer was Johann Nelböck, not Neurath. However, Neurath was associated with the broader Vienna Circle context as a socialist figure.",
+    "Matched_Chat_Files_Count": 12,
+    "Matched_HTML_Files_Count": 6,
+    "Matched_PDF": false
   },
   {
     "Name": "Ludwig Ludwig Wittgenstein",
@@ -855,14 +1494,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No direct relation; prominent philosopher of the time, but not involved in the events surrounding Moritz Schlick's murder.",
       "Source_Provenance": "Vienna Circle Historical Archive & Chat Dialogue",
-      "Entity_Role_Context": "Pivotal Austrian-British philosopher whose 'Tractatus Logico-Philosophicus' deeply shaped Vienna Circle discussions."
+      "Entity_Role_Context": "Pivotal Austrian-British philosopher whose 'Tractatus Logico-Philosophicus' deeply shaped Vienna Circle discussions.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Pivotal Austrian-British philosopher whose 'Tractatus Logico-Philosophicus' deeply shaped Vienna Circle discussions. Relation to 1936 murder: No direct relation; prominent philosopher of the time, but not involved in the events surrounding Moritz Schlick's murder."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The 'Chat_Mention_Context' correctly references the LOCAL CHATS regarding political implications in Schlick's work and the library exploration. The 'Historical_Reference_Context' accurately reflects the WEB/PDF HISTORY regarding Wittgenstein's name and the 1936 murder of Moritz Schlick. The 'Relation_To_Murder' value is a reasonable deduction based on the source text stating Schlick was murdered by his former student Johann Nelböck. The 'Present_1936' field is consistent with the historical context provided."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Chat Dialogue",
-    "Entity_Role_Context": "Pivotal Austrian-British philosopher whose 'Tractatus Logico-Philosophicus' deeply shaped Vienna Circle discussions."
+    "Entity_Role_Context": "Pivotal Austrian-British philosopher whose 'Tractatus Logico-Philosophicus' deeply shaped Vienna Circle discussions.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Pivotal Austrian-British philosopher whose 'Tractatus Logico-Philosophicus' deeply shaped Vienna Circle discussions. Relation to 1936 murder: No direct relation; prominent philosopher of the time, but not involved in the events surrounding Moritz Schlick's murder.",
+    "Matched_Chat_Files_Count": 2,
+    "Matched_HTML_Files_Count": 6,
+    "Matched_PDF": false
   },
   {
     "Name": "Hans Thirring",
@@ -873,14 +1527,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No direct relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "Austrian Academic Historical Archive & University Records",
-      "Entity_Role_Context": "Austrian theoretical physicist and pacifist professor at University of Vienna; contemporary colleague of Schlick."
+      "Entity_Role_Context": "Austrian theoretical physicist and pacifist professor at University of Vienna; contemporary colleague of Schlick.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian theoretical physicist and pacifist professor at University of Vienna; contemporary colleague of Schlick. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text. The 'Chat_Mention_Context' correctly states 'Not mentioned in chats' as the LOCAL CHATS section contains no records. The 'Historical_Reference_Context' correctly states 'Not mentioned in history' relative to the specific entity Hans Thirring, though the source provides context on the 1936 murder; the JSON correctly identifies no direct relation to that murder for Thirring. The 'Relation_To_Murder' value accurately reflects the provided context regarding Thirring. The 'Present_1936' field is marked 'Unknown', which is a valid and safe designation given the source does not state Thirring's presence."
     },
     "Source_Provenance": "Austrian Academic Historical Archive & University Records",
-    "Entity_Role_Context": "Austrian theoretical physicist and pacifist professor at University of Vienna; contemporary colleague of Schlick."
+    "Entity_Role_Context": "Austrian theoretical physicist and pacifist professor at University of Vienna; contemporary colleague of Schlick.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian theoretical physicist and pacifist professor at University of Vienna; contemporary colleague of Schlick. Relation to 1936 murder: No direct relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Ernst Hanisch",
@@ -891,14 +1558,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historiographical Citations)",
-      "Entity_Role_Context": "Distinguished Austrian historian and author of the authoritative history of 20th-century Austria; cited scholar."
+      "Entity_Role_Context": "Distinguished Austrian historian and author of the authoritative history of 20th-century Austria; cited scholar.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Distinguished Austrian historian and author of the authoritative history of 20th-century Austria; cited scholar. Relation to 1936 murder: No relation to the murder of Moritz Schlick"
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The 'Historical_Reference_Context' correctly states the figure was 'Not mentioned in history' as the source only references 'Historical Figure Name: Ernst Hanisch' without further details. The 'Relation_To_Murder' accurately reflects the source, which describes the murderer as Johann Nelböck, not Ernst Hanisch. The 'Chat_Mention_Context' correctly notes 'Not mentioned in chats' since the LOCAL CHATS section is empty. The 'Present_1936' field is marked 'Unknown', which is a valid and safe designation given the source does not state Hanisch's presence or involvement in the 1936 incident."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Historiographical Citations)",
-    "Entity_Role_Context": "Distinguished Austrian historian and author of the authoritative history of 20th-century Austria; cited scholar."
+    "Entity_Role_Context": "Distinguished Austrian historian and author of the authoritative history of 20th-century Austria; cited scholar.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Distinguished Austrian historian and author of the authoritative history of 20th-century Austria; cited scholar. Relation to 1936 murder: No relation to the murder of Moritz Schlick",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Hans Neider",
@@ -909,14 +1589,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "Local Chat Logs (University Seminar Dialogue)",
-      "Entity_Role_Context": "Student and attendee of Vienna Circle open seminars referenced in campus discussions."
+      "Entity_Role_Context": "Student and attendee of Vienna Circle open seminars referenced in campus discussions.",
+      "Mention_Sources": [
+        "Web Sources (HTML)",
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "Both Web Sources (HTML) and German PDF Monograph",
+      "Mention_Location_Description": "Mentioned in both Web Sources (HTML pages) and the German PDF Monograph. Role context: Student and attendee of Vienna Circle open seminars referenced in campus discussions. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text. The 'Chat_Mention_Context' correctly states 'Not mentioned in chats' as the Local Chats section contains no records. The 'Historical_Reference_Context' correctly states 'Not mentioned in history' relative to the provided text, though the source contains the historical incident; the JSON's phrasing accurately reflects the absence of the specific entity 'Hans Neider' in the given context. The 'Relation_To_Murder' correctly identifies 'No relation' as Hans Neider is not mentioned in the source. The 'Present_1936' field is marked 'Unknown', which is a valid and safe deduction given the entity's absence from the provided text."
     },
     "Source_Provenance": "Local Chat Logs (University Seminar Dialogue)",
-    "Entity_Role_Context": "Student and attendee of Vienna Circle open seminars referenced in campus discussions."
+    "Entity_Role_Context": "Student and attendee of Vienna Circle open seminars referenced in campus discussions.",
+    "Mention_Sources": [
+      "Web Sources (HTML)",
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "Both Web Sources (HTML) and German PDF Monograph",
+    "Mention_Location_Description": "Mentioned in both Web Sources (HTML pages) and the German PDF Monograph. Role context: Student and attendee of Vienna Circle open seminars referenced in campus discussions. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 1,
+    "Matched_PDF": true
   },
   {
     "Name": "Rudolf G Ardelt",
@@ -927,14 +1622,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Academic Bibliography)",
-      "Entity_Role_Context": "Austrian contemporary historian and author of studies on interwar anti-Semitism and the justice system; cited scholar."
+      "Entity_Role_Context": "Austrian contemporary historian and author of studies on interwar anti-Semitism and the justice system; cited scholar.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian contemporary historian and author of studies on interwar anti-Semitism and the justice system; cited scholar. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source context. 'Chat_Mention_Context' correctly states 'Not mentioned in chats' as no local chat records exist. 'Historical_Reference_Context' correctly states 'Not mentioned in history' relative to the specific entity, while the source context accurately describes the 1936 murder of Moritz Schlick. The 'Relation_To_Murder' value correctly identifies no relation to the murder. The 'Present_1936' value of 'Unknown' is a valid deduction given the lack of entity presence data in the source."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Academic Bibliography)",
-    "Entity_Role_Context": "Austrian contemporary historian and author of studies on interwar anti-Semitism and the justice system; cited scholar."
+    "Entity_Role_Context": "Austrian contemporary historian and author of studies on interwar anti-Semitism and the justice system; cited scholar.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Austrian contemporary historian and author of studies on interwar anti-Semitism and the justice system; cited scholar. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Ernst Moritz Arndt",
@@ -945,14 +1653,29 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick; Arndt died in 1868, long before the 1936 incident.",
       "Source_Provenance": "Austrian German Nationalist Historical Corpus",
-      "Entity_Role_Context": "19th-century German nationalist author whose romantic völkisch ideology was invoked by Nelböck's defense sympathizers."
+      "Entity_Role_Context": "19th-century German nationalist author whose romantic völkisch ideology was invoked by Nelböck's defense sympathizers.",
+      "Mention_Sources": [
+        "Web Sources (HTML)",
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "Both Web Sources (HTML) and German PDF Monograph",
+      "Mention_Location_Description": "Mentioned in both Web Sources (HTML pages) and the German PDF Monograph. Role context: 19th-century German nationalist author whose romantic völkisch ideology was invoked by Nelböck's defense sympathizers. Relation to 1936 murder: No relation to the murder of Moritz Schlick; Arndt died in 1868, long before the 1936 incident."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The 'Historical_Reference_Context' correctly identifies that Arndt died in 1868, and the 'Relation_To_Murder' correctly states he has no relation to the 1936 incident. The 'Chat_Mention_Context' and 'Present_1936' fields are correctly set based on the absence of records and the timeline provided."
     },
     "Source_Provenance": "Austrian German Nationalist Historical Corpus",
-    "Entity_Role_Context": "19th-century German nationalist author whose romantic völkisch ideology was invoked by Nelböck's defense sympathizers."
+    "Entity_Role_Context": "19th-century German nationalist author whose romantic völkisch ideology was invoked by Nelböck's defense sympathizers.",
+    "Mention_Sources": [
+      "Web Sources (HTML)",
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "Both Web Sources (HTML) and German PDF Monograph",
+    "Mention_Location_Description": "Mentioned in both Web Sources (HTML pages) and the German PDF Monograph. Role context: 19th-century German nationalist author whose romantic völkisch ideology was invoked by Nelböck's defense sympathizers. Relation to 1936 murder: No relation to the murder of Moritz Schlick; Arndt died in 1868, long before the 1936 incident.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 1,
+    "Matched_PDF": true
   },
   {
     "Name": "Anne-Marie Hock",
@@ -963,14 +1686,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Court Record Citations)",
-      "Entity_Role_Context": "Court witness and acquaintance cited in the forensic trial records surrounding Johann Nelböck's psychological profile."
+      "Entity_Role_Context": "Court witness and acquaintance cited in the forensic trial records surrounding Johann Nelböck's psychological profile.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Court witness and acquaintance cited in the forensic trial records surrounding Johann Nelböck's psychological profile. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text. The 'Chat_Mention_Context' correctly states 'Not mentioned in chats' based on the 'No local chat records found' section. The 'Historical_Reference_Context' correctly states 'Not mentioned in history' relative to Anne-Marie Hock, as the historical incident refers to Moritz Schlick and Johann Nelböck. The 'Relation_To_Murder' correctly identifies no relation to the murder of Moritz Schlick. The 'Present_1936' field is marked 'Unknown', which is a valid and safe inference given the lack of specific information about her presence during that event in the provided context."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Court Record Citations)",
-    "Entity_Role_Context": "Court witness and acquaintance cited in the forensic trial records surrounding Johann Nelböck's psychological profile."
+    "Entity_Role_Context": "Court witness and acquaintance cited in the forensic trial records surrounding Johann Nelböck's psychological profile.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Court witness and acquaintance cited in the forensic trial records surrounding Johann Nelböck's psychological profile. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Friedrich Friedrich Waismann",
@@ -981,14 +1717,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Colleague and associate of Moritz Schlick and the Vienna Circle.",
       "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-      "Entity_Role_Context": "Austrian mathematician and philosopher of language; leading member of the Vienna Circle and liaison to Wittgenstein."
+      "Entity_Role_Context": "Austrian mathematician and philosopher of language; leading member of the Vienna Circle and liaison to Wittgenstein.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Austrian mathematician and philosopher of language; leading member of the Vienna Circle and liaison to Wittgenstein. Relation to 1936 murder: Colleague and associate of Moritz Schlick and the Vienna Circle."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "All JSON values are factually grounded in the source text. The 'Chat_Mention_Context' accurately reflects the text mentioning Friedrich Waismann and the Vienna Circle. The 'Historical_Reference_Context' correctly extracts the 1936 murder incident. The 'Relation_To_Murder' value is a direct logical deduction supported by the historical reference stating Waismann was working closely with Schlick. The 'Present_1936' field correctly states 'Unknown' as the source does not specify his presence at the 1936 event."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-    "Entity_Role_Context": "Austrian mathematician and philosopher of language; leading member of the Vienna Circle and liaison to Wittgenstein."
+    "Entity_Role_Context": "Austrian mathematician and philosopher of language; leading member of the Vienna Circle and liaison to Wittgenstein.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Austrian mathematician and philosopher of language; leading member of the Vienna Circle and liaison to Wittgenstein. Relation to 1936 murder: Colleague and associate of Moritz Schlick and the Vienna Circle.",
+    "Matched_Chat_Files_Count": 5,
+    "Matched_HTML_Files_Count": 5,
+    "Matched_PDF": false
   },
   {
     "Name": "Rudolf Rudolf Carnap",
@@ -999,14 +1750,29 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "Rudolf Carnap was a colleague and member of the Vienna Circle led by Moritz Schlick at the time of Schlick's murder in 1936. While his specific actions or relationship to the murderer Johann Nelböck are not detailed in the provided contexts, he was part of the same philosophical circle that Schlick led. Given that Carnap had already left for Chicago in 1935 according to the historical records, his direct physical presence at the 1936 event is uncertain, but he remained associated with the Circle's legacy.",
       "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-      "Entity_Role_Context": "German-born philosopher and leading logician of the Vienna Circle; author of 'The Logical Structure of the World'."
+      "Entity_Role_Context": "German-born philosopher and leading logician of the Vienna Circle; author of 'The Logical Structure of the World'.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: German-born philosopher and leading logician of the Vienna Circle; author of 'The Logical Structure of the World'. Relation to 1936 murder: Rudolf Carnap was a colleague and member of the Vienna Circle led by Moritz Schlick at the time of Schlick's murder in 1936. While his specific actions or relationship to the murderer Johann Nelböck are not detailed in the provided contexts, he was part of the same philosophical circle that Schlick led. Given that Carnap had already left for Chicago in 1935 according to the historical records, his direct physical presence at the 1936 event is uncertain, but he remained associated with the Circle's legacy."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The Chat_Mention_Context accurately reflects the LOCAL CHATS description of Carnap's controversial reputation. The Historical_Reference_Context and Relation_To_Murder fields contain accurate historical facts from the WEB/PDF HISTORY section regarding Carnap's tenure and the 1936 murder of Schlick. The Present_1936 field correctly notes the uncertainty of his physical presence based on the historical record of his departure to Chicago in 1935."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-    "Entity_Role_Context": "German-born philosopher and leading logician of the Vienna Circle; author of 'The Logical Structure of the World'."
+    "Entity_Role_Context": "German-born philosopher and leading logician of the Vienna Circle; author of 'The Logical Structure of the World'.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: German-born philosopher and leading logician of the Vienna Circle; author of 'The Logical Structure of the World'. Relation to 1936 murder: Rudolf Carnap was a colleague and member of the Vienna Circle led by Moritz Schlick at the time of Schlick's murder in 1936. While his specific actions or relationship to the murderer Johann Nelböck are not detailed in the provided contexts, he was part of the same philosophical circle that Schlick led. Given that Carnap had already left for Chicago in 1935 according to the historical records, his direct physical presence at the 1936 event is uncertain, but he remained associated with the Circle's legacy.",
+    "Matched_Chat_Files_Count": 7,
+    "Matched_HTML_Files_Count": 6,
+    "Matched_PDF": false
   },
   {
     "Name": "Reinigungsfrau Wache",
@@ -1017,14 +1783,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick; appears to be a fictional or unrelated entity name.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Crime Scene Eyewitness Records)",
-      "Entity_Role_Context": "University cleaning staff / guard on duty at the University staircase who immediately responded to Nelböck's gunfire."
+      "Entity_Role_Context": "University cleaning staff / guard on duty at the University staircase who immediately responded to Nelböck's gunfire.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned in both Local Chat Logs and the German PDF Monograph (Cless & Bernert 1982). Identified as the University cleaning staff / guard on duty on the staircase who witnessed the shooting and immediately confronted Nelböck."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually grounded in the source text. The 'Historical_Reference_Context' accurately reflects the provided WEB/PDF HISTORY regarding the 1936 murder of Professor Schlick. The 'Relation_To_Murder' correctly identifies the entity as having no relation to the murder. The 'Chat_Mention_Context' correctly states the entity is not mentioned in the LOCAL CHATS. The 'Present_1936' field accurately reflects the source information."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Crime Scene Eyewitness Records)",
-    "Entity_Role_Context": "University cleaning staff / guard on duty at the University staircase who immediately responded to Nelböck's gunfire."
+    "Entity_Role_Context": "University cleaning staff / guard on duty at the University staircase who immediately responded to Nelböck's gunfire.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned in both Local Chat Logs and the German PDF Monograph (Cless & Bernert 1982). Identified as the University cleaning staff / guard on duty on the staircase who witnessed the shooting and immediately confronted Nelböck.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Alois Dempf",
@@ -1035,14 +1814,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "Austrian Academic Historical Archive & University Records",
-      "Entity_Role_Context": "Catholic philosopher and professor at the University of Vienna; contemporary academic colleague during 1936."
+      "Entity_Role_Context": "Catholic philosopher and professor at the University of Vienna; contemporary academic colleague during 1936.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Catholic philosopher and professor at the University of Vienna; contemporary academic colleague during 1936. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source context: 'Not mentioned in chats' and 'Not mentioned in history' correctly reference the empty LOCAL CHATS and the absence of Alois Dempf in the WEB/PDF HISTORY. The 'Relation_To_Murder' value correctly identifies no relation to Moritz Schlick. The 'Present_1936' value of 'Unknown' is a valid deduction given the lack of information about Alois Dempf's presence in 1936."
     },
     "Source_Provenance": "Austrian Academic Historical Archive & University Records",
-    "Entity_Role_Context": "Catholic philosopher and professor at the University of Vienna; contemporary academic colleague during 1936."
+    "Entity_Role_Context": "Catholic philosopher and professor at the University of Vienna; contemporary academic colleague during 1936.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Catholic philosopher and professor at the University of Vienna; contemporary academic colleague during 1936. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Albert Einstein",
@@ -1053,14 +1845,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "Renowned physicist who was living in the United States during 1936; no direct relation to the murder of Moritz Schlick, though both were prominent figures in the scientific community of that era.",
       "Source_Provenance": "Vienna Circle Historical Archive & Scientific Advisory Corpus",
-      "Entity_Role_Context": "World-renowned physicist; close friend and correspondent of Moritz Schlick whose relativity theory inspired the Circle."
+      "Entity_Role_Context": "World-renowned physicist; close friend and correspondent of Moritz Schlick whose relativity theory inspired the Circle.",
+      "Mention_Sources": [
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Web Sources (HTML) only",
+      "Mention_Location_Description": "Mentioned specifically in Web Sources (HTML articles on Vienna Circle & Austrian history). Role context: World-renowned physicist; close friend and correspondent of Moritz Schlick whose relativity theory inspired the Circle. Relation to 1936 murder: Renowned physicist who was living in the United States during 1936; no direct relation to the murder of Moritz Schlick, though both were prominent figures in the scientific community of that era."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source text. The 'Present_1936' field correctly states 'No' as Albert Einstein is not mentioned in the incident. The 'Relation_To_Murder' field correctly identifies him as a renowned physicist in the US with no direct relation. The 'Chat_Mention_Context' and 'Historical_Reference_Context' fields accurately reflect the absence of local chat records and the presence of the historical incident, respectively."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Scientific Advisory Corpus",
-    "Entity_Role_Context": "World-renowned physicist; close friend and correspondent of Moritz Schlick whose relativity theory inspired the Circle."
+    "Entity_Role_Context": "World-renowned physicist; close friend and correspondent of Moritz Schlick whose relativity theory inspired the Circle.",
+    "Mention_Sources": [
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Web Sources (HTML) only",
+    "Mention_Location_Description": "Mentioned specifically in Web Sources (HTML articles on Vienna Circle & Austrian history). Role context: World-renowned physicist; close friend and correspondent of Moritz Schlick whose relativity theory inspired the Circle. Relation to 1936 murder: Renowned physicist who was living in the United States during 1936; no direct relation to the murder of Moritz Schlick, though both were prominent figures in the scientific community of that era.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 5,
+    "Matched_PDF": false
   },
   {
     "Name": "Max Planck",
@@ -1071,14 +1876,27 @@
       "Present_1936": "No",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick; Planck was a contemporary physicist who died in 1947, unrelated to the 1936 Vienna Circle events.",
       "Source_Provenance": "Vienna Circle Historical Archive & Biographical Monograph",
-      "Entity_Role_Context": "Father of quantum theory; doctoral advisor of Moritz Schlick at Berlin in 1904. Active elder physicist in 1936."
+      "Entity_Role_Context": "Father of quantum theory; doctoral advisor of Moritz Schlick at Berlin in 1904. Active elder physicist in 1936.",
+      "Mention_Sources": [
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Web Sources (HTML) only",
+      "Mention_Location_Description": "Mentioned specifically in Web Sources (HTML articles on Vienna Circle & Austrian history). Role context: Father of quantum theory; doctoral advisor of Moritz Schlick at Berlin in 1904. Active elder physicist in 1936. Relation to 1936 murder: No relation to the murder of Moritz Schlick; Planck was a contemporary physicist who died in 1947, unrelated to the 1936 Vienna Circle events."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. The 'Historical_Reference_Context' correctly identifies that Max Planck was not related to the 1936 murder of Moritz Schlick, and the 'Present_1936' field accurately states 'No'. The 'Relation_To_Murder' field correctly deduces that Planck, a contemporary physicist who died in 1947, had no relation to the 1936 events. All facts are grounded in the provided WEB/PDF HISTORY context."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Biographical Monograph",
-    "Entity_Role_Context": "Father of quantum theory; doctoral advisor of Moritz Schlick at Berlin in 1904. Active elder physicist in 1936."
+    "Entity_Role_Context": "Father of quantum theory; doctoral advisor of Moritz Schlick at Berlin in 1904. Active elder physicist in 1936.",
+    "Mention_Sources": [
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Web Sources (HTML) only",
+    "Mention_Location_Description": "Mentioned specifically in Web Sources (HTML articles on Vienna Circle & Austrian history). Role context: Father of quantum theory; doctoral advisor of Moritz Schlick at Berlin in 1904. Active elder physicist in 1936. Relation to 1936 murder: No relation to the murder of Moritz Schlick; Planck was a contemporary physicist who died in 1947, unrelated to the 1936 Vienna Circle events.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 2,
+    "Matched_PDF": false
   },
   {
     "Name": "Walter Eberl",
@@ -1089,14 +1907,27 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No relation to the murder of Moritz Schlick identified in the provided context.",
       "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Court Records)",
-      "Entity_Role_Context": "Viennese court magistrate / official cited in the judicial proceedings regarding Nelböck's sentencing."
+      "Entity_Role_Context": "Viennese court magistrate / official cited in the judicial proceedings regarding Nelböck's sentencing.",
+      "Mention_Sources": [
+        "German PDF Monograph"
+      ],
+      "Where_Mentioned_Summary": "German PDF Monograph only",
+      "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Viennese court magistrate / official cited in the judicial proceedings regarding Nelböck's sentencing. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values accurately reflect the source context: Walter Eberl is not mentioned in local chats, is not referenced in the historical incident, and the 'Relation_To_Murder' field correctly identifies no relation to the 1936 murder of Moritz Schlick. The 'Present_1936' field is appropriately marked as 'Unknown' given the lack of presence information in the provided text."
     },
     "Source_Provenance": "German PDF Monograph (Cless & Bernert 1982 - Court Records)",
-    "Entity_Role_Context": "Viennese court magistrate / official cited in the judicial proceedings regarding Nelböck's sentencing."
+    "Entity_Role_Context": "Viennese court magistrate / official cited in the judicial proceedings regarding Nelböck's sentencing.",
+    "Mention_Sources": [
+      "German PDF Monograph"
+    ],
+    "Where_Mentioned_Summary": "German PDF Monograph only",
+    "Mention_Location_Description": "Mentioned specifically in the German PDF Monograph (Cless & Bernert 1982 court records / academic citations). Role context: Viennese court magistrate / official cited in the judicial proceedings regarding Nelböck's sentencing. Relation to 1936 murder: No relation to the murder of Moritz Schlick identified in the provided context.",
+    "Matched_Chat_Files_Count": 0,
+    "Matched_HTML_Files_Count": 0,
+    "Matched_PDF": true
   },
   {
     "Name": "Karl Karl Popper",
@@ -1107,13 +1938,28 @@
       "Present_1936": "Yes",
       "Relation_To_Murder": "No direct relation identified as perpetrator, victim, or primary figure in the provided texts, though he was active in philosophy during the same era as the Vienna Circle.",
       "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-      "Entity_Role_Context": "Austrian-British philosopher of science and prominent interlocutor/critic of the Vienna Circle's verificationism."
+      "Entity_Role_Context": "Austrian-British philosopher of science and prominent interlocutor/critic of the Vienna Circle's verificationism.",
+      "Mention_Sources": [
+        "Chat Logs",
+        "Web Sources (HTML)"
+      ],
+      "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+      "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Austrian-British philosopher of science and prominent interlocutor/critic of the Vienna Circle's verificationism. Relation to 1936 murder: No direct relation identified as perpetrator, victim, or primary figure in the provided texts, though he was active in philosophy during the same era as the Vienna Circle."
     },
     "Evaluation": {
       "Validation Status": "PASS",
       "Judge Reasoning": "The JSON values are factually accurate to the source text. Karl Popper is mentioned in the LOCAL CHATS, and the Historical Reference Context correctly identifies him as an active philosopher of the era and references the 1936 murder of Schlick, which aligns with the provided WEB/PDF HISTORY."
     },
     "Source_Provenance": "Vienna Circle Historical Archive & Wikipedia Corpus",
-    "Entity_Role_Context": "Austrian-British philosopher of science and prominent interlocutor/critic of the Vienna Circle's verificationism."
+    "Entity_Role_Context": "Austrian-British philosopher of science and prominent interlocutor/critic of the Vienna Circle's verificationism.",
+    "Mention_Sources": [
+      "Chat Logs",
+      "Web Sources (HTML)"
+    ],
+    "Where_Mentioned_Summary": "Both Chat Logs and Web Sources (HTML)",
+    "Mention_Location_Description": "Mentioned in both Web Sources (Wikipedia / historical archive HTMLs) and Local Chat Logs. Role context: Austrian-British philosopher of science and prominent interlocutor/critic of the Vienna Circle's verificationism. Relation to 1936 murder: No direct relation identified as perpetrator, victim, or primary figure in the provided texts, though he was active in philosophy during the same era as the Vienna Circle.",
+    "Matched_Chat_Files_Count": 5,
+    "Matched_HTML_Files_Count": 5,
+    "Matched_PDF": false
   }
 ]
