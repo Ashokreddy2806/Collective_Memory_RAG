@@ -9,7 +9,7 @@ from openai import OpenAI
 
 client = OpenAI(
   base_url = "https://integrate.api.nvidia.com/v1",
-  api_key = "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"
+  api_key = ""
 )
 
 completion = client.chat.completions.create(
